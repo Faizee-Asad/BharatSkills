@@ -43,6 +43,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 |---|---|---|
 | `marriage-biodata-maker` | Make a marriage biodata — traditional, Muslim or modern short format | English · Hindi |
 | `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official portal only, fake-SMS scam check | English · Hinglish |
+| `govt-form-helper` | Fill the right government form the first time — PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence, passport; rejection fixes | English · Hinglish |
 
 ---
 
