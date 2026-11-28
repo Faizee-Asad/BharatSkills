@@ -29,7 +29,7 @@ then follow the steps below.
 
 ### 🟡 Wanted — Education
 - [x] `exam-planner-india` — GATE / SSC / UPSC / state-exam study and score planning
-- [ ] `school-timetable-helper` — period / timetable planning for Indian schools
+- [x] `school-timetable-helper` — period / timetable planning for Indian schools
 - [ ] `result-sheet-helper` — marksheet / result summary in school formats
 
 ### 🟡 Wanted — Everyday India
