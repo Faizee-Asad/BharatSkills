@@ -14,6 +14,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan, ready templates | English · Hinglish |
 | `income-tax-basics-india` | Income tax basics for salaried and small earners — old vs new regime, 80C/80D, Form 16, AIS/26AS, ITR forms | English · Hinglish |
 | `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations (not promises), step-up SIP, mistakes to avoid | English · Hinglish |
+| `gst-registration-helper` | GST registration explained — threshold test, mandatory triggers, regular vs composition, documents and application steps | English · Hinglish |
 
 ## Business & Communication
 
