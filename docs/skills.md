@@ -19,6 +19,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 |---|---|---|
 | `whatsapp-business-writer` | Reply to customers on WhatsApp, send offers, order updates and follow-ups | English · Hinglish · Hindi |
 | `festival-offer-planner` | Plan festival offers and campaigns — timeline, honest discount design, greeting + offer messages | English · Hinglish |
+| `hinglish-content-writer` | Write Hinglish ad & social copy — WhatsApp status, Instagram/Facebook captions, X posts, Google Business posts | English · Hinglish |
 
 ## Education
 
