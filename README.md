@@ -35,6 +35,7 @@ A drop-in skill bundle that teaches your AI assistant how work actually happens 
 | Career & Jobs | `freelancer-proposal-india` | Client proposals & quotations for Indian freelancers — scope, milestones, advance and UPI payment terms |
 | Everyday India | `marriage-biodata-maker` | Marriage biodata formats — traditional, Muslim and modern short formats in Hindi/English |
 | Everyday India | `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official Parivahan portal only, fake-SMS scam protection |
+| Everyday India | `govt-form-helper` | Fill the right government form the first time — PAN (49A), Aadhaar update, voter ID (6/8), driving licence, passport |
 
 **Coming soon (help wanted — see [CONTRIBUTING.md](CONTRIBUTING.md)):**
 `exam-planner-india` · `freelancer-proposal-india` · `dpdp-basics` · `shopkeeper-ledger` · `govt-form-helper` · `hinglish-content-writer` · and 12+ more listed as good-first-issues.
