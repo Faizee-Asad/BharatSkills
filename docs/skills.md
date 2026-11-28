@@ -29,6 +29,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `hindi-typing-helper` | Convert Kruti Dev ↔ Unicode, choose the right Hindi font/layout, prepare for typing exams | English · Hindi |
 | `school-admission-helper` | Handle admission enquiries — parent replies, document checklist, follow-ups, confirmation | English · Hinglish |
 | `exam-planner-india` | Plan GATE/SSC/UPSC preparation — study timetable, syllabus tracking, mock score analysis, revision cycles | English · Hinglish |
+| `school-timetable-helper` | Build a weekly school timetable — subject period split, teacher load balancing, lab double-periods, daily substitution (proxy) plan | English · Hinglish |
 
 ## Career & Jobs
 
