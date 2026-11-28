@@ -26,6 +26,7 @@ A drop-in skill bundle that teaches your AI assistant how work actually happens 
 | Business & Finance | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan |
 | Business & Communication | `whatsapp-business-writer` | WhatsApp replies, offers, order updates and follow-ups the way Indian customers actually chat |
 | Business & Communication | `festival-offer-planner` | Festival offers and campaigns for Indian shops — Diwali, Eid, Rakhi, Onam — timeline, honest offers, ready messages |
+| Business & Communication | `hinglish-content-writer` | Hinglish ad & social copy for Indian businesses — WhatsApp status, Instagram captions, X posts, Google Business posts |
 | Education | `school-fee-reminder` | Respectful fee reminders for parents — English / Hindi / Marathi templates, receipt follow-ups |
 | Education | `school-admission-helper` | Admission enquiries, parent replies, document checklists and follow-ups for schools |
 | Education | `exam-planner-india` | GATE/SSC/UPSC study planning — days-and-hours maths, syllabus weight split, mock analysis, revision cycles |
