@@ -19,6 +19,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow 
 - `exam-planner-india` — competitive-exam study planner for GATE/SSC/UPSC: count days and hours first (10% buffer), split syllabus by weight, weekly timetable split, mock-test analysis with GATE negative-marking maths, error notebook and 3 revision cycles.
 - `dpdp-basics` — DPDP Act privacy basics for Indian small businesses: data inventory, consent and notice rules, retention and deletion schedule, children's data, customer rights handling, breach plan, and copy-ready Hinglish/English templates (main duties apply from 13 May 2027).
 - `hinglish-content-writer` — Hinglish ad and social-media copy for Indian small businesses: the Roman-Hindi + English mix rules, hook-first structure, one call-to-action, honest-claims checks, and copy-ready templates for WhatsApp status, Instagram/Facebook, X and Google Business posts.
+- `govt-form-helper` — government form guide for Indian citizens: which form to file where for PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence (Parivahan Sarathi) and passport (Passport Seva), why forms get rejected and how to fix it, with worked examples and templates. No fees listed, and it never asks for Aadhaar/PAN/OTP.
 
 ## [0.1.0] - 2026-11-20
 
