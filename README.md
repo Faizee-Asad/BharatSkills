@@ -24,19 +24,29 @@ A drop-in skill bundle that teaches your AI assistant how work actually happens 
 | Business & Finance | `loan-emi-helper` | Loan & EMI maths in simple language — reducing vs flat rate, bank vs NBFC total cost, prepayment rules |
 | Business & Finance | `shopkeeper-ledger` | Daily sales & udhaar ledger for small shops — cash/UPI/credit columns, closing cash tally, udhaar ageing |
 | Business & Finance | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan |
+| Business & Finance | `income-tax-basics-india` | Income tax basics — old vs new regime, 80C/80D, Form 16, AIS/26AS, which ITR form fits |
+| Business & Finance | `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations, step-up SIP, common mistakes |
 | Business & Communication | `whatsapp-business-writer` | WhatsApp replies, offers, order updates and follow-ups the way Indian customers actually chat |
 | Business & Communication | `festival-offer-planner` | Festival offers and campaigns for Indian shops — Diwali, Eid, Rakhi, Onam — timeline, honest offers, ready messages |
 | Business & Communication | `hinglish-content-writer` | Hinglish ad & social copy for Indian businesses — WhatsApp status, Instagram captions, X posts, Google Business posts |
+| Business & Communication | `local-shop-online-helper` | Get a local shop found online — Google Business Profile, WhatsApp catalogue, photos and honest reviews |
 | Education | `school-fee-reminder` | Respectful fee reminders for parents — English / Hindi / Marathi templates, receipt follow-ups |
 | Education | `school-admission-helper` | Admission enquiries, parent replies, document checklists and follow-ups for schools |
 | Education | `exam-planner-india` | GATE/SSC/UPSC study planning — days-and-hours maths, syllabus weight split, mock analysis, revision cycles |
 | Education | `school-timetable-helper` | Weekly school timetable building — subject period split, teacher load, lab doubles, daily proxy planning |
+| Education | `result-sheet-helper` | Class result sheets — marks checks, totals, percentage, division/grade, rank and a one-page summary |
+| Education | `scholarship-finder-india` | Find and apply for scholarships — NSP and state portals, document set, deadline discipline |
 | Education | `hindi-typing-helper` | Kruti Dev ↔ Unicode conversion workflow, font/layout choices, government typing-exam preparation |
 | Career & Jobs | `resume-fresher-india` | Fresher resume for Naukri/LinkedIn/Internshala — structure, objective, projects, ATS-friendly format |
 | Career & Jobs | `freelancer-proposal-india` | Client proposals & quotations for Indian freelancers — scope, milestones, advance and UPI payment terms |
+| Career & Jobs | `epf-uan-helper` | EPF and UAN explained — activation, KYC, passbook, transfer vs withdrawal, claim form routes |
 | Everyday India | `marriage-biodata-maker` | Marriage biodata formats — traditional, Muslim and modern short formats in Hindi/English |
 | Everyday India | `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official Parivahan portal only, fake-SMS scam protection |
 | Everyday India | `govt-form-helper` | Fill the right government form the first time — PAN (49A), Aadhaar update, voter ID (6/8), driving licence, passport |
+| Everyday India | `wedding-planner-india` | Indian wedding planning — functions, guest counts, budget split, vendor order, countdown checklist |
+| Everyday India | `farmer-helper-india` | Farmer planning — mandi prices net of transport, season kharcha, official scheme information |
+| Everyday India | `rent-agreement-helper` | Read a house rent agreement — clauses to check, deposit and refund, notice period, stamp basics |
+| Everyday India | `train-journey-planner-india` | Plan a train journey — train/class choice, PNR status (WL/RAC/CNF), tatkal, journey-day checklist |
 
 **Coming soon (help wanted — see [CONTRIBUTING.md](CONTRIBUTING.md)):**
 `exam-planner-india` · `freelancer-proposal-india` · `dpdp-basics` · `shopkeeper-ledger` · `govt-form-helper` · `hinglish-content-writer` · and 12+ more listed as good-first-issues.
