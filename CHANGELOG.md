@@ -31,6 +31,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow 
 - `local-shop-online-helper` — get a local shop found online: Google Business Profile done properly, WhatsApp Business catalogue, real photos, and honest review habits.
 - `scholarship-finder-india` — scholarships without missing the date: NSP and state portals, the core document set, the verification chain, and renewal discipline.
 - `sip-investment-basics` — mutual fund SIP basics for first-time investors: what a SIP is, how illustration maths works (assumed rates, never promises), step-up SIP, and the common mistakes.
+- `gst-registration-helper` — GST registration explained: the turnover-threshold test plus mandatory triggers (inter-state, marketplaces), regular vs composition choice, document list, and the Part A / TRN / Part B / ARN application flow.
 
 ## [0.1.0] - 2026-11-20
 
