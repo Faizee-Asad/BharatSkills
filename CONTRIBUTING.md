@@ -25,7 +25,7 @@ then follow the steps below.
 ### 🔴 HIGH priority — Language & Government
 - [x] `hindi-typing-helper` — Kruti Dev ↔ Unicode workflow, government typing-exam context
 - [ ] `govt-form-helper` — how to read a government form and build a document checklist (public process only — never collect personal IDs)
-- [ ] `hinglish-content-writer` — Hinglish ad / social copy for Indian businesses
+- [x] `hinglish-content-writer` — Hinglish ad / social copy for Indian businesses
 
 ### 🟡 Wanted — Education
 - [x] `exam-planner-india` — GATE / SSC / UPSC / state-exam study and score planning
