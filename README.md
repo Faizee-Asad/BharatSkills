@@ -26,6 +26,7 @@ A drop-in skill bundle that teaches your AI assistant how work actually happens 
 | Business & Finance | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan |
 | Business & Finance | `income-tax-basics-india` | Income tax basics — old vs new regime, 80C/80D, Form 16, AIS/26AS, which ITR form fits |
 | Business & Finance | `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations, step-up SIP, common mistakes |
+| Business & Finance | `gst-registration-helper` | GST registration explained — who must register, turnover thresholds, composition scheme, documents and portal steps |
 | Business & Communication | `whatsapp-business-writer` | WhatsApp replies, offers, order updates and follow-ups the way Indian customers actually chat |
 | Business & Communication | `festival-offer-planner` | Festival offers and campaigns for Indian shops — Diwali, Eid, Rakhi, Onam — timeline, honest offers, ready messages |
 | Business & Communication | `hinglish-content-writer` | Hinglish ad & social copy for Indian businesses — WhatsApp status, Instagram captions, X posts, Google Business posts |
