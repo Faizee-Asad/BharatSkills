@@ -20,6 +20,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow 
 - `dpdp-basics` — DPDP Act privacy basics for Indian small businesses: data inventory, consent and notice rules, retention and deletion schedule, children's data, customer rights handling, breach plan, and copy-ready Hinglish/English templates (main duties apply from 13 May 2027).
 - `hinglish-content-writer` — Hinglish ad and social-media copy for Indian small businesses: the Roman-Hindi + English mix rules, hook-first structure, one call-to-action, honest-claims checks, and copy-ready templates for WhatsApp status, Instagram/Facebook, X and Google Business posts.
 - `govt-form-helper` — government form guide for Indian citizens: which form to file where for PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence (Parivahan Sarathi) and passport (Passport Seva), why forms get rejected and how to fix it, with worked examples and templates. No fees listed, and it never asks for Aadhaar/PAN/OTP.
+- `school-timetable-helper` — weekly school timetable builder: count periods first, split subjects to the exact weekly total, place lab double-periods and fixed slots, balance teacher load, test the grid three ways, and run daily substitution (proxy) fairly with a weekly rotation count.
 
 ## [0.1.0] - 2026-11-20
 
