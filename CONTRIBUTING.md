@@ -30,13 +30,13 @@ then follow the steps below.
 ### 🟡 Wanted — Education
 - [x] `exam-planner-india` — GATE / SSC / UPSC / state-exam study and score planning
 - [x] `school-timetable-helper` — period / timetable planning for Indian schools
-- [ ] `result-sheet-helper` — marksheet / result summary in school formats
+- [x] `result-sheet-helper` — marksheet / result summary in school formats
 
 ### 🟡 Wanted — Everyday India
-- [ ] `wedding-planner-india` — Indian wedding planning checklist (functions, guests, vendors)
-- [ ] `farmer-helper-india` — mandi price, season and scheme information workflow (general info only)
-- [ ] `rent-agreement-helper` — reading a rent agreement, common clauses checklist (general info only)
-- [ ] `train-journey-planner-india` — Indian Railways journey planning (PNR, waitlist, tatkal concepts)
+- [x] `wedding-planner-india` — Indian wedding planning checklist (functions, guests, vendors)
+- [x] `farmer-helper-india` — mandi price, season and scheme information workflow (general info only)
+- [x] `rent-agreement-helper` — reading a rent agreement, common clauses checklist (general info only)
+- [x] `train-journey-planner-india` — Indian Railways journey planning (PNR, waitlist, tatkal concepts)
 
 ### 🟢 Also welcome
 - A translation of an existing skill into Hindi, Marathi, Bengali, Tamil, Telugu,
