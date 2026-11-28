@@ -12,6 +12,8 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `loan-emi-helper` | Understand, calculate and compare loans & EMIs — reducing vs flat rate, total cost, prepayment | English · Hinglish |
 | `shopkeeper-ledger` | Keep a daily sales & udhaar ledger — cash/UPI/credit sales, closing tally, udhaar recovery & ageing | English · Hinglish |
 | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan, ready templates | English · Hinglish |
+| `income-tax-basics-india` | Income tax basics for salaried and small earners — old vs new regime, 80C/80D, Form 16, AIS/26AS, ITR forms | English · Hinglish |
+| `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations (not promises), step-up SIP, mistakes to avoid | English · Hinglish |
 
 ## Business & Communication
 
@@ -20,6 +22,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `whatsapp-business-writer` | Reply to customers on WhatsApp, send offers, order updates and follow-ups | English · Hinglish · Hindi |
 | `festival-offer-planner` | Plan festival offers and campaigns — timeline, honest discount design, greeting + offer messages | English · Hinglish |
 | `hinglish-content-writer` | Write Hinglish ad & social copy — WhatsApp status, Instagram/Facebook captions, X posts, Google Business posts | English · Hinglish |
+| `local-shop-online-helper` | Get a local shop found online — Google Business Profile setup, WhatsApp Business catalogue, photos, honest reviews | English · Hinglish |
 
 ## Education
 
@@ -30,6 +33,8 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `school-admission-helper` | Handle admission enquiries — parent replies, document checklist, follow-ups, confirmation | English · Hinglish |
 | `exam-planner-india` | Plan GATE/SSC/UPSC preparation — study timetable, syllabus tracking, mock score analysis, revision cycles | English · Hinglish |
 | `school-timetable-helper` | Build a weekly school timetable — subject period split, teacher load balancing, lab double-periods, daily substitution (proxy) plan | English · Hinglish |
+| `result-sheet-helper` | Prepare a class result sheet — marks entry checks, totals, percentage, division/grade, rank, one-page summary | English · Hinglish |
+| `scholarship-finder-india` | Find and apply for scholarships — NSP and state portals, core document set, verification chain, deadline discipline | English · Hinglish |
 
 ## Career & Jobs
 
@@ -37,6 +42,7 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 |---|---|---|
 | `resume-fresher-india` | Build a fresher resume for Naukri, LinkedIn or Internshala — objective, projects, ATS-friendly format | English |
 | `freelancer-proposal-india` | Write a client proposal & quotation — scope, milestones, advance, revisions and payment terms | English · Hinglish |
+| `epf-uan-helper` | Understand EPF and UAN — activation, KYC, passbook, transfer vs withdrawal, and which claim form fits | English · Hinglish |
 
 ## Everyday India
 
@@ -45,6 +51,10 @@ Searchable list of every skill in BharatSkills. One skill = one folder in `skill
 | `marriage-biodata-maker` | Make a marriage biodata — traditional, Muslim or modern short format | English · Hindi |
 | `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official portal only, fake-SMS scam check | English · Hinglish |
 | `govt-form-helper` | Fill the right government form the first time — PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence, passport; rejection fixes | English · Hinglish |
+| `wedding-planner-india` | Plan an Indian wedding — functions, guest counts, budget split, vendor booking order, countdown checklist | English · Hinglish |
+| `farmer-helper-india` | Plan farm decisions — compare mandi prices net of transport, season kharcha sheet, official scheme information only | English · Hinglish |
+| `rent-agreement-helper` | Read a house rent agreement — clauses to check, deposit and refund rule, notice and lock-in, stamp/registration basics | English · Hinglish |
+| `train-journey-planner-india` | Plan an Indian Railways journey — train and class choice, PNR status (WL/RAC/CNF), tatkal method, journey-day checklist | English · Hinglish |
 
 ---
 
