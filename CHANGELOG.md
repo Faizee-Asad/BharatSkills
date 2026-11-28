@@ -21,6 +21,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow 
 - `hinglish-content-writer` — Hinglish ad and social-media copy for Indian small businesses: the Roman-Hindi + English mix rules, hook-first structure, one call-to-action, honest-claims checks, and copy-ready templates for WhatsApp status, Instagram/Facebook, X and Google Business posts.
 - `govt-form-helper` — government form guide for Indian citizens: which form to file where for PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence (Parivahan Sarathi) and passport (Passport Seva), why forms get rejected and how to fix it, with worked examples and templates. No fees listed, and it never asks for Aadhaar/PAN/OTP.
 - `school-timetable-helper` — weekly school timetable builder: count periods first, split subjects to the exact weekly total, place lab double-periods and fixed slots, balance teacher load, test the grid three ways, and run daily substitution (proxy) fairly with a weekly rotation count.
+- `result-sheet-helper` — class result sheets: two-pass marks verification, percentage and division from the school's own scale, tie-rule ranking, and a one-page principal summary.
+- `wedding-planner-india` — Indian wedding planning: guest counts per function, a 100% budget split with contingency, vendor booking order, and a countdown checklist.
+- `farmer-helper-india` — farmer planning: compare mandis on net price after transport, season kharcha sheet, and scheme information only from official sources (with OTP-fraud warnings).
+- `rent-agreement-helper` — house rent agreements read clause by clause: deposit and refund, notice, lock-in, increase, stamp/registration basics, and the true move-in cost.
+- `train-journey-planner-india` — Indian Railways journeys: train/class choice, PNR status explained (CNF/RAC/WL types), tatkal method, and a journey-day checklist. No waitlist guarantees.
+- `epf-uan-helper` — EPF/UAN explained: activation, KYC-first rule, passbook, transfer vs withdrawal, and the claim-form routes (13 / 19+10C / 31 / 10D).
+- `income-tax-basics-india` — income tax basics: FY vs AY, old vs new regime comparison, Form 16 / 26AS / AIS agreement, ITR form guide, and the e-verify step.
+- `local-shop-online-helper` — get a local shop found online: Google Business Profile done properly, WhatsApp Business catalogue, real photos, and honest review habits.
+- `scholarship-finder-india` — scholarships without missing the date: NSP and state portals, the core document set, the verification chain, and renewal discipline.
+- `sip-investment-basics` — mutual fund SIP basics for first-time investors: what a SIP is, how illustration maths works (assumed rates, never promises), step-up SIP, and the common mistakes.
 
 ## [0.1.0] - 2026-11-20
 
