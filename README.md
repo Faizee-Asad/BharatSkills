@@ -1,1 +1,111 @@
-IyBCaGFyYXRTa2lsbHMg8J+HrvCfh7MKCioqSW5kaWEtZmlyc3QgQUkgYWdlbnQgc2tpbGxzIGZvciBDbGF1ZGUgQ29kZSwgQ29kZXgsIEN1cnNvciBhbmQgb3RoZXIgQWdlbnQgU2tpbGxzLWNvbXBhdGlibGUgdG9vbHMuKioKCkEgZHJvcC1pbiBza2lsbCBidW5kbGUgdGhhdCB0ZWFjaGVzIHlvdXIgQUkgYXNzaXN0YW50IGhvdyB3b3JrIGFjdHVhbGx5IGhhcHBlbnMgaW4gSW5kaWEg4oCUIEdTVCBpbnZvaWNlcywgVVBJIHBheW1lbnRzLCBXaGF0c0FwcCBCdXNpbmVzcyBjb252ZXJzYXRpb25zLCBzY2hvb2wgZmVlcywgSGluZGkgdHlwaW5nLCBJbmRpYW4gZXhhbXMsIFBGL0VTSSBwYXlyb2xsLCBhbmQgZ292ZXJubWVudCBwYXBlcndvcmsuCgo+IE1vc3QgYWdlbnQgc2tpbGwgbGlicmFyaWVzIGFyZSBidWlsdCBmb3IgdGhlIFVTOiBVUyB0YXgsIFVTIHBheXJvbGwsIFVTIGludm9pY2VzLgo+IEFuIGF1ZGl0IG9mIH44NCw3MDAgY29tbXVuaXR5IGFnZW50IHNraWxscyBmb3VuZCAqKnplcm8gbmF0aXZlIEhpbmRpIHNraWxscyoqLgo+IEJoYXJhdFNraWxscyBmaWxscyB0aGF0IGdhcCDigJQgYnVpbHQgaW4gSW5kaWEsIGZvciBJbmRpYSwgb3BlbiB0byBldmVyeW9uZS4KCiMjIFdoeSB0aGlzIGV4aXN0cwoKLSBBbnRocm9waWMncyBvZmZpY2lhbCBTbWFsbCBCdXNpbmVzcyBwbHVnaW4gY292ZXJzIFVTIHdvcmtmbG93cyAoVVMgdGF4IHByZXAsIFVTIHBheXJvbGwpIOKAlCBpdCBoYXMgbm8gR1NULCBubyBVUEksIG5vIFdoYXRzQXBwIEJ1c2luZXNzLCBubyBEUERQLgotIEdsb2JhbCB0b29sL3NraWxsIGNvbGxlY3Rpb25zIGhhdmUgbm8gS3J1dGkgRGV2LCBubyBHQVRFL1NTQyB3b3JrZmxvd3MsIG5vIEluZGlhbiBzY2hvb2wgd29ya2Zsb3dzLgotIEluZGlhbiBTTUJzLCBmcmVlbGFuY2VycywgdGVhY2hlcnMsIENBcyBhbmQgc3R1ZGVudHMgZGVzZXJ2ZSBBSSBza2lsbHMgd3JpdHRlbiBmb3IgKnRoZWlyKiByZWFsaXR5IOKAlCBpbiBFbmdsaXNoLCBIaW5nbGlzaCBhbmQgSGluZGkuCgojIyBXaGF0J3MgaW5zaWRlICh2MC4xLjApCgp8IENhdGVnb3J5IHwgU2tpbGwgfCBXaGF0IGl0IGRvZXMgfAp8LS0tfC0tLXwtLS18CnwgQnVzaW5lc3MgJiBGaW5hbmNlIHwgYGdzdC1pbnZvaWNlLWhlbHBlcmAgfCBHU1QgaW52b2ljZSBzdHJ1Y3R1cmUsIENHU1QvU0dTVCB2cyBJR1NUIGxvZ2ljLCBIU04vU0FDIHN1bW1hcnksIGNvbW1vbiBtaXN0YWtlcyB8CnwgQnVzaW5lc3MgJiBGaW5hbmNlIHwgYHVwaS1wYXltZW50LWZvbGxvd3VwYCB8IFBvbGl0ZS10by1maXJtIFVQSSBwYXltZW50IHJlbWluZGVycyBpbiBFbmdsaXNoIC8gSGluZ2xpc2ggLyBIaW5kaSB8CnwgQnVzaW5lc3MgJiBGaW5hbmNlIHwgYHNhbGFyeS1zbGlwLWluZGlhYCB8IEluZGlhbiBzYWxhcnkgc2xpcCBmb3JtYXQg4oCUIFBGL0VTSS9Qcm9mZXNzaW9uYWwgVGF4IGRlZHVjdGlvbnMsIHBhaWQtZGF5cy9MT1AgY2FsY3VsYXRpb24sIHdvcmtlZCBleGFtcGxlcyB8CnwgQnVzaW5lc3MgJiBGaW5hbmNlIHwgYGxvYW4tZW1pLWhlbHBlcmAgfCBMb2FuICYgRU1JIG1hdGhzIGluIHNpbXBsZSBsYW5ndWFnZSDigJQgcmVkdWNpbmcgdnMgZmxhdCByYXRlLCBiYW5rIHZzIE5CRkMgdG90YWwgY29zdCwgcHJlcGF5bWVudCBydWxlcyB8CnwgQnVzaW5lc3MgJiBGaW5hbmNlIHwgYHNob3BrZWVwZXItbGVkZ2VyYCB8IERhaWx5IHNhbGVzICYgdWRoYWFyIGxlZGdlciBmb3Igc21hbGwgc2hvcHMg4oCUIGNhc2gvVVBJL2NyZWRpdCBjb2x1bW5zLCBjbG9zaW5nIGNhc2ggdGFsbHksIHVkaGFhciBhZ2VpbmcgfAp8IEJ1c2luZXNzICYgRmluYW5jZSB8IGBkcGRwLWJhc2ljc2AgfCBEUERQIEFjdCBwcml2YWN5IGJhc2ljcyBmb3Igc21hbGwgYnVzaW5lc3NlcyDigJQgY29uc2VudCAmIG5vdGljZSwgcmV0ZW50aW9uICYgZGVsZXRpb24sIGNoaWxkcmVuJ3MgZGF0YSwgYnJlYWNoIHBsYW4gfAp8IEJ1c2luZXNzICYgRmluYW5jZSB8IGBpbmNvbWUtdGF4LWJhc2ljcy1pbmRpYWAgfCBJbmNvbWUgdGF4IGJhc2ljcyDigJQgb2xkIHZzIG5ldyByZWdpbWUsIDgwQy84MEQsIEZvcm0gMTYsIEFJUy8yNkFTLCB3aGljaCBJVFIgZm9ybSBmaXRzIHwKfCBCdXNpbmVzcyAmIEZpbmFuY2UgfCBgc2lwLWludmVzdG1lbnQtYmFzaWNzYCB8IE11dHVhbCBmdW5kIFNJUCBiYXNpY3MgZm9yIGZpcnN0LXRpbWUgaW52ZXN0b3JzIOKAlCBjb21wb3VuZGluZyBpbGx1c3RyYXRpb25zLCBzdGVwLXVwIFNJUCwgY29tbW9uIG1pc3Rha2VzIHwKfCBCdXNpbmVzcyAmIEZpbmFuY2UgfCBgZ3N0LXJlZ2lzdHJhdGlvbi1oZWxwZXJgIHwgR1NUIHJlZ2lzdHJhdGlvbiBleHBsYWluZWQg4oCUIHdobyBtdXN0IHJlZ2lzdGVyLCB0dXJub3ZlciB0aHJlc2hvbGRzLCBjb21wb3NpdGlvbiBzY2hlbWUsIGRvY3VtZW50cyBhbmQgcG9ydGFsIHN0ZXBzIHwKfCBCdXNpbmVzcyAmIENvbW11bmljYXRpb24gfCBgd2hhdHNhcHAtYnVzaW5lc3Mtd3JpdGVyYCB8IFdoYXRzQXBwIHJlcGxpZXMsIG9mZmVycywgb3JkZXIgdXBkYXRlcyBhbmQgZm9sbG93LXVwcyB0aGUgd2F5IEluZGlhbiBjdXN0b21lcnMgYWN0dWFsbHkgY2hhdCB8CnwgQnVzaW5lc3MgJiBDb21tdW5pY2F0aW9uIHwgYGZlc3RpdmFsLW9mZmVyLXBsYW5uZXJgIHwgRmVzdGl2YWwgb2ZmZXJzIGFuZCBjYW1wYWlnbnMgZm9yIEluZGlhbiBzaG9wcyDigJQgRGl3YWxpLCBFaWQsIFJha2hpLCBPbmFtIOKAlCB0aW1lbGluZSwgaG9uZXN0IG9mZmVycywgcmVhZHkgbWVzc2FnZXMgfAp8IEJ1c2luZXNzICYgQ29tbXVuaWNhdGlvbiB8IGBoaW5nbGlzaC1jb250ZW50LXdyaXRlcmAgfCBIaW5nbGlzaCBhZCAmIHNvY2lhbCBjb3B5IGZvciBJbmRpYW4gYnVzaW5lc3NlcyDigJQgV2hhdHNBcHAgc3RhdHVzLCBJbnN0YWdyYW0gY2FwdGlvbnMsIFggcG9zdHMsIEdvb2dsZSBCdXNpbmVzcyBwb3N0cyB8CnwgQnVzaW5lc3MgJiBDb21tdW5pY2F0aW9uIHwgYGxvY2FsLXNob3Atb25saW5lLWhlbHBlcmAgfCBHZXQgYSBsb2NhbCBzaG9wIGZvdW5kIG9ubGluZSDigJQgR29vZ2xlIEJ1c2luZXNzIFByb2ZpbGUsIFdoYXRzQXBwIGNhdGFsb2d1ZSwgcGhvdG9zIGFuZCBob25lc3QgcmV2aWV3cyB8CnwgRWR1Y2F0aW9uIHwgYHNjaG9vbC1mZWUtcmVtaW5kZXJgIHwgUmVzcGVjdGZ1bCBmZWUgcmVtaW5kZXJzIGZvciBwYXJlbnRzIOKAlCBFbmdsaXNoIC8gSGluZGkgLyBNYXJhdGhpIHRlbXBsYXRlcywgcmVjZWlwdCBmb2xsb3ctdXBzIHwKfCBFZHVjYXRpb24gfCBgc2Nob29sLWFkbWlzc2lvbi1oZWxwZXJgIHwgQWRtaXNzaW9uIGVucXVpcmllcywgcGFyZW50IHJlcGxpZXMsIGRvY3VtZW50IGNoZWNrbGlzdHMgYW5kIGZvbGxvdy11cHMgZm9yIHNjaG9vbHMgfAp8IEVkdWNhdGlvbiB8IGBleGFtLXBsYW5uZXItaW5kaWFgIHwgR0FURS9TU0MvVVBTQyBzdHVkeSBwbGFubmluZyDigJQgZGF5cy1hbmQtaG91cnMgbWF0aHMsIHN5bGxhYnVzIHdlaWdodCBzcGxpdCwgbW9jayBhbmFseXNpcywgcmV2aXNpb24gY3ljbGVzIHwKfCBFZHVjYXRpb24gfCBgc2Nob29sLXRpbWV0YWJsZS1oZWxwZXJgIHwgV2Vla2x5IHNjaG9vbCB0aW1ldGFibGUgYnVpbGRpbmcg4oCUIHN1YmplY3QgcGVyaW9kIHNwbGl0LCB0ZWFjaGVyIGxvYWQsIGxhYiBkb3VibGVzLCBkYWlseSBwcm94eSBwbGFubmluZyB8CnwgRWR1Y2F0aW9uIHwgYHJlc3VsdC1zaGVldC1oZWxwZXJgIHwgQ2xhc3MgcmVzdWx0IHNoZWV0cyDigJQgbWFya3MgY2hlY2tzLCB0b3RhbHMsIHBlcmNlbnRhZ2UsIGRpdmlzaW9uL2dyYWRlLCByYW5rIGFuZCBhIG9uZS1wYWdlIHN1bW1hcnkgfAp8IEVkdWNhdGlvbiB8IGBzY2hvbGFyc2hpcC1maW5kZXItaW5kaWFgIHwgRmluZCBhbmQgYXBwbHkgZm9yIHNjaG9sYXJzaGlwcyDigJQgTlNQIGFuZCBzdGF0ZSBwb3J0YWxzLCBkb2N1bWVudCBzZXQsIGRlYWRsaW5lIGRpc2NpcGxpbmUgfAp8IENvbGxlZ2UgJiBSZXNlYXJjaCB8IGB0aGVzaXMtc3lub3BzaXMtaGVscGVyYCB8IFdyaXRlIGEgUGhEL01QaGlsIHN5bm9wc2lzIOKAlCBzdGFuZGFyZCBzZWN0aW9ucywgcmVzZWFyY2ggZ2FwLCBvYmplY3RpdmVzLCBtZXRob2RvbG9neSBhbmQgeW91ciB1bml2ZXJzaXR5J3MgZm9ybWF0IHwKfCBDb2xsZWdlICYgUmVzZWFyY2ggfCBgdGhlc2lzLXdyaXRlci1oZWxwZXJgIHwgU3RydWN0dXJlIGFuZCBmaW5pc2ggYSB0aGVzaXMg4oCUIGZyb250IG1hdHRlciwgY2hhcHRlciBza2VsZXRvbiwgc3VibWlzc2lvbiBwYXRoIHRvIFNob2RoZ2FuZ2EgfAp8IENvbGxlZ2UgJiBSZXNlYXJjaCB8IGByZXNlYXJjaC1wYXBlci1oZWxwZXJgIHwgV3JpdGUgYSByZXNlYXJjaCBwYXBlciDigJQgSU1SYUQgc3RydWN0dXJlLCBhYnN0cmFjdCwgSUVFRSB2cyBBUEEgcmVmZXJlbmNlcywgY2hvb3NpbmcgYSBnZW51aW5lIGpvdXJuYWwgfAp8IENvbGxlZ2UgJiBSZXNlYXJjaCB8IGBwbGFnaWFyaXNtLWNpdGF0aW9uLWhlbHBlcmAgfCBQbGFnaWFyaXNtIGV4cGxhaW5lZCDigJQgVUdDIHNpbWlsYXJpdHkgbGV2ZWxzLCBleGNsdXNpb25zLCBwYXJhcGhyYXNlIGFuZCBjaXRhdGlvbiBkb25lIGhvbmVzdGx5IHwKfCBDb2xsZWdlICYgUmVzZWFyY2ggfCBgZmluYWwteWVhci1wcm9qZWN0LWhlbHBlcmAgfCBGaW5hbC15ZWFyIHByb2plY3QgZG9uZSB3ZWxsIOKAlCBwcm9qZWN0IHN5bm9wc2lzLCByZXBvcnQgY2hhcHRlcnMsIHRlc3RpbmcgYW5kIHZpdmEgcHJlcGFyYXRpb24gfAp8IEVkdWNhdGlvbiB8IGBoaW5kaS10eXBpbmctaGVscGVyYCB8IEtydXRpIERldiDihpQgVW5pY29kZSBjb252ZXJzaW9uIHdvcmtmbG93LCBmb250L2xheW91dCBjaG9pY2VzLCBnb3Zlcm5tZW50IHR5cGluZy1leGFtIHByZXBhcmF0aW9uIHwKfCBDYXJlZXIgJiBKb2JzIHwgYHJlc3VtZS1mcmVzaGVyLWluZGlhYCB8IEZyZXNoZXIgcmVzdW1lIGZvciBOYXVrcmkvTGlua2VkSW4vSW50ZXJuc2hhbGEg4oCUIHN0cnVjdHVyZSwgb2JqZWN0aXZlLCBwcm9qZWN0cywgQVRTLWZyaWVuZGx5IGZvcm1hdCB8CnwgQ2FyZWVyICYgSm9icyB8IGBmcmVlbGFuY2VyLXByb3Bvc2FsLWluZGlhYCB8IENsaWVudCBwcm9wb3NhbHMgJiBxdW90YXRpb25zIGZvciBJbmRpYW4gZnJlZWxhbmNlcnMg4oCUIHNjb3BlLCBtaWxlc3RvbmVzLCBhZHZhbmNlIGFuZCBVUEkgcGF5bWVudCB0ZXJtcyB8CnwgQ2FyZWVyICYgSm9icyB8IGBlcGYtdWFuLWhlbHBlcmAgfCBFUEYgYW5kIFVBTiBleHBsYWluZWQg4oCUIGFjdGl2YXRpb24sIEtZQywgcGFzc2Jvb2ssIHRyYW5zZmVyIHZzIHdpdGhkcmF3YWwsIGNsYWltIGZvcm0gcm91dGVzIHwKfCBFdmVyeWRheSBJbmRpYSB8IGBtYXJyaWFnZS1iaW9kYXRhLW1ha2VyYCB8IE1hcnJpYWdlIGJpb2RhdGEgZm9ybWF0cyDigJQgdHJhZGl0aW9uYWwsIE11c2xpbSBhbmQgbW9kZXJuIHNob3J0IGZvcm1hdHMgaW4gSGluZGkvRW5nbGlzaCB8CnwgRXZlcnlkYXkgSW5kaWEgfCBgdHJhZmZpYy1jaGFsbGFuLWhlbHBlcmAgfCBDaGVjaywgcGF5IG9yIGNvbnRlc3QgYSB0cmFmZmljIGUtY2hhbGxhbiBzYWZlbHkg4oCUIG9mZmljaWFsIFBhcml2YWhhbiBwb3J0YWwgb25seSwgZmFrZS1TTVMgc2NhbSBwcm90ZWN0aW9uIHwKfCBFdmVyeWRheSBJbmRpYSB8IGBnb3Z0LWZvcm0taGVscGVyYCB8IEZpbGwgdGhlIHJpZ2h0IGdvdmVybm1lbnQgZm9ybSB0aGUgZmlyc3QgdGltZSDigJQgUEFOICg0OUEpLCBBYWRoYWFyIHVwZGF0ZSwgdm90ZXIgSUQgKDYvOCksIGRyaXZpbmcgbGljZW5jZSwgcGFzc3BvcnQgfAp8IEV2ZXJ5ZGF5IEluZGlhIHwgYHdlZGRpbmctcGxhbm5lci1pbmRpYWAgfCBJbmRpYW4gd2VkZGluZyBwbGFubmluZyDigJQgZnVuY3Rpb25zLCBndWVzdCBjb3VudHMsIGJ1ZGdldCBzcGxpdCwgdmVuZG9yIG9yZGVyLCBjb3VudGRvd24gY2hlY2tsaXN0IHwKfCBFdmVyeWRheSBJbmRpYSB8IGBmYXJtZXItaGVscGVyLWluZGlhYCB8IEZhcm1lciBwbGFubmluZyDigJQgbWFuZGkgcHJpY2VzIG5ldCBvZiB0cmFuc3BvcnQsIHNlYXNvbiBraGFyY2hhLCBvZmZpY2lhbCBzY2hlbWUgaW5mb3JtYXRpb24gfAp8IEV2ZXJ5ZGF5IEluZGlhIHwgYHJlbnQtYWdyZWVtZW50LWhlbHBlcmAgfCBSZWFkIGEgaG91c2UgcmVudCBhZ3JlZW1lbnQg4oCUIGNsYXVzZXMgdG8gY2hlY2ssIGRlcG9zaXQgYW5kIHJlZnVuZCwgbm90aWNlIHBlcmlvZCwgc3RhbXAgYmFzaWNzIHwKfCBFdmVyeWRheSBJbmRpYSB8IGB0cmFpbi1qb3VybmV5LXBsYW5uZXItaW5kaWFgIHwgUGxhbiBhIHRyYWluIGpvdXJuZXkg4oCUIHRyYWluL2NsYXNzIGNob2ljZSwgUE5SIHN0YXR1cyAoV0wvUkFDL0NORiksIHRhdGthbCwgam91cm5leS1kYXkgY2hlY2tsaXN0IHwKCioqQ29taW5nIHNvb24gKGhlbHAgd2FudGVkIOKAlCBzZWUgW0NPTlRSSUJVVElORy5tZF0oQ09OVFJJQlVUSU5HLm1kKSk6KioKYGV4YW0tcGxhbm5lci1pbmRpYWAgwrcgYGZyZWVsYW5jZXItcHJvcG9zYWwtaW5kaWFgIMK3IGBkcGRwLWJhc2ljc2AgwrcgYHNob3BrZWVwZXItbGVkZ2VyYCDCtyBgZ292dC1mb3JtLWhlbHBlcmAgwrcgYGhpbmdsaXNoLWNvbnRlbnQtd3JpdGVyYCDCtyBhbmQgMTIrIG1vcmUgbGlzdGVkIGFzIGdvb2QtZmlyc3QtaXNzdWVzLgoKRnVsbCBzZWFyY2hhYmxlIGNhdGFsb2cg4oaSIFtkb2NzL3NraWxscy5tZF0oZG9jcy9za2lsbHMubWQpCgojIyBJbnN0YWxsCgojIyMgQ2xhdWRlIENvZGUgKHBsdWdpbiBtYXJrZXRwbGFjZSkKYGBgCi9wbHVnaW4gbWFya2V0cGxhY2UgYWRkIEZhaXplZS1Bc2FkL0JoYXJhdFNraWxscwpgYGAKCiMjIyBNYW51YWwgKGFueSBhZ2VudCB0aGF0IHN1cHBvcnRzIEFnZW50IFNraWxscykKQ29weSBhbnkgc2tpbGwgZm9sZGVyIGludG8geW91ciBza2lsbHMgZGlyZWN0b3J5OgoKYGBgYmFzaApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL0ZhaXplZS1Bc2FkL0JoYXJhdFNraWxscy5naXQKY3AgLXIgQmhhcmF0U2tpbGxzL3NraWxscy9nc3QtaW52b2ljZS1oZWxwZXIgfi8uY2xhdWRlL3NraWxscy8KY3AgLXIgQmhhcmF0U2tpbGxzL3NraWxscy91cGktcGF5bWVudC1mb2xsb3d1cCB+Ly5jbGF1ZGUvc2tpbGxzLwpgYGAKClRoZW4ganVzdCBhc2sgbmF0dXJhbGx5IOKAlCAqIkdTVCBpbnZvaWNlIGJhbmFuYSBoYWksIGludGVyLXN0YXRlIHNhbGUgaGFpIiogb3IgKiJjbGllbnQga28gVVBJIHBheW1lbnQga2EgcG9saXRlIHJlbWluZGVyIGJoZWpvIiog4oCUIHRoZSByaWdodCBza2lsbCBsb2FkcyBhdXRvbWF0aWNhbGx5LgoKIyMgSG93IGEgc2tpbGwgd29ya3MKCkVhY2ggc2tpbGwgaXMgb25lIGZvbGRlciB3aXRoIG9uZSBgU0tJTEwubWRgIGZpbGUg4oCUIHBsYWluIE1hcmtkb3duLCBubyBjb2RlIHJlcXVpcmVkLgpUaGF0IG1lYW5zICoqYW55b25lIGNhbiBjb250cmlidXRlKio6IGEgdGVhY2hlciBjYW4gYWRkIGEgc2Nob29sIHdvcmtmbG93LCBhIENBIGNhbiBhZGQgYSBHU1Qgd29ya2Zsb3csIGEgc2hvcGtlZXBlciBjYW4gYWRkIGEgbGVkZ2VyIGZvcm1hdC4gSWYgeW91IGNhbiB3cml0ZSBzdGVwcyBpbiBzaW1wbGUgbGFuZ3VhZ2UsIHlvdSBjYW4gc2hpcCBhIHNraWxsLgoKIyMgQ29udHJpYnV0aW5nCgpXZSAqd2FudCogeW91ciBza2lsbC4gU2VlIFtDT05UUklCVVRJTkcubWRdKENPTlRSSUJVVElORy5tZCkgZm9yOgotIFRoZSAqKkhJR0gtcHJpb3JpdHkgbWlzc2luZyBza2lsbHMgbGlzdCoqIChwaWNrIG9uZSwgaXQncyBhIHJlYWR5LW1hZGUgZmlyc3QgUFIpCi0gQSBjb3B5LXBhc3RlIHNraWxsIHRlbXBsYXRlCi0gU2ltcGxlIHJ1bGVzOiBubyBwZXJzb25hbCBkYXRhLCBubyBmYWtlL2luY29ycmVjdCBsZWdhbCBvciB0YXggY2xhaW1zLCBtYXJrIGFueXRoaW5nIHlvdSBhcmUgdW5zdXJlIGFib3V0CgpOZXcgY29udHJpYnV0b3JzOiBsb29rIGZvciBpc3N1ZXMgbGFiZWxsZWQgYGdvb2QgZmlyc3QgaXNzdWVgLgoKIyMgUHJpbmNpcGxlcwoKMS4gKipJbmRpYS1maXJzdCwgbm90IEluZGlhLW9ubHkqKiDigJQgZXZlcnkgc2tpbGwgZXhwbGFpbnMgdGhlIEluZGlhbiBjb250ZXh0IHNvIGFueSB1c2VyIChvciBBSSkgY2FuIGZvbGxvdyBpdC4KMi4gKipQcml2YWN5IGZpcnN0Kiog4oCUIHNraWxscyBtdXN0IG5ldmVyIGFzayBmb3Igb3Igc3RvcmUgQWFkaGFhciBudW1iZXJzLCBQQU4sIGJhbmsgcGFzc3dvcmRzLCBPVFBzIG9yIGFueSBwZXJzb25hbCBpZGVudGlmaWVycy4KMy4gKipIb25lc3QgbGltaXRzKiog4oCUIHRheC9sZWdhbCBza2lsbHMgY2FycnkgYSBjbGVhciBkaXNjbGFpbWVyOiBnZW5lcmFsIGluZm9ybWF0aW9uIG9ubHksIGNvbnN1bHQgYSBDQS9DUy9sYXd5ZXIgZm9yIHlvdXIgc3BlY2lmaWMgY2FzZS4KNC4gKipMYW5ndWFnZSBpcyBhIGZlYXR1cmUqKiDigJQgRW5nbGlzaCwgSGluZ2xpc2ggYW5kIEhpbmRpIGV4YW1wbGVzIGFyZSB3ZWxjb21lLiBBIHNraWxsIHRoYXQgYSBNYWxlZ2FvbiBzaG9wa2VlcGVyIGNhbiB1c2UgYmVhdHMgb25lIG9ubHkgYSBCYW5nYWxvcmUgc3RhcnR1cCBjYW4uCgojIyBNYWludGFpbmVyCgpCdWlsdCBhbmQgbWFpbnRhaW5lZCBieSAqKkFzYWQgRmFpemVlKiogKFtARmFpemVlLUFzYWRdKGh0dHBzOi8vZ2l0aHViLmNvbS9GYWl6ZWUtQXNhZCkpIOKAlCBOb29yIEluZm90ZWNoLCBNYWxlZ2FvbiwgTWFoYXJhc2h0cmEuCgojIyBMaWNlbnNlCgpNSVQg4oCUIHNlZSBbTElDRU5TRV0oTElDRU5TRSkuIFVzZSBpdCwgZm9yayBpdCwgc2hpcCBpdC4KCi0tLQoK4q2QIElmIHRoaXMgaGVscHMgeW91LCBzdGFyIHRoZSByZXBvIOKAlCBpdCBoZWxwcyBvdGhlciBJbmRpYW4gYnVpbGRlcnMgZmluZCBpdC4K
+# BharatSkills 🇮🇳
+
+**India-first AI agent skills for Claude Code, Codex, Cursor and other Agent Skills-compatible tools.**
+
+A drop-in skill bundle that teaches your AI assistant how work actually happens in India — GST invoices, UPI payments, WhatsApp Business conversations, school fees, Hindi typing, Indian exams, PF/ESI payroll, and government paperwork.
+
+> Most agent skill libraries are built for the US: US tax, US payroll, US invoices.
+> An audit of ~84,700 community agent skills found **zero native Hindi skills**.
+> BharatSkills fills that gap — built in India, for India, open to everyone.
+
+## Why this exists
+
+- Anthropic's official Small Business plugin covers US workflows (US tax prep, US payroll) — it has no GST, no UPI, no WhatsApp Business, no DPDP.
+- Global tool/skill collections have no Kruti Dev, no GATE/SSC workflows, no Indian school workflows.
+- Indian SMBs, freelancers, teachers, CAs and students deserve AI skills written for *their* reality — in English, Hinglish and Hindi.
+
+## What's inside (v0.1.0)
+
+| Category | Skill | What it does |
+|---|---|---|
+| Business & Finance | `gst-invoice-helper` | GST invoice structure, CGST/SGST vs IGST logic, HSN/SAC summary, common mistakes |
+| Business & Finance | `upi-payment-followup` | Polite-to-firm UPI payment reminders in English / Hinglish / Hindi |
+| Business & Finance | `salary-slip-india` | Indian salary slip format — PF/ESI/Professional Tax deductions, paid-days/LOP calculation, worked examples |
+| Business & Finance | `loan-emi-helper` | Loan & EMI maths in simple language — reducing vs flat rate, bank vs NBFC total cost, prepayment rules |
+| Business & Finance | `shopkeeper-ledger` | Daily sales & udhaar ledger for small shops — cash/UPI/credit columns, closing cash tally, udhaar ageing |
+| Business & Finance | `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan |
+| Business & Finance | `income-tax-basics-india` | Income tax basics — old vs new regime, 80C/80D, Form 16, AIS/26AS, which ITR form fits |
+| Business & Finance | `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations, step-up SIP, common mistakes |
+| Business & Finance | `gst-registration-helper` | GST registration explained — who must register, turnover thresholds, composition scheme, documents and portal steps |
+| Business & Communication | `whatsapp-business-writer` | WhatsApp replies, offers, order updates and follow-ups the way Indian customers actually chat |
+| Business & Communication | `festival-offer-planner` | Festival offers and campaigns for Indian shops — Diwali, Eid, Rakhi, Onam — timeline, honest offers, ready messages |
+| Business & Communication | `hinglish-content-writer` | Hinglish ad & social copy for Indian businesses — WhatsApp status, Instagram captions, X posts, Google Business posts |
+| Business & Communication | `local-shop-online-helper` | Get a local shop found online — Google Business Profile, WhatsApp catalogue, photos and honest reviews |
+| Education | `school-fee-reminder` | Respectful fee reminders for parents — English / Hindi / Marathi templates, receipt follow-ups |
+| Education | `school-admission-helper` | Admission enquiries, parent replies, document checklists and follow-ups for schools |
+| Education | `exam-planner-india` | GATE/SSC/UPSC study planning — days-and-hours maths, syllabus weight split, mock analysis, revision cycles |
+| Education | `school-timetable-helper` | Weekly school timetable building — subject period split, teacher load, lab doubles, daily proxy planning |
+| Education | `result-sheet-helper` | Class result sheets — marks checks, totals, percentage, division/grade, rank and a one-page summary |
+| Education | `scholarship-finder-india` | Find and apply for scholarships — NSP and state portals, document set, deadline discipline |
+| College & Research | `thesis-synopsis-helper` | Write a PhD/MPhil synopsis — standard sections, research gap, objectives, methodology and your university's format |
+| College & Research | `thesis-writer-helper` | Structure and finish a thesis — front matter, chapter skeleton, submission path to Shodhganga |
+| College & Research | `research-paper-helper` | Write a research paper — IMRaD structure, abstract, IEEE vs APA references, choosing a genuine journal |
+| College & Research | `plagiarism-citation-helper` | Plagiarism explained — UGC similarity levels, exclusions, paraphrase and citation done honestly |
+| College & Research | `final-year-project-helper` | Final-year project done well — project synopsis, report chapters, testing and viva preparation |
+| Education | `hindi-typing-helper` | Kruti Dev ↔ Unicode conversion workflow, font/layout choices, government typing-exam preparation |
+| Career & Jobs | `resume-fresher-india` | Fresher resume for Naukri/LinkedIn/Internshala — structure, objective, projects, ATS-friendly format |
+| Career & Jobs | `freelancer-proposal-india` | Client proposals & quotations for Indian freelancers — scope, milestones, advance and UPI payment terms |
+| Career & Jobs | `epf-uan-helper` | EPF and UAN explained — activation, KYC, passbook, transfer vs withdrawal, claim form routes |
+| Everyday India | `marriage-biodata-maker` | Marriage biodata formats — traditional, Muslim and modern short formats in Hindi/English |
+| Everyday India | `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official Parivahan portal only, fake-SMS scam protection |
+| Everyday India | `govt-form-helper` | Fill the right government form the first time — PAN (49A), Aadhaar update, voter ID (6/8), driving licence, passport |
+| Everyday India | `wedding-planner-india` | Indian wedding planning — functions, guest counts, budget split, vendor order, countdown checklist |
+| Everyday India | `farmer-helper-india` | Farmer planning — mandi prices net of transport, season kharcha, official scheme information |
+| Everyday India | `rent-agreement-helper` | Read a house rent agreement — clauses to check, deposit and refund, notice period, stamp basics |
+| Everyday India | `train-journey-planner-india` | Plan a train journey — train/class choice, PNR status (WL/RAC/CNF), tatkal, journey-day checklist |
+
+**Coming soon (help wanted — see [CONTRIBUTING.md](CONTRIBUTING.md)):**
+`exam-planner-india` · `freelancer-proposal-india` · `dpdp-basics` · `shopkeeper-ledger` · `govt-form-helper` · `hinglish-content-writer` · and 12+ more listed as good-first-issues.
+
+Full searchable catalog → [docs/skills.md](docs/skills.md)
+
+## Install
+
+### Claude Code (plugin marketplace)
+```
+/plugin marketplace add Faizee-Asad/BharatSkills
+```
+
+### Manual (any agent that supports Agent Skills)
+Copy any skill folder into your skills directory:
+
+```bash
+git clone https://github.com/Faizee-Asad/BharatSkills.git
+cp -r BharatSkills/skills/gst-invoice-helper ~/.claude/skills/
+cp -r BharatSkills/skills/upi-payment-followup ~/.claude/skills/
+```
+
+Then just ask naturally — *"GST invoice banana hai, inter-state sale hai"* or *"client ko UPI payment ka polite reminder bhejo"* — the right skill loads automatically.
+
+## How a skill works
+
+Each skill is one folder with one `SKILL.md` file — plain Markdown, no code required.
+That means **anyone can contribute**: a teacher can add a school workflow, a CA can add a GST workflow, a shopkeeper can add a ledger format. If you can write steps in simple language, you can ship a skill.
+
+## Contributing
+
+We *want* your skill. See [CONTRIBUTING.md](CONTRIBUTING.md) for:
+- The **HIGH-priority missing skills list** (pick one, it's a ready-made first PR)
+- A copy-paste skill template
+- Simple rules: no personal data, no fake/incorrect legal or tax claims, mark anything you are unsure about
+
+New contributors: look for issues labelled `good first issue`.
+
+## Principles
+
+1. **India-first, not India-only** — every skill explains the Indian context so any user (or AI) can follow it.
+2. **Privacy first** — skills must never ask for or store Aadhaar numbers, PAN, bank passwords, OTPs or any personal identifiers.
+3. **Honest limits** — tax/legal skills carry a clear disclaimer: general information only, consult a CA/CS/lawyer for your specific case.
+4. **Language is a feature** — English, Hinglish and Hindi examples are welcome. A skill that a Malegaon shopkeeper can use beats one only a Bangalore startup can.
+
+## Maintainer
+
+Built and maintained by **Asad Faizee** ([@Faizee-Asad](https://github.com/Faizee-Asad)) — Noor Infotech, Malegaon, Maharashtra.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Use it, fork it, ship it.
+
+---
+
+⭐ If this helps you, star the repo — it helps other Indian builders find it.
