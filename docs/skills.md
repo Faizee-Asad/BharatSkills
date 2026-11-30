@@ -1,1 +1,75 @@
-IyBTa2lsbHMgQ2F0YWxvZwoKU2VhcmNoYWJsZSBsaXN0IG9mIGV2ZXJ5IHNraWxsIGluIEJoYXJhdFNraWxscy4gT25lIHNraWxsID0gb25lIGZvbGRlciBpbiBgc2tpbGxzL2AuCgojIyBCdXNpbmVzcyAmIEZpbmFuY2UKCnwgU2tpbGwgfCBVc2UgaXQgd2hlbiB5b3UgbmVlZCB0b+KApiB8IExhbmd1YWdlcyB8CnwtLS18LS0tfC0tLXwKfCBgZ3N0LWludm9pY2UtaGVscGVyYCB8IENyZWF0ZSBvciBjaGVjayBhIEdTVCBpbnZvaWNlIOKAlCB0YXggc3BsaXQsIHBsYWNlIG9mIHN1cHBseSwgSFNOL1NBQyBzdW1tYXJ5IHwgRW5nbGlzaCB8CnwgYHVwaS1wYXltZW50LWZvbGxvd3VwYCB8IFJlbWluZCBhIGN1c3RvbWVyL2NsaWVudCB0byBwYXkgYnkgVVBJIOKAlCBwb2xpdGVseSBmaXJzdCwgZmlybWx5IGxhdGVyIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCDCtyBIaW5kaSB8CnwgYHNhbGFyeS1zbGlwLWluZGlhYCB8IENyZWF0ZSBvciBjaGVjayBhbiBJbmRpYW4gc2FsYXJ5IHNsaXAg4oCUIFBGL0VTSS9Qcm9mZXNzaW9uYWwgVGF4IGRlZHVjdGlvbnMsIHBhaWQgZGF5cyAmIG5ldCBwYXkgfCBFbmdsaXNoIHwKfCBgbG9hbi1lbWktaGVscGVyYCB8IFVuZGVyc3RhbmQsIGNhbGN1bGF0ZSBhbmQgY29tcGFyZSBsb2FucyAmIEVNSXMg4oCUIHJlZHVjaW5nIHZzIGZsYXQgcmF0ZSwgdG90YWwgY29zdCwgcHJlcGF5bWVudCB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBzaG9wa2VlcGVyLWxlZGdlcmAgfCBLZWVwIGEgZGFpbHkgc2FsZXMgJiB1ZGhhYXIgbGVkZ2VyIOKAlCBjYXNoL1VQSS9jcmVkaXQgc2FsZXMsIGNsb3NpbmcgdGFsbHksIHVkaGFhciByZWNvdmVyeSAmIGFnZWluZyB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBkcGRwLWJhc2ljc2AgfCBEUERQIEFjdCBwcml2YWN5IGJhc2ljcyBmb3Igc21hbGwgYnVzaW5lc3NlcyDigJQgY29uc2VudCAmIG5vdGljZSwgcmV0ZW50aW9uICYgZGVsZXRpb24sIGNoaWxkcmVuJ3MgZGF0YSwgYnJlYWNoIHBsYW4sIHJlYWR5IHRlbXBsYXRlcyB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBpbmNvbWUtdGF4LWJhc2ljcy1pbmRpYWAgfCBJbmNvbWUgdGF4IGJhc2ljcyBmb3Igc2FsYXJpZWQgYW5kIHNtYWxsIGVhcm5lcnMg4oCUIG9sZCB2cyBuZXcgcmVnaW1lLCA4MEMvODBELCBGb3JtIDE2LCBBSVMvMjZBUywgSVRSIGZvcm1zIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYHNpcC1pbnZlc3RtZW50LWJhc2ljc2AgfCBNdXR1YWwgZnVuZCBTSVAgYmFzaWNzIGZvciBmaXJzdC10aW1lIGludmVzdG9ycyDigJQgY29tcG91bmRpbmcgaWxsdXN0cmF0aW9ucyAobm90IHByb21pc2VzKSwgc3RlcC11cCBTSVAsIG1pc3Rha2VzIHRvIGF2b2lkIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYGdzdC1yZWdpc3RyYXRpb24taGVscGVyYCB8IEdTVCByZWdpc3RyYXRpb24gZXhwbGFpbmVkIOKAlCB0aHJlc2hvbGQgdGVzdCwgbWFuZGF0b3J5IHRyaWdnZXJzLCByZWd1bGFyIHZzIGNvbXBvc2l0aW9uLCBkb2N1bWVudHMgYW5kIGFwcGxpY2F0aW9uIHN0ZXBzIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CgojIyBCdXNpbmVzcyAmIENvbW11bmljYXRpb24KCnwgU2tpbGwgfCBVc2UgaXQgd2hlbiB5b3UgbmVlZCB0b+KApiB8IExhbmd1YWdlcyB8CnwtLS18LS0tfC0tLXwKfCBgd2hhdHNhcHAtYnVzaW5lc3Mtd3JpdGVyYCB8IFJlcGx5IHRvIGN1c3RvbWVycyBvbiBXaGF0c0FwcCwgc2VuZCBvZmZlcnMsIG9yZGVyIHVwZGF0ZXMgYW5kIGZvbGxvdy11cHMgfCBFbmdsaXNoIMK3IEhpbmdsaXNoIMK3IEhpbmRpIHwKfCBgZmVzdGl2YWwtb2ZmZXItcGxhbm5lcmAgfCBQbGFuIGZlc3RpdmFsIG9mZmVycyBhbmQgY2FtcGFpZ25zIOKAlCB0aW1lbGluZSwgaG9uZXN0IGRpc2NvdW50IGRlc2lnbiwgZ3JlZXRpbmcgKyBvZmZlciBtZXNzYWdlcyB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBoaW5nbGlzaC1jb250ZW50LXdyaXRlcmAgfCBXcml0ZSBIaW5nbGlzaCBhZCAmIHNvY2lhbCBjb3B5IOKAlCBXaGF0c0FwcCBzdGF0dXMsIEluc3RhZ3JhbS9GYWNlYm9vayBjYXB0aW9ucywgWCBwb3N0cywgR29vZ2xlIEJ1c2luZXNzIHBvc3RzIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYGxvY2FsLXNob3Atb25saW5lLWhlbHBlcmAgfCBHZXQgYSBsb2NhbCBzaG9wIGZvdW5kIG9ubGluZSDigJQgR29vZ2xlIEJ1c2luZXNzIFByb2ZpbGUgc2V0dXAsIFdoYXRzQXBwIEJ1c2luZXNzIGNhdGFsb2d1ZSwgcGhvdG9zLCBob25lc3QgcmV2aWV3cyB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAoKIyMgRWR1Y2F0aW9uCgp8IFNraWxsIHwgVXNlIGl0IHdoZW4geW91IG5lZWQgdG/igKYgfCBMYW5ndWFnZXMgfAp8LS0tfC0tLXwtLS18CnwgYHNjaG9vbC1mZWUtcmVtaW5kZXJgIHwgU2VuZCBhIHNjaG9vbC9jb2xsZWdlIGZlZSByZW1pbmRlciB0byBwYXJlbnRzIGFuZCBmb2xsb3cgdXAgb24gcmVjZWlwdHMgfCBFbmdsaXNoIMK3IEhpbmRpIMK3IE1hcmF0aGkgfAp8IGBoaW5kaS10eXBpbmctaGVscGVyYCB8IENvbnZlcnQgS3J1dGkgRGV2IOKGlCBVbmljb2RlLCBjaG9vc2UgdGhlIHJpZ2h0IEhpbmRpIGZvbnQvbGF5b3V0LCBwcmVwYXJlIGZvciB0eXBpbmcgZXhhbXMgfCBFbmdsaXNoIMK3IEhpbmRpIHwKfCBgc2Nob29sLWFkbWlzc2lvbi1oZWxwZXJgIHwgSGFuZGxlIGFkbWlzc2lvbiBlbnF1aXJpZXMg4oCUIHBhcmVudCByZXBsaWVzLCBkb2N1bWVudCBjaGVja2xpc3QsIGZvbGxvdy11cHMsIGNvbmZpcm1hdGlvbiB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBleGFtLXBsYW5uZXItaW5kaWFgIHwgUGxhbiBHQVRFL1NTQy9VUFNDIHByZXBhcmF0aW9uIOKAlCBzdHVkeSB0aW1ldGFibGUsIHN5bGxhYnVzIHRyYWNraW5nLCBtb2NrIHNjb3JlIGFuYWx5c2lzLCByZXZpc2lvbiBjeWNsZXMgfCBFbmdsaXNoIMK3IEhpbmdsaXNoIHwKfCBgc2Nob29sLXRpbWV0YWJsZS1oZWxwZXJgIHwgQnVpbGQgYSB3ZWVrbHkgc2Nob29sIHRpbWV0YWJsZSDigJQgc3ViamVjdCBwZXJpb2Qgc3BsaXQsIHRlYWNoZXIgbG9hZCBiYWxhbmNpbmcsIGxhYiBkb3VibGUtcGVyaW9kcywgZGFpbHkgc3Vic3RpdHV0aW9uIChwcm94eSkgcGxhbiB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGByZXN1bHQtc2hlZXQtaGVscGVyYCB8IFByZXBhcmUgYSBjbGFzcyByZXN1bHQgc2hlZXQg4oCUIG1hcmtzIGVudHJ5IGNoZWNrcywgdG90YWxzLCBwZXJjZW50YWdlLCBkaXZpc2lvbi9ncmFkZSwgcmFuaywgb25lLXBhZ2Ugc3VtbWFyeSB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBzY2hvbGFyc2hpcC1maW5kZXItaW5kaWFgIHwgRmluZCBhbmQgYXBwbHkgZm9yIHNjaG9sYXJzaGlwcyDigJQgTlNQIGFuZCBzdGF0ZSBwb3J0YWxzLCBjb3JlIGRvY3VtZW50IHNldCwgdmVyaWZpY2F0aW9uIGNoYWluLCBkZWFkbGluZSBkaXNjaXBsaW5lIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CgojIyBDb2xsZWdlICYgUmVzZWFyY2gKCnwgU2tpbGwgfCBVc2UgaXQgd2hlbiB5b3UgbmVlZCB0b+KApiB8IExhbmd1YWdlcyB8CnwtLS18LS0tfC0tLXwKfCBgdGhlc2lzLXN5bm9wc2lzLWhlbHBlcmAgfCBXcml0ZSBhIFBoRC9NUGhpbCBzeW5vcHNpcyDigJQgc3RhbmRhcmQgc2VjdGlvbnMsIHJlc2VhcmNoIGdhcCwgb2JqZWN0aXZlcywgbWV0aG9kb2xvZ3ksIHRpbWVsaW5lLCBhbmQgeW91ciB1bml2ZXJzaXR5J3Mgb3duIGZvcm1hdCB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGB0aGVzaXMtd3JpdGVyLWhlbHBlcmAgfCBTdHJ1Y3R1cmUgYW5kIGZpbmlzaCBhIHRoZXNpcyDigJQgZnJvbnQgbWF0dGVyIG9yZGVyLCBjaGFwdGVyIHNrZWxldG9uLCBhbmQgdGhlIHN1Ym1pc3Npb24gcGF0aCBmcm9tIHByZS1zdWJtaXNzaW9uIHNlbWluYXIgdG8gU2hvZGhnYW5nYSB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGByZXNlYXJjaC1wYXBlci1oZWxwZXJgIHwgV3JpdGUgYSByZXNlYXJjaCBwYXBlciDigJQgSU1SYUQgc3RydWN0dXJlLCBhYnN0cmFjdCBhbmQga2V5d29yZHMsIElFRUUgdnMgQVBBIHJlZmVyZW5jaW5nLCBjaG9vc2luZyBhIGdlbnVpbmUgam91cm5hbCB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBwbGFnaWFyaXNtLWNpdGF0aW9uLWhlbHBlcmAgfCBVbmRlcnN0YW5kIHBsYWdpYXJpc20gaG9uZXN0bHkg4oCUIFVHQyBzaW1pbGFyaXR5IGxldmVscywgZXhjbHVzaW9ucywgcGFyYXBocmFzaW5nIGFuZCBjaXRpbmcsIHJlYWRpbmcgYSBzaW1pbGFyaXR5IHJlcG9ydCB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBmaW5hbC15ZWFyLXByb2plY3QtaGVscGVyYCB8IERvIGEgZmluYWwteWVhciBwcm9qZWN0IHdlbGwg4oCUIHByb2plY3Qgc3lub3BzaXMsIHJlcG9ydCBjaGFwdGVycywgZGlhZ3JhbXMgYW5kIHRlc3RpbmcsIHZpdmEgcHJlcGFyYXRpb24gfCBFbmdsaXNoIMK3IEhpbmdsaXNoIHwKCiMjIENhcmVlciAmIEpvYnMKCnwgU2tpbGwgfCBVc2UgaXQgd2hlbiB5b3UgbmVlZCB0b+KApiB8IExhbmd1YWdlcyB8CnwtLS18LS0tfC0tLXwKfCBgcmVzdW1lLWZyZXNoZXItaW5kaWFgIHwgQnVpbGQgYSBmcmVzaGVyIHJlc3VtZSBmb3IgTmF1a3JpLCBMaW5rZWRJbiBvciBJbnRlcm5zaGFsYSDigJQgb2JqZWN0aXZlLCBwcm9qZWN0cywgQVRTLWZyaWVuZGx5IGZvcm1hdCB8IEVuZ2xpc2ggfAp8IGBmcmVlbGFuY2VyLXByb3Bvc2FsLWluZGlhYCB8IFdyaXRlIGEgY2xpZW50IHByb3Bvc2FsICYgcXVvdGF0aW9uIOKAlCBzY29wZSwgbWlsZXN0b25lcywgYWR2YW5jZSwgcmV2aXNpb25zIGFuZCBwYXltZW50IHRlcm1zIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYGVwZi11YW4taGVscGVyYCB8IFVuZGVyc3RhbmQgRVBGIGFuZCBVQU4g4oCUIGFjdGl2YXRpb24sIEtZQywgcGFzc2Jvb2ssIHRyYW5zZmVyIHZzIHdpdGhkcmF3YWwsIGFuZCB3aGljaCBjbGFpbSBmb3JtIGZpdHMgfCBFbmdsaXNoIMK3IEhpbmdsaXNoIHwKCiMjIEV2ZXJ5ZGF5IEluZGlhCgp8IFNraWxsIHwgVXNlIGl0IHdoZW4geW91IG5lZWQgdG/igKYgfCBMYW5ndWFnZXMgfAp8LS0tfC0tLXwtLS18CnwgYG1hcnJpYWdlLWJpb2RhdGEtbWFrZXJgIHwgTWFrZSBhIG1hcnJpYWdlIGJpb2RhdGEg4oCUIHRyYWRpdGlvbmFsLCBNdXNsaW0gb3IgbW9kZXJuIHNob3J0IGZvcm1hdCB8IEVuZ2xpc2ggwrcgSGluZGkgfAp8IGB0cmFmZmljLWNoYWxsYW4taGVscGVyYCB8IENoZWNrLCBwYXkgb3IgY29udGVzdCBhIHRyYWZmaWMgZS1jaGFsbGFuIHNhZmVseSDigJQgb2ZmaWNpYWwgcG9ydGFsIG9ubHksIGZha2UtU01TIHNjYW0gY2hlY2sgfCBFbmdsaXNoIMK3IEhpbmdsaXNoIHwKfCBgZ292dC1mb3JtLWhlbHBlcmAgfCBGaWxsIHRoZSByaWdodCBnb3Zlcm5tZW50IGZvcm0gdGhlIGZpcnN0IHRpbWUg4oCUIFBBTiAoRm9ybSA0OUEpLCBBYWRoYWFyIHVwZGF0ZSwgdm90ZXIgSUQgKEZvcm0gNi84KSwgZHJpdmluZyBsaWNlbmNlLCBwYXNzcG9ydDsgcmVqZWN0aW9uIGZpeGVzIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYHdlZGRpbmctcGxhbm5lci1pbmRpYWAgfCBQbGFuIGFuIEluZGlhbiB3ZWRkaW5nIOKAlCBmdW5jdGlvbnMsIGd1ZXN0IGNvdW50cywgYnVkZ2V0IHNwbGl0LCB2ZW5kb3IgYm9va2luZyBvcmRlciwgY291bnRkb3duIGNoZWNrbGlzdCB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGBmYXJtZXItaGVscGVyLWluZGlhYCB8IFBsYW4gZmFybSBkZWNpc2lvbnMg4oCUIGNvbXBhcmUgbWFuZGkgcHJpY2VzIG5ldCBvZiB0cmFuc3BvcnQsIHNlYXNvbiBraGFyY2hhIHNoZWV0LCBvZmZpY2lhbCBzY2hlbWUgaW5mb3JtYXRpb24gb25seSB8IEVuZ2xpc2ggwrcgSGluZ2xpc2ggfAp8IGByZW50LWFncmVlbWVudC1oZWxwZXJgIHwgUmVhZCBhIGhvdXNlIHJlbnQgYWdyZWVtZW50IOKAlCBjbGF1c2VzIHRvIGNoZWNrLCBkZXBvc2l0IGFuZCByZWZ1bmQgcnVsZSwgbm90aWNlIGFuZCBsb2NrLWluLCBzdGFtcC9yZWdpc3RyYXRpb24gYmFzaWNzIHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CnwgYHRyYWluLWpvdXJuZXktcGxhbm5lci1pbmRpYWAgfCBQbGFuIGFuIEluZGlhbiBSYWlsd2F5cyBqb3VybmV5IOKAlCB0cmFpbiBhbmQgY2xhc3MgY2hvaWNlLCBQTlIgc3RhdHVzIChXTC9SQUMvQ05GKSwgdGF0a2FsIG1ldGhvZCwgam91cm5leS1kYXkgY2hlY2tsaXN0IHwgRW5nbGlzaCDCtyBIaW5nbGlzaCB8CgotLS0KCiMjIFdhbnRlZCAobm90IHlldCBidWlsdCkKClNlZSB0aGUgSElHSC1wcmlvcml0eSBsaXN0IGluIFtDT05UUklCVVRJTkcubWRdKC4uL0NPTlRSSUJVVElORy5tZCkg4oCUIHBpY2sgb25lIGFuZApvcGVuIGFuIGlzc3VlIHRvIGNsYWltIGl0LiBFdmVyeSB3YW50ZWQgc2tpbGwgdGhlcmUgaXMgYSByZWFkeS1tYWRlIGZpcnN0IGNvbnRyaWJ1dGlvbi4K
+# Skills Catalog
+
+Searchable list of every skill in BharatSkills. One skill = one folder in `skills/`.
+
+## Business & Finance
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `gst-invoice-helper` | Create or check a GST invoice — tax split, place of supply, HSN/SAC summary | English |
+| `upi-payment-followup` | Remind a customer/client to pay by UPI — politely first, firmly later | English · Hinglish · Hindi |
+| `salary-slip-india` | Create or check an Indian salary slip — PF/ESI/Professional Tax deductions, paid days & net pay | English |
+| `loan-emi-helper` | Understand, calculate and compare loans & EMIs — reducing vs flat rate, total cost, prepayment | English · Hinglish |
+| `shopkeeper-ledger` | Keep a daily sales & udhaar ledger — cash/UPI/credit sales, closing tally, udhaar recovery & ageing | English · Hinglish |
+| `dpdp-basics` | DPDP Act privacy basics for small businesses — consent & notice, retention & deletion, children's data, breach plan, ready templates | English · Hinglish |
+| `income-tax-basics-india` | Income tax basics for salaried and small earners — old vs new regime, 80C/80D, Form 16, AIS/26AS, ITR forms | English · Hinglish |
+| `sip-investment-basics` | Mutual fund SIP basics for first-time investors — compounding illustrations (not promises), step-up SIP, mistakes to avoid | English · Hinglish |
+| `gst-registration-helper` | GST registration explained — threshold test, mandatory triggers, regular vs composition, documents and application steps | English · Hinglish |
+
+## Business & Communication
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `whatsapp-business-writer` | Reply to customers on WhatsApp, send offers, order updates and follow-ups | English · Hinglish · Hindi |
+| `festival-offer-planner` | Plan festival offers and campaigns — timeline, honest discount design, greeting + offer messages | English · Hinglish |
+| `hinglish-content-writer` | Write Hinglish ad & social copy — WhatsApp status, Instagram/Facebook captions, X posts, Google Business posts | English · Hinglish |
+| `local-shop-online-helper` | Get a local shop found online — Google Business Profile setup, WhatsApp Business catalogue, photos, honest reviews | English · Hinglish |
+
+## Education
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `school-fee-reminder` | Send a school/college fee reminder to parents and follow up on receipts | English · Hindi · Marathi |
+| `hindi-typing-helper` | Convert Kruti Dev ↔ Unicode, choose the right Hindi font/layout, prepare for typing exams | English · Hindi |
+| `school-admission-helper` | Handle admission enquiries — parent replies, document checklist, follow-ups, confirmation | English · Hinglish |
+| `exam-planner-india` | Plan GATE/SSC/UPSC preparation — study timetable, syllabus tracking, mock score analysis, revision cycles | English · Hinglish |
+| `school-timetable-helper` | Build a weekly school timetable — subject period split, teacher load balancing, lab double-periods, daily substitution (proxy) plan | English · Hinglish |
+| `result-sheet-helper` | Prepare a class result sheet — marks entry checks, totals, percentage, division/grade, rank, one-page summary | English · Hinglish |
+| `scholarship-finder-india` | Find and apply for scholarships — NSP and state portals, core document set, verification chain, deadline discipline | English · Hinglish |
+
+## College & Research
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `thesis-synopsis-helper` | Write a PhD/MPhil synopsis — standard sections, research gap, objectives, methodology, timeline, and your university's own format | English · Hinglish |
+| `thesis-writer-helper` | Structure and finish a thesis — front matter order, chapter skeleton, and the submission path from pre-submission seminar to Shodhganga | English · Hinglish |
+| `research-paper-helper` | Write a research paper — IMRaD structure, abstract and keywords, IEEE vs APA referencing, choosing a genuine journal | English · Hinglish |
+| `plagiarism-citation-helper` | Understand plagiarism honestly — UGC similarity levels, exclusions, paraphrasing and citing, reading a similarity report | English · Hinglish |
+| `final-year-project-helper` | Do a final-year project well — project synopsis, report chapters, diagrams and testing, viva preparation | English · Hinglish |
+
+## Career & Jobs
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `resume-fresher-india` | Build a fresher resume for Naukri, LinkedIn or Internshala — objective, projects, ATS-friendly format | English |
+| `freelancer-proposal-india` | Write a client proposal & quotation — scope, milestones, advance, revisions and payment terms | English · Hinglish |
+| `epf-uan-helper` | Understand EPF and UAN — activation, KYC, passbook, transfer vs withdrawal, and which claim form fits | English · Hinglish |
+
+## Everyday India
+
+| Skill | Use it when you need to… | Languages |
+|---|---|---|
+| `marriage-biodata-maker` | Make a marriage biodata — traditional, Muslim or modern short format | English · Hindi |
+| `traffic-challan-helper` | Check, pay or contest a traffic e-challan safely — official portal only, fake-SMS scam check | English · Hinglish |
+| `govt-form-helper` | Fill the right government form the first time — PAN (Form 49A), Aadhaar update, voter ID (Form 6/8), driving licence, passport; rejection fixes | English · Hinglish |
+| `wedding-planner-india` | Plan an Indian wedding — functions, guest counts, budget split, vendor booking order, countdown checklist | English · Hinglish |
+| `farmer-helper-india` | Plan farm decisions — compare mandi prices net of transport, season kharcha sheet, official scheme information only | English · Hinglish |
+| `rent-agreement-helper` | Read a house rent agreement — clauses to check, deposit and refund rule, notice and lock-in, stamp/registration basics | English · Hinglish |
+| `train-journey-planner-india` | Plan an Indian Railways journey — train and class choice, PNR status (WL/RAC/CNF), tatkal method, journey-day checklist | English · Hinglish |
+
+---
+
+## Wanted (not yet built)
+
+See the HIGH-priority list in [CONTRIBUTING.md](../CONTRIBUTING.md) — pick one and
+open an issue to claim it. Every wanted skill there is a ready-made first contribution.
