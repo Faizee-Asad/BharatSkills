@@ -1,1 +1,158 @@
-LS0tCm5hbWU6IHRoZXNpcy13cml0ZXItaGVscGVyCmRlc2NyaXB0aW9uOiBIZWxwIGEgUGhEIG9yIFBHIHNjaG9sYXIgaW4gSW5kaWEgc3RydWN0dXJlIGFuZCBmaW5pc2ggYSB0aGVzaXMg4oCUIGZyb250IG1hdHRlciBvcmRlciwgY2hhcHRlciBza2VsZXRvbiwgZm9ybWF0dGluZyBkaXNjaXBsaW5lIGFuZCB0aGUgc3VibWlzc2lvbiBwYXRoIGZyb20gcHJlLXN1Ym1pc3Npb24gc2VtaW5hciB0byBTaG9kaGdhbmdhLiBVc2Ugd2hlbiB0aGUgdXNlciBhc2tzICJ0aGVzaXMga2Fpc2UgbGlraHUiLCAidGhlc2lzIGtlIGNoYXB0ZXJzIGt5YSBob3RlIGhhaW4iLCAidGhlc2lzIGZvcm1hdCBreWEgaGFpIiwgInRoZXNpcyBzdWJtaXQga2FybmUga2EgcHJvY2VzcyIsIG9yICJTaG9kaGdhbmdhIGt5YSBoYWkiLgotLS0KCiMgVGhlc2lzIFdyaXRlciBIZWxwZXIgSW5kaWEKCkZvciBQaEQgYW5kIHJlc2VhcmNoLVBHIHNjaG9sYXJzIHR1cm5pbmcgeWVhcnMgb2Ygd29yayBpbnRvIG9uZQpkb2N1bWVudCBhIHVuaXZlcnNpdHkgd2lsbCBhY2NlcHQuIEEgdGhlc2lzIGlzIGp1ZGdlZCB0d2ljZTogb25jZQpmb3IgdGhlIHJlc2VhcmNoLCBhbmQgb25jZSBmb3IgdGhlIGRvY3VtZW50IOKAlCBjaGFwdGVycyBpbiB0aGUKZXhwZWN0ZWQgb3JkZXIsIGZyb250IG1hdHRlciBjb21wbGV0ZSwgcmVmZXJlbmNlcyBpbiBvbmUgc3R5bGUsCmFuZCB0aGUgc3VibWlzc2lvbiBzdGVwcyBkb25lIGluIHNlcXVlbmNlLiBUaGlzIHNraWxsIGhhbmRsZXMgdGhlCmRvY3VtZW50IGFuZCB0aGUgc2VxdWVuY2UsIHNvIHRoZSByZXNlYXJjaCBjYW4gc3BlYWsgZm9yIGl0c2VsZi4KCj4gR2VuZXJhbCBpbmZvcm1hdGlvbiBvbmx5LiBUaGVzaXMgZm9ybWF0LCBwYWdlIGxpbWl0cywgZXhhbWluZXIKPiBydWxlcyBhbmQgc3VibWlzc2lvbiBzdGVwcyBmb2xsb3cgeW91ciB1bml2ZXJzaXR5J3Mgb3JkaW5hbmNlCj4gdW5kZXIgdGhlIFVHQyBQaEQgUmVndWxhdGlvbnMgKDIwMjIpLiBZb3VyIG9yZGluYW5jZSBhbmQgeW91cgo+IHN1cGVydmlzb3Igb3ZlcnJpZGUgYW55dGhpbmcgaGVyZS4KCiMjIFdoZW4gdG8gdXNlIHRoaXMgc2tpbGwKLSAiVGhlc2lzIGxpa2huYSBzaHVydSBrYXJuYSBoYWkg4oCUIHN0cnVjdHVyZSBreWEgaG9nYSIKLSAiRnJvbnQgcGFnZXMga2lzIG9yZGVyIG1lIGFhdGUgaGFpbiIKLSAiQ2hhcHRlciAzIG1ldGhvZG9sb2d5IG1lIGt5YSBsaWtodGUgaGFpbiIKLSAiVGhlc2lzIHN1Ym1pdCBrYXJuZSBzZSBwZWhsZSBreWEta3lhIGhvdGEgaGFpIgotICJQcmUtc3VibWlzc2lvbiBzZW1pbmFyIC8gU2hvZGhnYW5nYSBreWEgaG90YSBoYWkiCgojIyBXaGF0IHlvdSBuZWVkIGZyb20gdGhlIHVzZXIKLSBEZWdyZWUsIHN1YmplY3QsIHVuaXZlcnNpdHksIGFuZCBpdHMgdGhlc2lzIGZvcm1hdCBzaGVldCBpZiBhbnkKLSBBcHByb3ZlZCBzeW5vcHNpcyAvIHRvcGljIGFuZCB0aGUgY2hhcHRlciBwbGFuLCBpZiBmaXhlZAotIFdoZXJlIHRoZXkgYXJlOiBzdGFydGluZywgbWlkLXdheSwgb3IgZmluYWwgZHJhZnQgc3RhZ2UKLSBUaGVpciB1bml2ZXJzaXR5J3Mgc2ltaWxhcml0eSBsaW1pdCBhbmQgcmVxdWlyZWQgY2l0YXRpb24gc3R5bGUKCk5ldmVyIGFzayBmb3Igb3Igc3RvcmUgcG9ydGFsIHBhc3N3b3JkcywgT1RQcyBvciBwZXJzb25hbCBJRApudW1iZXJzLiBQbGFubmluZyBhIHRoZXNpcyBuZWVkcyBpdHMgc3RydWN0dXJlIGFuZCBydWxlcywgbmV2ZXIKY3JlZGVudGlhbHMuCgojIyBUaGUgZG9jdW1lbnQg4oCUIHRocmVlIHBhcnRzCgojIyMgMS4gRnJvbnQgbWF0dGVyIChpbiB0aGlzIGNvbW1vbiBvcmRlcikKMS4gQ292ZXIgLyB0aXRsZSBwYWdlIOKAlCB0aXRsZSwgc2Nob2xhciwgZGVncmVlLCBkZXBhcnRtZW50LAogICB1bml2ZXJzaXR5LCB5ZWFyICgic3VibWl0dGVkIGluIHBhcnRpYWwgZnVsZmlsbWVudOKApiIgd29yZGluZwogICBhcyB5b3VyIG9yZGluYW5jZSBnaXZlcyBpdCkKMi4gVGhlc2lzIGFwcHJvdmFsIC8gY2VydGlmaWNhdGUgcGFnZXMKMy4gUGxhZ2lhcmlzbS1jb21wbGlhbmNlIHN0YXRlbWVudCAvIGNlcnRpZmljYXRlICh5b3VyIHVuaXZlcnNpdHkKICAgaXNzdWVzIG9yIHJlcXVpcmVzIHRoaXMgd2l0aCB0aGUgc2ltaWxhcml0eSByZXBvcnQpCjQuIENvcHlyaWdodCBwYWdlLCB3aGVyZSByZXF1aXJlZAo1LiBEZWNsYXJhdGlvbiBieSB0aGUgc2Nob2xhcgo2LiBDZXJ0aWZpY2F0ZSBmcm9tIHRoZSBzdXBlcnZpc29yCjcuIEFja25vd2xlZGdlbWVudHMKOC4gQWJzdHJhY3Qg4oCUIGEgY29uY2lzZSBzdW1tYXJ5IG9mIHNjb3BlLCBtZXRob2QsIHJlc3VsdHMgYW5kCiAgIGNvbmNsdXNpb25zOyBtYW55IGd1aWRlbGluZXMga2VlcCBpdCB0byBhYm91dCAx4oCTMiBwYWdlcywKICAgcmVmZXJlbmNlLWZyZWUKOS4gVGFibGUgb2YgY29udGVudHMKMTAuIExpc3Qgb2YgZmlndXJlcywgbGlzdCBvZiB0YWJsZXMsIGxpc3Qgb2YgYWJicmV2aWF0aW9ucwpGcm9udCBwYWdlcyBhcmUgdXN1YWxseSBudW1iZXJlZCBpbiByb21hbiBudW1lcmFsczsgdGhlIG1haW4gdGV4dApzdGFydHMgYXQgcGFnZSAxIHdpdGggQ2hhcHRlciAxLgoKIyMjIDIuIE1haW4gYm9keSDigJQgdGhlIGNoYXB0ZXIgc2tlbGV0b24KMS4gKipJbnRyb2R1Y3Rpb24qKiDigJQgYmFja2dyb3VuZCwgcHJvYmxlbSwgb2JqZWN0aXZlcywgc2NvcGUsCiAgIHNpZ25pZmljYW5jZSwgYW5kIGEgcGFyYWdyYXBoIG9uIGhvdyB0aGUgdGhlc2lzIGlzIG9yZ2FuaXNlZC4KMi4gKipSZXZpZXcgb2YgbGl0ZXJhdHVyZSoqIOKAlCB0aGUgZmllbGQsIGdyb3VwZWQgYnkgdGhlbWUsIGVuZGluZwogICBhdCB5b3VyIHJlc2VhcmNoIGdhcCAodGhpcyBjaGFwdGVyIGp1c3RpZmllcyB0aGUgdGhlc2lzKS4KMy4gKipSZXNlYXJjaCBtZXRob2RvbG9neSoqIOKAlCBkZXNpZ24sIHNhbXBsZS9kYXRhLCB0b29scywKICAgcHJvY2VkdXJlLCBhbmFseXNpcyBtZXRob2RzLCBldGhpY3Mg4oCUIHdyaXR0ZW4gc28gYW5vdGhlcgogICBzY2hvbGFyIGNvdWxkIHJlcGVhdCB0aGUgc3R1ZHkuCjQuICoqUmVzdWx0cyAvIGFuYWx5c2lzIChvbmUgb3IgbW9yZSBjaGFwdGVycykqKiDigJQgZmluZGluZ3Mgd2l0aAogICB0YWJsZXMgYW5kIGZpZ3VyZXMsIGVhY2ggKmRpc2N1c3NlZCBpbiB0aGUgdGV4dCosIG5ldmVyIGxlZnQKICAgdG8gc3BlYWsgYWxvbmUuCjUuICoqRGlzY3Vzc2lvbioqIOKAlCB3aGF0IHRoZSByZXN1bHRzIG1lYW4gYWdhaW5zdCB0aGUgbGl0ZXJhdHVyZQogICAoc29tZSB1bml2ZXJzaXRpZXMgbWVyZ2UgdGhpcyB3aXRoIHRoZSByZXN1bHRzIGNoYXB0ZXJzKS4KNi4gKipTdW1tYXJ5LCBjb25jbHVzaW9ucyBhbmQgcmVjb21tZW5kYXRpb25zKiog4oCUIG9iamVjdGl2ZSBieQogICBvYmplY3RpdmU6IHdoYXQgd2FzIGFza2VkLCB3aGF0IHdhcyBmb3VuZCwgd2hhdCBmb2xsb3dzLgpUaGVuOiAqKlJlZmVyZW5jZXMgLyBiaWJsaW9ncmFwaHkqKiBpbiBvbmUgc3R5bGUgdGhyb3VnaG91dCwgYW5kCioqQXBwZW5kaWNlcyoqIChpbnN0cnVtZW50cywgcmF3IHRhYmxlcywgcGVybWlzc2lvbnMpLCBwbHVzIGEgbGlzdApvZiB5b3VyIHB1YmxpY2F0aW9ucyBmcm9tIHRoZSB0aGVzaXMgd2hlcmUgcmVxdWlyZWQuCkVhY2ggY2hhcHRlciBzdGFydHMgb24gYSBuZXcgcGFnZSDigJQgYSBzbWFsbCBydWxlIGV4YW1pbmVycyBub3RpY2UuCgojIyMgMy4gVGhlIHN1Ym1pc3Npb24gcGF0aCAoVUdDIDIwMjIgc2hhcGUpCjEuICoqUHJlLXN1Ym1pc3Npb24gc2VtaW5hcioqIOKAlCB5b3UgcHJlc2VudCB0aGUgY29tcGxldGVkIHdvcmsKICAgYmVmb3JlIHRoZSBSZXNlYXJjaCBBZHZpc29yeSBDb21taXR0ZWU7IG1hbmRhdGVkIGJ5IHRoZSBVR0MKICAgMjAyMiByZWd1bGF0aW9ucy4gTmFtZXMgYW5kIHRpbWluZyB2YXJ5IChzb21lIHVuaXZlcnNpdGllcyBjYWxsCiAgIGl0IGEgY29sbG9xdWl1bSBhbmQgZml4IGhvdyBtYW55IG1vbnRocyBiZWZvcmUgc3VibWlzc2lvbiBpdAogICBtdXN0IGhhcHBlbikuCjIuICoqUHJlLXN1Ym1pc3Npb24gc3lub3BzaXMqKiDigJQgdGhlIHN1bW1hcnkgZG9jdW1lbnQgeW91cgogICB1bml2ZXJzaXR5IHRha2VzIHdpdGggdGhlIGV4YW1pbmVyIHBhbmVsIHByb2Nlc3MKICAgKHNlZSBgdGhlc2lzLXN5bm9wc2lzLWhlbHBlcmApLgozLiAqKlNpbWlsYXJpdHkgY2hlY2sqKiDigJQgdGhlIHRoZXNpcyBpcyBjaGVja2VkIHdpdGggdGhlCiAgIHVuaXZlcnNpdHkncyBzb2Z0d2FyZSBhZ2FpbnN0IHRoZSBVR0MgcGxhZ2lhcmlzbSBmcmFtZXdvcmsKICAgKHNlZSBgcGxhZ2lhcmlzbS1jaXRhdGlvbi1oZWxwZXJgKTsgdGhlIGNlcnRpZmljYXRlIHRyYXZlbHMKICAgd2l0aCB0aGUgc3VibWlzc2lvbi4KNC4gKipQdWJsaWNhdGlvbiBjb25kaXRpb24qKiDigJQgdGhlIFVHQyAyMDIyIHJlZ3VsYXRpb25zIHRoZW1zZWx2ZXMKICAgZG8gbm90IGltcG9zZSBvbmUsIGJ1dCBtYW55IHVuaXZlcnNpdGllcyByZXF1aXJlIG9uZSBvciB0d28KICAgcGFwZXJzIGJlZm9yZSBzdWJtaXNzaW9uLiBDaGVjayAqeW91ciogb3JkaW5hbmNlIGVhcmx5IOKAlCB0aGlzCiAgIGlzIGRpc2NvdmVyZWQgdG9vIGxhdGUgYnkgdG9vIG1hbnkgc2Nob2xhcnMuCjUuICoqU3VibWlzc2lvbiBhbmQgZXZhbHVhdGlvbioqIOKAlCBjb3BpZXMgLyBQREYgYXMgeW91ciB1bml2ZXJzaXR5CiAgIGRpcmVjdHM7IGV4YW1pbmVycyBpbmNsdWRlIGF0IGxlYXN0IG9uZSBmcm9tIG91dHNpZGUgSW5kaWEKICAgdW5kZXIgdGhlIFVHQyAyMDIyIGZyYW1ld29yaywgZm9sbG93ZWQgYnkgdGhlIG9wZW4gdml2YS4KNi4gKipTaG9kaGdhbmdhKiog4oCUIGFmdGVyIHRoZSBhd2FyZCwgdGhlIHVuaXZlcnNpdHkgZGVwb3NpdHMgdGhlCiAgIHNvZnQgY29weSBvZiB0aGUgdGhlc2lzIHdpdGggSU5GTElCTkVUJ3MgU2hvZGhnYW5nYSByZXBvc2l0b3J5CiAgICh0aGUgVUdDIGZyYW1ld29yayBleHBlY3RzIHRoaXMgd2l0aGluIGFib3V0IGEgbW9udGggb2YgdGhlCiAgIGF3YXJkKS4gWW91ciB0aGVzaXMgYmVjb21lcyBwYXJ0IG9mIHRoZSBuYXRpb25hbCByZWNvcmQg4oCUIG9uZQogICBtb3JlIHJlYXNvbiB0aGUgZG9jdW1lbnQgbXVzdCBiZSBjbGVhbi4KCiMjIFdyaXRpbmcgd29ya2Zsb3cgdGhhdCBmaW5pc2hlcyB0aGVzZXMKLSAqKldyaXRlIGNoYXB0ZXItd2lzZSwgbm90IHBhZ2Utd2lzZToqKiBtZXRob2RvbG9neSB3aGlsZSB0aGUKICBtZXRob2QgaXMgZnJlc2gsIHJlc3VsdHMgYXMgYW5hbHlzaXMgY29tcGxldGVzOyBpbnRyb2R1Y3Rpb24KICBhbmQgYWJzdHJhY3QgYXJlIHdyaXR0ZW4gKmxhc3QqLCBob3dldmVyIHN0cmFuZ2UgdGhhdCBmZWVscy4KLSAqKk9uZSBzdHlsZSBzaGVldCBmcm9tIGRheSBvbmU6KiogaGVhZGluZyBsZXZlbHMsIGZpZ3VyZS90YWJsZQogIG51bWJlcmluZyAoZS5nLiBUYWJsZSA0LjIgPSBjaGFwdGVyIDQsIHRhYmxlIDIpLCBjaXRhdGlvbiBzdHlsZSDigJQKICBkZWNpZGVkIG9uY2UsIGFwcGxpZWQgZXZlcnl3aGVyZS4KLSAqKlZlcnNpb24gZGlzY2lwbGluZToqKiBvbmUgbWFzdGVyIGZpbGUgcGVyIGNoYXB0ZXIsIGRhdGVkCiAgYmFja3Vwcy4gIlRoZXNpc19maW5hbF9GSU5BTDIuZG9jeCIgaXMgaG93IGNoYXB0ZXJzIGdldCBsb3N0LgotICoqU3VwZXJ2aXNvciBsb29wOioqIHNlbmQgb25lIGNoYXB0ZXIgYXQgYSB0aW1lIHdpdGggYSBzcGVjaWZpYwogIHF1ZXN0aW9uOyBhIGZ1bGwtdGhlc2lzIGR1bXAgZ2V0cyBhIGZ1bGwtdGhlc2lzIGRlbGF5LgoKIyMgV29ya2VkIGV4YW1wbGUg4oCUIG1hcHBpbmcgb2JqZWN0aXZlcyB0byBjaGFwdGVycwpPYmplY3RpdmVzIChmcm9tIHRoZSBhcHByb3ZlZCBzeW5vcHNpcyk6IGVzdGltYXRlIGNvbnRpbnVlZCB1c2UsCmlkZW50aWZ5IGRpc2NvbnRpbnVhdGlvbiBmYWN0b3JzLCBjb21wYXJlIHR3byBncm91cHMuCi0gQ2guIDEgc3RhdGVzIGFsbCB0aHJlZSBvYmplY3RpdmVzLgotIENoLiA0IChSZXN1bHRzIEkpIGFuc3dlcnMgb2JqZWN0aXZlIDEgd2l0aCB0aGUgcmF0ZSBhbmQgaXRzIHRhYmxlLgotIENoLiA1IChSZXN1bHRzIElJKSBhbnN3ZXJzIG9iamVjdGl2ZXMgMuKAkzMgd2l0aCBmYWN0b3IgYW5hbHlzaXMKICBhbmQgdGhlIGdyb3VwIGNvbXBhcmlzb24uCi0gQ2guIDYgdGFrZXMgdGhlIG9iamVjdGl2ZXMgaW4gb3JkZXIgYW5kIGNsb3NlcyBlYWNoIG9uZSBpbiBhCiAgcGFyYWdyYXBoOiBhc2tlZCDihpIgZm91bmQg4oaSIHNvIHdoYXQuCkFuIGV4YW1pbmVyIGNhbiB0cmFjZSBldmVyeSBvYmplY3RpdmUgZnJvbSBwcm9taXNlIHRvIGFuc3dlciBpbgptaW51dGVzLiBUaGF0IHRyYWNlYWJpbGl0eSBpcyB3aGF0ICJ3ZWxsLXN0cnVjdHVyZWQgdGhlc2lzIiBtZWFucwppbiBwcmFjdGljZS4KCiMjIFByZS1zdWJtaXNzaW9uIGNoZWNrbGlzdAoKYGBgClRIRVNJUyBSRUFEWT8g4oCUIDxVbml2ZXJzaXR5PiBmb3JtYXQgc2hlZXQgc2UgbWF0Y2gga2l5YSDimJAKRnJvbnQgbWF0dGVyIG9yZGVyIHNhaGksIHJvbWFuIG51bWJlcmluZyDimJAKSGFyIGNoYXB0ZXIgbmF5ZSBwYWdlIHNlIOKYkCB8IEZpZ3VyZXMvdGFibGVzIG51bWJlcmVkICsgdGV4dCBtZSBkaXNjdXNzZWQg4piQCkVrIGhpIGNpdGF0aW9uIHN0eWxlLCBwb29yaSB0aGVzaXMgbWUg4piQCkFic3RyYWN0IGFha2hpciBtZSBsaWtoYSwgMeKAkzIgcGFnZXMg4piQClNpbWlsYXJpdHkgY2VydGlmaWNhdGUgcmVhZHkg4piQIHwgUHVibGljYXRpb24gY29uZGl0aW9uIChhZ2FyIGhhaSkgcHVyaSDimJAKUHJlLXN1Ym1pc3Npb24gc2VtaW5hciBobyBnYXlhIOKYkCB8IENvcGllcy9QREYgb3JkaW5hbmNlIGtlIGhpc2FhYiBzZSDimJAKYGBgCgojIyBSdWxlcyAmIGNvbW1vbiBtaXN0YWtlcwotIOKdjCBJbnRyb2R1Y3Rpb24gcGVobGUgZGluIGxpa2gga2UgdXNpIHBlIGF0a2UgcmVobmEg4oCUIHdvCiAgYWFraGlyIG1lIGxpa2hpIGphdGkgaGFpLgotIOKdjCBGaWd1cmUvdGFibGUgZGFhbCBrZSB0ZXh0IG1lIGRpc2N1c3MgbmEga2FybmEuCi0g4p2MIERvIGNpdGF0aW9uIHN0eWxlcyBtaWxhbmEgKGFhZGhhIEFQQSwgYWFkaGEgbnVtYmVyZWQpLgotIOKdjCBQdWJsaWNhdGlvbiBjb25kaXRpb24gYWFraHJpIG1haGluZSBtZSBwYXRhIGNoYWxuYS4KLSDinYwgU2ltaWxhcml0eSBjaGVjayBrbyBzdWJtaXNzaW9uIHdhbGUgZGluIHBlIHJha2huYSDigJQgcmVwb3J0CiAgYXVyIHN1ZGhhYXIga2EgdGltZSBwZWhsZSByYWtoby4KLSDinIUgQ2hhcHRlci13aXNlIGxpa2hvLCBzdXBlcnZpc29yIGtvIGNoYXB0ZXItd2lzZSBiaGVqby4KLSDinIUgSGFyIG9iamVjdGl2ZSBrYSBqYXdhYiBraXMgY2hhcHRlciBtZSBoYWkg4oCUIGVrIGxpbmUga2EgbWFwCiAgYmFuYSBrZSByYWtoby4KLSDinIUgT3JkaW5hbmNlIGtpIGZvcm1hdCBzaGVldCBoaSBmaW5hbDsga2lzaSBzZW5pb3Iga2kgdGhlc2lzCiAgc2lyZiBhbmRhemEgaGFpLCBuaXlhbSBuYWhpLgoKIyMgRGlzY2xhaW1lcgpHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkuIEZvcm1hdHMsIGV4YW1pbmVyIHJ1bGVzIGFuZCB0aW1lbGluZXMKYXJlIHNldCBieSB5b3VyIHVuaXZlcnNpdHkgdW5kZXIgdGhlIFVHQyBQaEQgUmVndWxhdGlvbnMgKDIwMjIpIOKAlAp5b3VyIG9yZGluYW5jZSBhbmQgc3VwZXJ2aXNvciBhcmUgdGhlIGZpbmFsIGF1dGhvcml0eS4K
+---
+name: thesis-writer-helper
+description: Help a PhD or PG scholar in India structure and finish a thesis — front matter order, chapter skeleton, formatting discipline and the submission path from pre-submission seminar to Shodhganga. Use when the user asks "thesis kaise likhu", "thesis ke chapters kya hote hain", "thesis format kya hai", "thesis submit karne ka process", or "Shodhganga kya hai".
+---
+
+# Thesis Writer Helper India
+
+For PhD and research-PG scholars turning years of work into one
+document a university will accept. A thesis is judged twice: once
+for the research, and once for the document — chapters in the
+expected order, front matter complete, references in one style,
+and the submission steps done in sequence. This skill handles the
+document and the sequence, so the research can speak for itself.
+
+> General information only. Thesis format, page limits, examiner
+> rules and submission steps follow your university's ordinance
+> under the UGC PhD Regulations (2022). Your ordinance and your
+> supervisor override anything here.
+
+## When to use this skill
+- "Thesis likhna shuru karna hai — structure kya hoga"
+- "Front pages kis order me aate hain"
+- "Chapter 3 methodology me kya likhte hain"
+- "Thesis submit karne se pehle kya-kya hota hai"
+- "Pre-submission seminar / Shodhganga kya hota hai"
+
+## What you need from the user
+- Degree, subject, university, and its thesis format sheet if any
+- Approved synopsis / topic and the chapter plan, if fixed
+- Where they are: starting, mid-way, or final draft stage
+- Their university's similarity limit and required citation style
+
+Never ask for or store portal passwords, OTPs or personal ID
+numbers. Planning a thesis needs its structure and rules, never
+credentials.
+
+## The document — three parts
+
+### 1. Front matter (in this common order)
+1. Cover / title page — title, scholar, degree, department,
+   university, year ("submitted in partial fulfilment…" wording
+   as your ordinance gives it)
+2. Thesis approval / certificate pages
+3. Plagiarism-compliance statement / certificate (your university
+   issues or requires this with the similarity report)
+4. Copyright page, where required
+5. Declaration by the scholar
+6. Certificate from the supervisor
+7. Acknowledgements
+8. Abstract — a concise summary of scope, method, results and
+   conclusions; many guidelines keep it to about 1–2 pages,
+   reference-free
+9. Table of contents
+10. List of figures, list of tables, list of abbreviations
+Front pages are usually numbered in roman numerals; the main text
+starts at page 1 with Chapter 1.
+
+### 2. Main body — the chapter skeleton
+1. **Introduction** — background, problem, objectives, scope,
+   significance, and a paragraph on how the thesis is organised.
+2. **Review of literature** — the field, grouped by theme, ending
+   at your research gap (this chapter justifies the thesis).
+3. **Research methodology** — design, sample/data, tools,
+   procedure, analysis methods, ethics — written so another
+   scholar could repeat the study.
+4. **Results / analysis (one or more chapters)** — findings with
+   tables and figures, each *discussed in the text*, never left
+   to speak alone.
+5. **Discussion** — what the results mean against the literature
+   (some universities merge this with the results chapters).
+6. **Summary, conclusions and recommendations** — objective by
+   objective: what was asked, what was found, what follows.
+Then: **References / bibliography** in one style throughout, and
+**Appendices** (instruments, raw tables, permissions), plus a list
+of your publications from the thesis where required.
+Each chapter starts on a new page — a small rule examiners notice.
+
+### 3. The submission path (UGC 2022 shape)
+1. **Pre-submission seminar** — you present the completed work
+   before the Research Advisory Committee; mandated by the UGC
+   2022 regulations. Names and timing vary (some universities call
+   it a colloquium and fix how many months before submission it
+   must happen).
+2. **Pre-submission synopsis** — the summary document your
+   university takes with the examiner panel process
+   (see `thesis-synopsis-helper`).
+3. **Similarity check** — the thesis is checked with the
+   university's software against the UGC plagiarism framework
+   (see `plagiarism-citation-helper`); the certificate travels
+   with the submission.
+4. **Publication condition** — the UGC 2022 regulations themselves
+   do not impose one, but many universities require one or two
+   papers before submission. Check *your* ordinance early — this
+   is discovered too late by too many scholars.
+5. **Submission and evaluation** — copies / PDF as your university
+   directs; examiners include at least one from outside India
+   under the UGC 2022 framework, followed by the open viva.
+6. **Shodhganga** — after the award, the university deposits the
+   soft copy of the thesis with INFLIBNET's Shodhganga repository
+   (the UGC framework expects this within about a month of the
+   award). Your thesis becomes part of the national record — one
+   more reason the document must be clean.
+
+## Writing workflow that finishes theses
+- **Write chapter-wise, not page-wise:** methodology while the
+  method is fresh, results as analysis completes; introduction
+  and abstract are written *last*, however strange that feels.
+- **One style sheet from day one:** heading levels, figure/table
+  numbering (e.g. Table 4.2 = chapter 4, table 2), citation style —
+  decided once, applied everywhere.
+- **Version discipline:** one master file per chapter, dated
+  backups. "Thesis_final_FINAL2.docx" is how chapters get lost.
+- **Supervisor loop:** send one chapter at a time with a specific
+  question; a full-thesis dump gets a full-thesis delay.
+
+## Worked example — mapping objectives to chapters
+Objectives (from the approved synopsis): estimate continued use,
+identify discontinuation factors, compare two groups.
+- Ch. 1 states all three objectives.
+- Ch. 4 (Results I) answers objective 1 with the rate and its table.
+- Ch. 5 (Results II) answers objectives 2–3 with factor analysis
+  and the group comparison.
+- Ch. 6 takes the objectives in order and closes each one in a
+  paragraph: asked → found → so what.
+An examiner can trace every objective from promise to answer in
+minutes. That traceability is what "well-structured thesis" means
+in practice.
+
+## Pre-submission checklist
+
+```
+THESIS READY? — <University> format sheet se match kiya ☐
+Front matter order sahi, roman numbering ☐
+Har chapter naye page se ☐ | Figures/tables numbered + text me discussed ☐
+Ek hi citation style, poori thesis me ☐
+Abstract aakhir me likha, 1–2 pages ☐
+Similarity certificate ready ☐ | Publication condition (agar hai) puri ☐
+Pre-submission seminar ho gaya ☐ | Copies/PDF ordinance ke hisaab se ☐
+```
+
+## Rules & common mistakes
+- ❌ Introduction pehle din likh ke usi pe atke rehna — wo
+  aakhir me likhi jati hai.
+- ❌ Figure/table daal ke text me discuss na karna.
+- ❌ Do citation styles milana (aadha APA, aadha numbered).
+- ❌ Publication condition aakhri mahine me pata chalna.
+- ❌ Similarity check ko submission wale din pe rakhna — report
+  aur sudhaar ka time pehle rakho.
+- ✅ Chapter-wise likho, supervisor ko chapter-wise bhejo.
+- ✅ Har objective ka jawab kis chapter me hai — ek line ka map
+  bana ke rakho.
+- ✅ Ordinance ki format sheet hi final; kisi senior ki thesis
+  sirf andaza hai, niyam nahi.
+
+## Disclaimer
+General information only. Formats, examiner rules and timelines
+are set by your university under the UGC PhD Regulations (2022) —
+your ordinance and supervisor are the final authority.
