@@ -1,1 +1,122 @@
-LS0tCm5hbWU6IHBsYWdpYXJpc20tY2l0YXRpb24taGVscGVyCmRlc2NyaXB0aW9uOiBIZWxwIGFuIEluZGlhbiBzdHVkZW50IG9yIHNjaG9sYXIgdW5kZXJzdGFuZCBwbGFnaWFyaXNtIHJ1bGVzIOKAlCBVR0Mgc2ltaWxhcml0eSBsZXZlbHMsIHdoYXQgaXMgZXhjbHVkZWQgZnJvbSB0aGUgY2hlY2ssIGhvdyB0byBwYXJhcGhyYXNlIGFuZCBjaXRlIHByb3Blcmx5LCBhbmQgaG93IHRvIGxvd2VyIHNpbWlsYXJpdHkgaG9uZXN0bHkuIFVzZSB3aGVuIHRoZSB1c2VyIGFza3MgInBsYWdpYXJpc20ga2l0bmEgcGVyY2VudCBjaGFsZWdhIiwgInNpbWlsYXJpdHkgcmVwb3J0IHp5YWRhIGFhIGdheWEiLCAicGFyYXBocmFzZSBrYWlzZSBrYXJ1IiwgImNpdGF0aW9uIGthaXNlIGthcnRlIGhhaW4iLCBvciAiVHVybml0aW4gcmVwb3J0IHNhbWpoYW8iLgotLS0KCiMgUGxhZ2lhcmlzbSAmIENpdGF0aW9uIEhlbHBlciBJbmRpYQoKRm9yIHN0dWRlbnRzLCBzY2hvbGFycyBhbmQgZmFjdWx0eSB3aG8gbXVzdCBwYXNzIGEgc2ltaWxhcml0eQpjaGVjayAoVHVybml0aW4sIGlUaGVudGljYXRlLCBPdXJpZ2luYWwvRHJpbGxCaXQg4oCUIHdoaWNoZXZlciB0aGVpcgppbnN0aXR1dGlvbiB1c2VzKSBhbmQgd2FudCB0byBkbyBpdCBob25lc3RseS4gVGhpcyBza2lsbCBleHBsYWlucwp0aGUgYWN0dWFsIFVHQyBmcmFtZXdvcmssIHdoYXQgdGhlIHBlcmNlbnRhZ2UgcmVhbGx5IG1lYW5zLCBhbmQKdGhlIHdyaXRpbmcgaGFiaXRzIHRoYXQga2VlcCBzaW1pbGFyaXR5IGxvdyAqYmVjYXVzZSB0aGUgd29yayBpcwpvcmlnaW5hbCog4oCUIG5ldmVyIHRyaWNrcyB0byBmb29sIHNvZnR3YXJlLCB3aGljaCB0aGlzIHNraWxsIHdpbGwKbm90IHRlYWNoLgoKPiBHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkuIFRoZSBiaW5kaW5nIHJ1bGVzIGFyZSB0aGUgVUdDCj4gKFByb21vdGlvbiBvZiBBY2FkZW1pYyBJbnRlZ3JpdHkgYW5kIFByZXZlbnRpb24gb2YgUGxhZ2lhcmlzbSkKPiBSZWd1bGF0aW9ucywgMjAxOCwgcGx1cyB5b3VyIGluc3RpdHV0aW9uJ3Mgb3duIHBvbGljeSDigJQgbWFueQo+IHVuaXZlcnNpdGllcyBzZXQgYSBzdHJpY3RlciBsaW1pdCB0aGFuIHRoZSBVR0MgYmFuZHMuIFlvdXIKPiBpbnN0aXR1dGlvbidzIGxpbWl0IGlzIHRoZSBvbmUgdGhhdCBkZWNpZGVzIHlvdXIgc3VibWlzc2lvbi4KCiMjIFRoZSBVR0MgMjAxOCBsZXZlbHMgKGFmdGVyIGV4Y2x1c2lvbnMpClBsYWdpYXJpc20gaXMgcXVhbnRpZmllZCBieSBzaW1pbGFyaXR5IHBlcmNlbnRhZ2UgaW50byBsZXZlbHM6Cgp8IExldmVsIHwgU2ltaWxhcml0eSB8IFdoYXQgaXQgbWVhbnMgZm9yIGEgc3R1ZGVudCB8CnwtLS18LS0tfC0tLXwKfCBMZXZlbCAwIHwgVXAgdG8gMTAlIHwgTWlub3Igc2ltaWxhcml0aWVzIOKAlCBubyBwZW5hbHR5IHwKfCBMZXZlbCAxIHwgQWJvdmUgMTAlIHRvIDQwJSB8IFdvcmsgd2l0aGRyYXduOyByZXN1Ym1pdCBhIHJldmlzZWQgc2NyaXB0IHdpdGhpbiB0aGUgc2V0IHBlcmlvZCB8CnwgTGV2ZWwgMiB8IEFib3ZlIDQwJSB0byA2MCUgfCBXb3JrIHdpdGhkcmF3bjsgZGViYXJyZWQgZnJvbSBzdWJtaXR0aW5nIGZvciBvbmUgeWVhciB8CnwgTGV2ZWwgMyB8IEFib3ZlIDYwJSB8IFJlZ2lzdHJhdGlvbiBpbiB0aGUgcHJvZ3JhbW1lIGNhbiBiZSBjYW5jZWxsZWQgfAoKUmVhZCB0aGUgdGFibGUgY29ycmVjdGx5OiBMZXZlbCAwIGlzICJubyBwZW5hbHR5IiwgaXQgaXMgKipub3QqKgphIHRhcmdldCB0byBhaW0gYXQuIE1hbnkgdW5pdmVyc2l0aWVzIGFjY2VwdCBvbmx5IHVwIHRvIDEwJSAoc29tZQpkZXBhcnRtZW50cyBsZXNzKSBmb3IgdGhlc2lzIHN1Ym1pc3Npb24gcmVnYXJkbGVzcyBvZiB0aGUgYmFuZHMuCgojIyBXaGF0IGlzIGV4Y2x1ZGVkIGZyb20gdGhlIHNpbWlsYXJpdHkgY291bnQKVGhlIHJlZ3VsYXRpb25zIGV4Y2x1ZGUsIHdoZW4gcHJvcGVybHkgZG9uZToKLSBRdW90ZWQgd29yayByZXByb2R1Y2VkIHdpdGggcGVybWlzc2lvbiBhbmQvb3IgYXR0cmlidXRpb24KLSBSZWZlcmVuY2VzLCBiaWJsaW9ncmFwaHksIHRhYmxlIG9mIGNvbnRlbnRzLCBwcmVmYWNlIGFuZAogIGFja25vd2xlZGdlbWVudHMKLSBHZW5lcmljIHRlcm1zLCBsYXdzLCBzdGFuZGFyZCBzeW1ib2xzIGFuZCBzdGFuZGFyZCBlcXVhdGlvbnMKLSBDb21tb24ga25vd2xlZGdlIGFuZCBjb2luY2lkZW50YWwgcGhyYXNlcyAodGhlIGZyYW1ld29yawogIHNwZWFrcyBvZiB1cCB0byAxNCBjb25zZWN1dGl2ZSB3b3JkcyBvZiBjb21tb24ga25vd2xlZGdlKQoKQW5kIHRoZSByZXZlcnNlIHJ1bGUgc2Nob2xhcnMgZm9yZ2V0OiB0aGUgKipjb3JlIG9mIHRoZSB3b3JrIOKAlAphYnN0cmFjdCwgc3VtbWFyeSwgaHlwb3RoZXNpcywgb2JzZXJ2YXRpb25zLCByZXN1bHRzLCBjb25jbHVzaW9ucwphbmQgcmVjb21tZW5kYXRpb25zIOKAlCBpcyBleHBlY3RlZCB0byBoYXZlIG5vIHNpbWlsYXJpdHkgYXQgYWxsLioqCkEgbG93IHRvdGFsIHBlcmNlbnRhZ2Ugd2l0aCBhIGNvcGllZCBjb25jbHVzaW9uIGlzIHN0aWxsIGEgcHJvYmxlbS4KCiMjIFNpbWlsYXJpdHkgaXMgbm90IHRoZSBzYW1lIGFzIHBsYWdpYXJpc20KLSBBIHJlcG9ydCBmbGFncyAqbWF0Y2hpbmcgdGV4dCosIG5vdCBpbnRlbnQuIENvcnJlY3RseSBxdW90ZWQKICBhbmQgY2l0ZWQgdGV4dCBtYXRjaGVzIHRvbyDigJQgdGhhdCBpcyB3aHkgZXhjbHVzaW9ucyBhbmQgaHVtYW4KICByZXZpZXcgZXhpc3QuCi0gT25lIHNvdXJjZSBjb250cmlidXRpbmcgYSBsYXJnZSBzaW5nbGUgYmxvY2sgbWF0dGVycyBtb3JlIHRoYW4KICB0aGUgc2FtZSBwZXJjZW50YWdlIHNjYXR0ZXJlZCBhcyBwaHJhc2VzLiBSZWFkIHRoZSByZXBvcnQKICBzb3VyY2UtYnktc291cmNlLCBub3QganVzdCB0aGUgaGVhZGxpbmUgbnVtYmVyLgotIFlvdXIgb3duIGVhcmxpZXIgcHVibGlzaGVkIHdvcmsgcmV1c2VkIHdpdGhvdXQgY2l0YXRpb24gY2FuCiAgYWxzbyBjb3VudCAoc2VsZi1wbGFnaWFyaXNtKSDigJQgY2l0ZSB5b3Vyc2VsZiBsaWtlIGFueW9uZSBlbHNlLgoKIyMgTG93ZXIgc2ltaWxhcml0eSB0aGUgaG9uZXN0IHdheQoxLiAqKlJlYWQsIGNsb3NlLCB3cml0ZToqKiByZWFkIHRoZSBzb3VyY2UsIGNsb3NlIGl0LCB3cml0ZSB0aGUKICAgaWRlYSBpbiB5b3VyIG93biB3b3JkcyBmcm9tIHVuZGVyc3RhbmRpbmcsIHRoZW4gY2hlY2sgdGhlCiAgIG9yaWdpbmFsIGFuZCBjaXRlIGl0LiBQYXJhcGhyYXNlIHdyaXR0ZW4gd2hpbGUgbG9va2luZyBhdCB0aGUKICAgc291cmNlIGlzIHVzdWFsbHkgdGhlIHNvdXJjZSB3aXRoIHN5bm9ueW1zIOKAlCBzb2Z0d2FyZSBhbmQKICAgZXhhbWluZXJzIGJvdGggc2VlIHRocm91Z2ggaXQuCjIuICoqUXVvdGUgd2hlbiB0aGUgd29yZHMgdGhlbXNlbHZlcyBtYXR0ZXI6KiogZXhhY3QgZGVmaW5pdGlvbgogICBvciBsYXcg4oCUIHF1b3RhdGlvbiBtYXJrcywgZXhhY3QgdGV4dCwgY2l0YXRpb24gd2l0aCBwYWdlLgogICBRdW90ZXMgYXJlIGEgc21hbGwsIGhvbmVzdCBwYXJ0IG9mIGEgdGhlc2lzLCBub3QgaXRzIGJvZHkuCjMuICoqQ2l0ZSBldmVyeSBib3Jyb3dlZCB0aGluZzoqKiBpZGVhLCBkYXRhLCB0YWJsZSwgZmlndXJlLAogICBmcmFtZXdvcmsg4oCUIGlmIGl0IGNhbWUgZnJvbSBzb21ld2hlcmUsIHRoZSBjaXRhdGlvbiBzYXlzIHdoZXJlLgogICBBIHRhYmxlIHJlZHJhd24gZnJvbSBhIHBhcGVyIGlzIHN0aWxsIHRoYXQgcGFwZXIncyB0YWJsZS4KNC4gKipXcml0ZSB0aGUgY29yZSBzZWN0aW9ucyBmcm9tIHlvdXIgb3duIHdvcms6KiogbWV0aG9kb2xvZ3kKICAgKHdoYXQgKnlvdSogZGlkKSwgcmVzdWx0cyAod2hhdCAqeW91KiBmb3VuZCkgYW5kIGNvbmNsdXNpb25zCiAgIGFyZSB5b3VycyBieSBkZWZpbml0aW9uIOKAlCBzaW1pbGFyaXR5IHRoZXJlIG1lYW5zIHRoZSB3cml0aW5nLAogICBub3QgdGhlIHJlc2VhcmNoLCB3YXMgb3V0c291cmNlZC4KNS4gKipLZWVwIG9uZSBjaXRhdGlvbiBzdHlsZSwgZnVsbHkgYXBwbGllZCoqIOKAlCBJRUVFLCBBUEEgb3IgeW91cgogICBkZXBhcnRtZW50J3Mgc3R5bGU7IGhhbGYtYXBwbGllZCBzdHlsZXMgY3JlYXRlIHVubWF0Y2hlZCwKICAgc3VzcGljaW91cy1sb29raW5nIHRleHQgKHNlZSBgcmVzZWFyY2gtcGFwZXItaGVscGVyYCkuCgojIyBSZWFkaW5nIHlvdXIgc2ltaWxhcml0eSByZXBvcnQg4oCUIDEwLW1pbnV0ZSBtZXRob2QKMS4gTm90ZSB0aGUgdG90YWwgKmFmdGVyKiB0aGUgc29mdHdhcmUncyBleGNsdXNpb25zIGFyZSBhcHBsaWVkLgoyLiBPcGVuIHRoZSB0b3AgNSBtYXRjaGluZyBzb3VyY2VzLiBGb3IgZWFjaCBhc2s6IGlzIHRoaXMgcXVvdGVkCiAgIGFuZCBjaXRlZD8gSXMgaXQgbXkgY29yZSBzZWN0aW9uPyBJcyBpdCBvbmUgbG9uZyBibG9jaz8KMy4gRml4IGluIHRoaXMgb3JkZXI6IGNvcmUtc2VjdGlvbiBtYXRjaGVzIOKGkiBsb25nIGJsb2NrcyBmcm9tIG9uZQogICBzb3VyY2Ug4oaSIGV2ZXJ5dGhpbmcgZWxzZS4KNC4gUmUtY2hlY2sgb25jZS4gQ2hhc2luZyAwJSBpcyBhIHRyYXAg4oCUIG5hbWVzLCBzdGFuZGFyZCBwaHJhc2VzCiAgIGFuZCByZWZlcmVuY2VzIGFsd2F5cyBtYXRjaCBhIGxpdHRsZTsgaG9uZXN0IHdvcmsgdW5kZXIgeW91cgogICBpbnN0aXR1dGlvbidzIGxpbWl0IGlzIHRoZSBnb2FsLgoKIyMgV29ya2VkIGV4YW1wbGUg4oCUIG9uZSBwYXJhZ3JhcGgsIHRocmVlIHZlcnNpb25zClNvdXJjZSBzZW50ZW5jZSAoZnJvbSBhIHBhcGVyKTogIkRpZ2l0YWwgcGF5bWVudCBhZG9wdGlvbiBhbW9uZwpzbWFsbCByZXRhaWxlcnMgaXMgZHJpdmVuIHByaW1hcmlseSBieSBjdXN0b21lciBkZW1hbmQgYW5kIHRoZQpwZXJjZWl2ZWQgY29zdCBvZiBjYXNoIGhhbmRsaW5nLiIKLSDinYwgKipDb3BpZWQgd2l0aCBzeW5vbnltczoqKiAiRGlnaXRhbCBwYXltZW50IGFjY2VwdGFuY2UgYW1vbmcKICBzbWFsbCBzaG9wa2VlcGVycyBpcyBkcml2ZW4gbWFpbmx5IGJ5IGN1c3RvbWVyIGRlbWFuZCBhbmQgdGhlCiAgZmVsdCBjb3N0IG9mIGNhc2ggaGFuZGxpbmcuIiDigJQgc2FtZSBza2VsZXRvbiwgc3RpbGwgcGxhZ2lhcmlzbS4KLSDinIUgKipQYXJhcGhyYXNlICsgY2l0ZToqKiAiRm9yIHNtYWxsIHNob3BzLCB0aGUgcHVzaCB0byBhY2NlcHQKICBkaWdpdGFsIHBheW1lbnRzIGNvbWVzIGxlc3MgZnJvbSB0aGUgdGVjaG5vbG9neSBpdHNlbGYgdGhhbgogIGZyb20gY3VzdG9tZXJzIGFza2luZyBmb3IgaXQgYW5kIGZyb20gdGhlIGV2ZXJ5ZGF5IGNvc3Qgb2YKICBoYW5kbGluZyBjYXNoIChBdXRob3IsIFllYXIpLiIKLSDinIUgKipRdW90ZSAod2hlbiBleGFjdCB3b3JkaW5nIGlzIHRoZSBwb2ludCk6KiogQXMgdGhlIHN0dWR5CiAgcHV0cyBpdCwgImRpZ2l0YWwgcGF5bWVudCBhZG9wdGlvbiBhbW9uZyBzbWFsbCByZXRhaWxlcnMgaXMKICBkcml2ZW4gcHJpbWFyaWx5IGJ5IGN1c3RvbWVyIGRlbWFuZOKApiIgKEF1dGhvciwgWWVhciwgcC4gWCkuCgojIyBSdWxlcyAmIGNvbW1vbiBtaXN0YWtlcwotIOKdjCBTeW5vbnltIGJhZGFsIGtlIGNvcHkga2FybmEg4oCUIHN0cnVjdHVyZSB3YWhpIHRvIHRleHQgd2FoaS4KLSDinYwgIjEwJSB0YWsgY2hhbGVnYSIga28gdGFyZ2V0IGJhbmFuYSDigJQgbGltaXQgaGFyIHVuaXZlcnNpdHkKICBraSBhcG5pOyBjb3JlIHNlY3Rpb25zIG1lIHNpbWlsYXJpdHkgemVybyBob25pIGNoYWhpeWUuCi0g4p2MIEtpc2kga2kgdGFibGUvZmlndXJlIGJpbmEgY2l0YXRpb24ga2UgInJlZHJhdyIga2FybmEuCi0g4p2MIEFwbmEgcHVyYW5hIHB1Ymxpc2hlZCBrYWFtIGJpbmEgY2l0ZSBraXllIGRvYmFyYSB1c2Uga2FybmEuCi0g4p2MIFNpbWlsYXJpdHkgZ2hhdGFhbmUgd2FsaSAidHJpY2siIHNlcnZpY2VzIGtvIHBhaXNhIGRlbmEg4oCUCiAgcGFrZGUgamFhbmUgcGFyIGRlZ3JlZSB0YWsgamEgc2FrdGkgaGFpLgotIOKchSBQZWhsZSBzYW1hamgga2UgYXBuZSBzaGFiZG9uIG1lLCBwaGlyIGNpdGUg4oCUIHllaGkgZWsgdGFyZWVrYS4KLSDinIUgUmVwb3J0IGtvIHNvdXJjZS1ieS1zb3VyY2UgcGFkaG8sIHNpcmYgbnVtYmVyIG5haGkuCi0g4pyFIENlcnRpZmljYXRlL2NoZWNrIHN1Ym1pc3Npb24gc2UgaGFmdG8gcGVobGUg4oCUIHN1ZGhhYXIga2EKICB0aW1lIHJha2hvLgoKIyMgRGlzY2xhaW1lcgpHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHksIGJhc2VkIG9uIHRoZSBVR0MgUmVndWxhdGlvbnMgb2YgMjAxOC4KWW91ciBpbnN0aXR1dGlvbidzIGFjYWRlbWljLWludGVncml0eSBwb2xpY3kgYW5kIHNpbWlsYXJpdHkgbGltaXQKZGVjaWRlIHlvdXIgY2FzZSDigJQgY29uZmlybSB0aGVtIHdpdGggeW91ciBkZXBhcnRtZW50IG9yIGxpYnJhcnkKYmVmb3JlIHN1Ym1pdHRpbmcuCg==
+---
+name: plagiarism-citation-helper
+description: Help an Indian student or scholar understand plagiarism rules — UGC similarity levels, what is excluded from the check, how to paraphrase and cite properly, and how to lower similarity honestly. Use when the user asks "plagiarism kitna percent chalega", "similarity report zyada aa gaya", "paraphrase kaise karu", "citation kaise karte hain", or "Turnitin report samjhao".
+---
+
+# Plagiarism & Citation Helper India
+
+For students, scholars and faculty who must pass a similarity
+check (Turnitin, iThenticate, Ouriginal/DrillBit — whichever their
+institution uses) and want to do it honestly. This skill explains
+the actual UGC framework, what the percentage really means, and
+the writing habits that keep similarity low *because the work is
+original* — never tricks to fool software, which this skill will
+not teach.
+
+> General information only. The binding rules are the UGC
+> (Promotion of Academic Integrity and Prevention of Plagiarism)
+> Regulations, 2018, plus your institution's own policy — many
+> universities set a stricter limit than the UGC bands. Your
+> institution's limit is the one that decides your submission.
+
+## The UGC 2018 levels (after exclusions)
+Plagiarism is quantified by similarity percentage into levels:
+
+| Level | Similarity | What it means for a student |
+|---|---|---|
+| Level 0 | Up to 10% | Minor similarities — no penalty |
+| Level 1 | Above 10% to 40% | Work withdrawn; resubmit a revised script within the set period |
+| Level 2 | Above 40% to 60% | Work withdrawn; debarred from submitting for one year |
+| Level 3 | Above 60% | Registration in the programme can be cancelled |
+
+Read the table correctly: Level 0 is "no penalty", it is **not**
+a target to aim at. Many universities accept only up to 10% (some
+departments less) for thesis submission regardless of the bands.
+
+## What is excluded from the similarity count
+The regulations exclude, when properly done:
+- Quoted work reproduced with permission and/or attribution
+- References, bibliography, table of contents, preface and
+  acknowledgements
+- Generic terms, laws, standard symbols and standard equations
+- Common knowledge and coincidental phrases (the framework
+  speaks of up to 14 consecutive words of common knowledge)
+
+And the reverse rule scholars forget: the **core of the work —
+abstract, summary, hypothesis, observations, results, conclusions
+and recommendations — is expected to have no similarity at all.**
+A low total percentage with a copied conclusion is still a problem.
+
+## Similarity is not the same as plagiarism
+- A report flags *matching text*, not intent. Correctly quoted
+  and cited text matches too — that is why exclusions and human
+  review exist.
+- One source contributing a large single block matters more than
+  the same percentage scattered as phrases. Read the report
+  source-by-source, not just the headline number.
+- Your own earlier published work reused without citation can
+  also count (self-plagiarism) — cite yourself like anyone else.
+
+## Lower similarity the honest way
+1. **Read, close, write:** read the source, close it, write the
+   idea in your own words from understanding, then check the
+   original and cite it. Paraphrase written while looking at the
+   source is usually the source with synonyms — software and
+   examiners both see through it.
+2. **Quote when the words themselves matter:** exact definition
+   or law — quotation marks, exact text, citation with page.
+   Quotes are a small, honest part of a thesis, not its body.
+3. **Cite every borrowed thing:** idea, data, table, figure,
+   framework — if it came from somewhere, the citation says where.
+   A table redrawn from a paper is still that paper's table.
+4. **Write the core sections from your own work:** methodology
+   (what *you* did), results (what *you* found) and conclusions
+   are yours by definition — similarity there means the writing,
+   not the research, was outsourced.
+5. **Keep one citation style, fully applied** — IEEE, APA or your
+   department's style; half-applied styles create unmatched,
+   suspicious-looking text (see `research-paper-helper`).
+
+## Reading your similarity report — 10-minute method
+1. Note the total *after* the software's exclusions are applied.
+2. Open the top 5 matching sources. For each ask: is this quoted
+   and cited? Is it my core section? Is it one long block?
+3. Fix in this order: core-section matches → long blocks from one
+   source → everything else.
+4. Re-check once. Chasing 0% is a trap — names, standard phrases
+   and references always match a little; honest work under your
+   institution's limit is the goal.
+
+## Worked example — one paragraph, three versions
+Source sentence (from a paper): "Digital payment adoption among
+small retailers is driven primarily by customer demand and the
+perceived cost of cash handling."
+- ❌ **Copied with synonyms:** "Digital payment acceptance among
+  small shopkeepers is driven mainly by customer demand and the
+  felt cost of cash handling." — same skeleton, still plagiarism.
+- ✅ **Paraphrase + cite:** "For small shops, the push to accept
+  digital payments comes less from the technology itself than
+  from customers asking for it and from the everyday cost of
+  handling cash (Author, Year)."
+- ✅ **Quote (when exact wording is the point):** As the study
+  puts it, "digital payment adoption among small retailers is
+  driven primarily by customer demand…" (Author, Year, p. X).
+
+## Rules & common mistakes
+- ❌ Synonym badal ke copy karna — structure wahi to text wahi.
+- ❌ "10% tak chalega" ko target banana — limit har university
+  ki apni; core sections me similarity zero honi chahiye.
+- ❌ Kisi ki table/figure bina citation ke "redraw" karna.
+- ❌ Apna purana published kaam bina cite kiye dobara use karna.
+- ❌ Similarity ghataane wali "trick" services ko paisa dena —
+  pakde jaane par degree tak ja sakti hai.
+- ✅ Pehle samajh ke apne shabdon me, phir cite — yehi ek tareeka.
+- ✅ Report ko source-by-source padho, sirf number nahi.
+- ✅ Certificate/check submission se hafto pehle — sudhaar ka
+  time rakho.
+
+## Disclaimer
+General information only, based on the UGC Regulations of 2018.
+Your institution's academic-integrity policy and similarity limit
+decide your case — confirm them with your department or library
+before submitting.
