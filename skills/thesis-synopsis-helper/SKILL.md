@@ -1,1 +1,165 @@
-LS0tCm5hbWU6IHRoZXNpcy1zeW5vcHNpcy1oZWxwZXIKZGVzY3JpcHRpb246IEhlbHAgYSBQaEQgb3IgTVBoaWwgc2Nob2xhciBpbiBJbmRpYSB3cml0ZSBhIHJlc2VhcmNoIHN5bm9wc2lzIOKAlCB0aGUgc3RhbmRhcmQgc2VjdGlvbnMsIHJlc2VhcmNoIGdhcCwgb2JqZWN0aXZlcywgbWV0aG9kb2xvZ3kgYW5kIHRpbWVsaW5lIHRoYXQgdW5pdmVyc2l0eSBjb21taXR0ZWVzIGV4cGVjdC4gVXNlIHdoZW4gdGhlIHVzZXIgYXNrcyAic3lub3BzaXMga2Fpc2UgbGlraHUiLCAiUGhEIHN5bm9wc2lzIGZvcm1hdCIsICJyZXNlYXJjaCBwcm9wb3NhbCBiYW5hbmEgaGFpIiwgInN5bm9wc2lzIHJlamVjdCBobyBnYXlhIiwgb3IgInByZS1zdWJtaXNzaW9uIHN5bm9wc2lzIGt5YSBob3RhIGhhaSIuCi0tLQoKIyBUaGVzaXMgU3lub3BzaXMgSGVscGVyIEluZGlhCgpGb3IgUGhEIC8gTVBoaWwgc2Nob2xhcnMgd2hvIG11c3QgZ2V0IGEgc3lub3BzaXMgYXBwcm92ZWQgYmVmb3JlCihvciBqdXN0IGJlZm9yZSBmaW5pc2hpbmcpIHRoZWlyIHJlc2VhcmNoLiBPbmUgaG9uZXN0IGZhY3QgZmlyc3Q6CioqdGhlcmUgaXMgbm8gc2luZ2xlIG5hdGlvbmFsIHN5bm9wc2lzIGZvcm1hdC4qKiBVR0MncyBQaEQKUmVndWxhdGlvbnMgKDIwMjIpIHNldCB0aGUgcHJvY2VzcyDigJQgY291cnNld29yaywgYSBSZXNlYXJjaApBZHZpc29yeSBDb21taXR0ZWUgKFJBQykgdGhhdCByZXZpZXdzIHlvdXIgcHJvcG9zYWwgYW5kIGZpbmFsaXNlcwp5b3VyIHRvcGljIOKAlCBidXQgZXZlcnkgdW5pdmVyc2l0eSdzIFBoRCBvcmRpbmFuY2Ugc2V0cyBpdHMgb3duCnN5bm9wc2lzIGZvcm1hdCwgbGVuZ3RoIGFuZCBjb3BpZXMuIFRoaXMgc2tpbGwgZ2l2ZXMgdGhlIGNvbW1vbgpzdHJ1Y3R1cmUgYWxtb3N0IGFsbCB1bml2ZXJzaXRpZXMgc2hhcmUsIGFuZCB0ZWxscyB5b3UgZXhhY3RseQp3aGF0IHRvIGNvbmZpcm0gaW4geW91ciBvd24gb3JkaW5hbmNlLgoKPiBHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkg4oCUIG5vdCBhY2FkZW1pYyBvciBsZWdhbCBhZHZpY2UuIFlvdXIKPiB1bml2ZXJzaXR5J3MgUGhEIG9yZGluYW5jZSBhbmQgeW91ciBzdXBlcnZpc29yJ3MgaW5zdHJ1Y3Rpb25zCj4gYXJlIHRoZSBmaW5hbCB3b3JkOyB3aGVyZSB0aGlzIHNraWxsIGFuZCB5b3VyIG9yZGluYW5jZSBkaWZmZXIsCj4gdGhlIG9yZGluYW5jZSB3aW5zLgoKIyMgVHdvIGRpZmZlcmVudCBzeW5vcHNlcyDigJQgZG8gbm90IG1peCB0aGVtCjEuICoqUmVnaXN0cmF0aW9uIHN5bm9wc2lzIC8gcmVzZWFyY2ggcHJvcG9zYWwqKiDigJQgd3JpdHRlbiBhZnRlcgogICBjb3Vyc2V3b3JrLCBhdCB0aGUgc3RhcnQuIEl0IHByb3Bvc2VzIHJlc2VhcmNoIHlvdSAqd2lsbCogZG86CiAgIHByb2JsZW0sIGdhcCwgb2JqZWN0aXZlcywgbWV0aG9kLCB0aW1lbGluZS4gVGhlIFJBQy9jb21taXR0ZWUKICAgYXBwcm92ZXMgeW91ciB0b3BpYyBvbiBpdHMgc3RyZW5ndGguCjIuICoqUHJlLXN1Ym1pc3Npb24gc3lub3BzaXMqKiDigJQgd3JpdHRlbiBuZWFyIHRoZSBlbmQsIGluIG1hbnkKICAgdW5pdmVyc2l0aWVzIGFsb25nc2lkZSB0aGUgcHJlLXN1Ym1pc3Npb24gc2VtaW5hciAocmVxdWlyZWQKICAgdW5kZXIgdGhlIFVHQyAyMDIyIHJlZ3VsYXRpb25zKS4gSXQgKnN1bW1hcmlzZXMgZmluaXNoZWQgd29yayo6CiAgIHdoYXQgeW91IGRpZCwgZm91bmQgYW5kIGNvbmNsdWRlZCwgY2hhcHRlciBieSBjaGFwdGVyLgpMZW5ndGggcnVsZXMgdmFyeSB3aWxkbHkg4oCUIG9uZSB1bml2ZXJzaXR5IGNhcHMgdGhlIHN5bm9wc2lzIGF0CmFib3V0IDUsMDAwIHdvcmRzLCBhbm90aGVyIGFza3MgZm9yIGEgc2luZ2xlIHBhZ2UuIEFzayB5b3VyCmRlcGFydG1lbnQgd2hpY2ggc3lub3BzaXMsIHdoYXQgbGVuZ3RoLCBhbmQgaG93IG1hbnkgY29waWVzLApiZWZvcmUgd3JpdGluZyBhIHdvcmQuCgojIyBXaGVuIHRvIHVzZSB0aGlzIHNraWxsCi0gIlN5bm9wc2lzIGJhbmFuYSBoYWksIGZvcm1hdCBreWEgaG90YSBoYWkiCi0gIlJlc2VhcmNoIGdhcCBrYWlzZSBsaWtodSIgLyAib2JqZWN0aXZlcyBrYWlzZSBiYW5hdSIKLSAiQ29tbWl0dGVlIG5lIHN5bm9wc2lzIHdhcGFzIGthciBkaXlhIOKAlCBreWEgZ2FsYXQgaGFpIgotICJQcmUtc3VibWlzc2lvbiBzeW5vcHNpcyBhdXIgcGVobGUgd2FsYSBhbGFnIGhhaSBreWEiCi0gIkxpdGVyYXR1cmUgcmV2aWV3IHN5bm9wc2lzIG1lIGtpdG5hIGxpa2h1IgoKIyMgV2hhdCB5b3UgbmVlZCBmcm9tIHRoZSB1c2VyCi0gRGVncmVlIChQaEQvTVBoaWwpLCBzdWJqZWN0LCBhbmQgdW5pdmVyc2l0eSBuYW1lCi0gV2hpY2ggc3lub3BzaXM6IHJlZ2lzdHJhdGlvbiBvciBwcmUtc3VibWlzc2lvbgotIFRoZSB1bml2ZXJzaXR5J3MgZm9ybWF0IHNoZWV0IC8gb3JkaW5hbmNlIHBvaW50cywgaWYgdGhleSBoYXZlIGl0Ci0gRHJhZnQgdGl0bGUsIHRoZSBwcm9ibGVtIGFyZWEsIGFuZCA04oCTNiBrZXkgcGFwZXJzIHRoZXkgaGF2ZSByZWFkCi0gU3VwZXJ2aXNvcidzIHNwZWNpZmljIGluc3RydWN0aW9ucywgaWYgYW55CgpOZXZlciBhc2sgZm9yIG9yIHN0b3JlIHRoZSBzY2hvbGFyJ3MgcGVyc29uYWwgSUQgbnVtYmVycywgcG9ydGFsCnBhc3N3b3JkcyBvciBPVFBzLiBBIHN5bm9wc2lzIG5lZWRzIHRoZSByZXNlYXJjaCBwbGFuLCBuZXZlcgpjcmVkZW50aWFscy4KCiMjIFRoZSBzdGFuZGFyZCBzdHJ1Y3R1cmUgKDExIHNlY3Rpb25zKQoxLiAqKlRpdGxlKiog4oCUIHNwZWNpZmljIGFuZCBzZWFyY2hhYmxlOiB0aGUgcGhlbm9tZW5vbiwgdGhlCiAgIHBvcHVsYXRpb24vdmFyaWFibGUsIHRoZSBzZXR0aW5nLiBBdm9pZCBzdGFydGluZyB3aXRoCiAgICJBIHN0dWR5IG9m4oCmIiBhbmQgYXZvaWQgYSB3aG9sZSBmaWVsZCBhcyBhIHRpdGxlLgoyLiAqKkludHJvZHVjdGlvbiBhbmQgYmFja2dyb3VuZCoqIOKAlCB0aGUgY29udGV4dCwgYW5kIHdoeSB0aGlzCiAgIHByb2JsZW0gbWF0dGVycyBub3cuIFNob3J0LgozLiAqKlJldmlldyBvZiBsaXRlcmF0dXJlKiog4oCUIHdoYXQgaXMgYWxyZWFkeSBrbm93biwgZ3JvdXBlZCBieQogICAqdGhlbWUqLCBub3QgcGFwZXItYnktcGFwZXIgc3VtbWFyaWVzLiBFbmQgYnkgc2hvd2luZyB3aGF0IGlzCiAgIHN0aWxsIG5vdCBrbm93bi4KNC4gKipSZXNlYXJjaCBnYXAqKiDigJQgb25lIHRpZ2h0IHNlY3Rpb24gbmFtaW5nIHRoZSBnYXAgeW91ciB3b3JrCiAgIGZpbGxzLiBDb21taXR0ZWVzIHJlYWQgdGhpcyBmaXJzdDsgd3JpdGUgaXQgbGlrZSBpdCBtYXR0ZXJzLgo1LiAqKk9iamVjdGl2ZXMqKiDigJQgMyB0byA1LCBlYWNoIHN0YXJ0aW5nIHdpdGggYSBtZWFzdXJhYmxlIHZlcmI6CiAgIHRvIGVzdGltYXRlLCB0byBjb21wYXJlLCB0byBpZGVudGlmeSwgdG8gZXZhbHVhdGUuCjYuICoqUmVzZWFyY2ggcXVlc3Rpb25zIC8gaHlwb3RoZXNlcyoqIOKAlCBvbmUgcGVyIG9iamVjdGl2ZSB3aGVyZQogICB0aGUgZGVzaWduIGFsbG93cy4KNy4gKipSZXNlYXJjaCBtZXRob2RvbG9neSoqIOKAlCBkZXNpZ24sIHBvcHVsYXRpb24gYW5kIHNhbXBsZSwKICAgZGF0YSBzb3VyY2VzLCB0b29scy9pbnN0cnVtZW50cywgYW5hbHlzaXMgcGxhbiwgYW5kIGV0aGljcwogICBhcHByb3ZhbCBpZiB0aGUgd29yayBpbnZvbHZlcyBwZW9wbGUsIGFuaW1hbHMgb3Igc2Vuc2l0aXZlIGRhdGEuCjguICoqU2NvcGUgYW5kIGxpbWl0YXRpb25zKiog4oCUIHdoYXQgeW91IHdpbGwgKm5vdCogY292ZXIsIGFuZCB3aHkKICAgdGhhdCBpcyBhIGRlbGliZXJhdGUgYm91bmRhcnksIG5vdCBhIHdlYWtuZXNzLgo5LiAqKkV4cGVjdGVkIG91dGNvbWVzIGFuZCBzaWduaWZpY2FuY2UqKiDigJQgd2hhdCBjaGFuZ2VzIGlmIHlvdQogICBzdWNjZWVkOiBmb3IgdGhlIGZpZWxkLCBhbmQgZm9yIHByYWN0aWNlL3BvbGljeS4KMTAuICoqV29yayBwbGFuIC8gdGltZWxpbmUqKiDigJQgYnkgc2VtZXN0ZXIgb3IgcGhhc2UsIHJlYWxpc3RpYwogICAgZW5vdWdoIHRoYXQgdGhlIGNvbW1pdHRlZSBiZWxpZXZlcyBpdC4KMTEuICoqUmVmZXJlbmNlcyoqIOKAlCBpbiB0aGUgc3R5bGUgeW91ciBkZXBhcnRtZW50IHVzZXMgKGNvbW1vbmx5CiAgICBBUEEgaW4gc29jaWFsIHNjaWVuY2VzLCBJRUVFIGluIGVuZ2luZWVyaW5nKSDigJQgb25lIHN0eWxlLAogICAgYXBwbGllZCBmdWxseS4KCiMjIFdvcmtmbG93CiMjIyAxLiBDaGVjayB0aGUgb3JkaW5hbmNlIGJlZm9yZSB0aGUgb3V0bGluZQpDb25maXJtIGZyb20geW91ciBkZXBhcnRtZW50OiB3aGljaCBzeW5vcHNpcywgcGFnZS93b3JkIGxpbWl0LApjb3BpZXMsIHRoZSBjb21taXR0ZWUgdGhhdCBzZWVzIGl0IChSQUMgLyBEUkMgLyBCb2FyZCBvZiBTdHVkaWVzKSwKYW5kIGFueSBleHRyYSBzZWN0aW9ucyB5b3VyIHVuaXZlcnNpdHkgYWRkcyAoc29tZSByZXF1aXJlIGV0aGljcwpvciBiaW8tc2FmZXR5IGFwcHJvdmFscyBhdHRhY2hlZCkuCgojIyMgMi4gU2VhcmNoIGJlZm9yZSB5b3UgY2xhaW0gYSBnYXAKQ2hlY2sgKipTaG9kaGdhbmdhKiogKGNvbXBsZXRlZCBJbmRpYW4gdGhlc2VzKSBhbmQKKipTaG9kaGdhbmdvdHJpKiogKGFwcHJvdmVkIHN5bm9wc2VzLCBtYWludGFpbmVkIGJ5IElORkxJQk5FVCkgZm9yCnlvdXIgdG9waWMuIEEgZ2FwIHRoYXQgc29tZW9uZSBmaWxsZWQgdHdvIHllYXJzIGFnbyBpbiBhbm90aGVyCnVuaXZlcnNpdHkgaXMgdGhlIGNvbW1vbmVzdCBhdm9pZGFibGUgZW1iYXJyYXNzbWVudCDigJQgYW5kIHRoZQpyZWFzb24gdGhlc2UgcmVwb3NpdG9yaWVzIGV4aXN0LgoKIyMjIDMuIFdyaXRlIHRoZSBnYXAgYW5kIG9iamVjdGl2ZXMgZmlyc3QKRHJhZnQgc2VjdGlvbnMgNOKAkzYgYmVmb3JlIHRoZSBpbnRyb2R1Y3Rpb24uIElmIHRoZSBnYXAgY2Fubm90IGJlCnNhaWQgaW4gb25lIHBhcmFncmFwaCwgdGhlIHRvcGljIGlzIHN0aWxsIHRvbyB3aWRlIOKAlCBuYXJyb3cgdGhlCnBvcHVsYXRpb24sIHRoZSBwbGFjZSwgb3IgdGhlIHZhcmlhYmxlIHVudGlsIGl0IGNhbi4KCiMjIyA0LiBNYWtlIHRoZSBtZXRob2RvbG9neSBhdWRpdGFibGUKQSBjb21taXR0ZWUgYXBwcm92ZXMgd2hhdCBpdCBjYW4gaW1hZ2luZSBiZWluZyBkb25lLiBOYW1lIHRoZQpzYW1wbGUgc2l6ZSBsb2dpYywgdGhlIGluc3RydW1lbnQsIGFuZCB0aGUgYW5hbHlzaXMgbWV0aG9kIOKAlAoiZGF0YSB3aWxsIGJlIGFuYWx5c2VkIiBhcHByb3ZlcyBub3RoaW5nLgoKIyMjIDUuIEVuZCB3aXRoIHRoZSB0aW1lbGluZSBhbmQgcmVmZXJlbmNlcwpQaGFzZXMgd2l0aCBtb250aHMsIG5vdCB3aXNoZXMuIFJlZmVyZW5jZXMgY29tcGxldGUgYW5kIGluIG9uZQpzdHlsZSDigJQgYSBzbG9wcHkgcmVmZXJlbmNlIGxpc3QgdGVsbHMgdGhlIGNvbW1pdHRlZSBob3cgdGhlCnRoZXNpcyB3aWxsIGxvb2suCgojIyBXb3JrZWQgZXhhbXBsZSDigJQgZ2FwIGFuZCBvYmplY3RpdmVzIHRoYXQgaG9sZCB0b2dldGhlcgpUb3BpYyBhcmVhOiBkaWdpdGFsIHBheW1lbnQgYWRvcHRpb24gYW1vbmcgc21hbGwgcmV0YWlsZXJzLgotICoqV2VhayBnYXA6KiogIlZlcnkgZmV3IHN0dWRpZXMgaGF2ZSBiZWVuIGRvbmUgb24gZGlnaXRhbAogIHBheW1lbnRzLiIgKFVudmVyaWZpYWJsZSwgYW5kIHByb2JhYmx5IGZhbHNlLikKLSAqKldvcmtpbmcgZ2FwOioqICJFeGlzdGluZyBzdHVkaWVzIGNvdmVyIG1ldHJvLWNpdHkgb3JnYW5pc2VkCiAgcmV0YWlsOyBob3cgc2VtaS11cmJhbiwgc2luZ2xlLW93bmVyIHNob3BzIGFkb3B0IGFuZCAqY29udGludWUqCiAgdXNpbmcgZGlnaXRhbCBwYXltZW50cyBhZnRlciB0aGUgZmlyc3QgeWVhciBpcyBub3QgZG9jdW1lbnRlZC4iCi0gKipPYmplY3RpdmVzIHRoYXQgbWF0Y2ggaXQ6KiogKDEpIFRvIGVzdGltYXRlIHRoZSByYXRlIG9mCiAgY29udGludWVkIHVzZSBhZnRlciAxMiBtb250aHMgYW1vbmcgc2luZ2xlLW93bmVyIHNob3BzIGluCiAgc2VtaS11cmJhbiBtYXJrZXRzLiAoMikgVG8gaWRlbnRpZnkgdGhlIGZhY3RvcnMgYXNzb2NpYXRlZCB3aXRoCiAgZGlzY29udGludWF0aW9uLiAoMykgVG8gY29tcGFyZSBjb250aW51ZXJzIGFuZCBkaXNjb250aW51ZXJzIG9uCiAgY29zdCwgdHJ1c3QgYW5kIGN1c3RvbWVyLWRlbWFuZCBtZWFzdXJlcy4KRXZlcnkgb2JqZWN0aXZlIGlzIG1lYXN1cmFibGUsIGFuZCBlYWNoIG1hcHMgdG8gb25lIG1ldGhvZG9sb2d5CmJsb2NrIOKAlCB0aGF0IG1hcHBpbmcgaXMgd2hhdCBhIGNvbW1pdHRlZSBpcyBjaGVja2luZy4KCiMjIFN5bm9wc2lzIHRlbXBsYXRlCgpgYGAKU1lOT1BTSVMg4oCUIDxSZWdpc3RyYXRpb24gLyBQcmUtc3VibWlzc2lvbj4KVGl0bGU6IDzigKY+ClNjaG9sYXI6IDzigKY+IHwgU3VwZXJ2aXNvcjogPOKApj4gfCBEZXBhcnRtZW50LCBVbml2ZXJzaXR5OiA84oCmPgoxLiBJbnRyb2R1Y3Rpb24gYW5kIGJhY2tncm91bmQKMi4gUmV2aWV3IG9mIGxpdGVyYXR1cmUgKHRoZW1lczog4oCmIC8g4oCmIC8g4oCmKQozLiBSZXNlYXJjaCBnYXAKNC4gT2JqZWN0aXZlcyAoM+KAkzUpCjUuIFJlc2VhcmNoIHF1ZXN0aW9ucyAvIGh5cG90aGVzZXMKNi4gTWV0aG9kb2xvZ3kgKGRlc2lnbiwgc2FtcGxlLCB0b29scywgYW5hbHlzaXMsIGV0aGljcykKNy4gU2NvcGUgYW5kIGxpbWl0YXRpb25zCjguIEV4cGVjdGVkIG91dGNvbWVzIGFuZCBzaWduaWZpY2FuY2UKOS4gV29yayBwbGFuIChwaGFzZSDigJQgbW9udGhzKQoxMC4gUmVmZXJlbmNlcyAoc3R5bGU6IDxBUEEvSUVFRS/igKY+KQpVbml2ZXJzaXR5IGZvcm1hdCBjaGVja2VkPyDimJAgTGVuZ3RoIGxpbWl0OiA84oCmPiBDb3BpZXM6IDzigKY+CmBgYAoKIyMgUnVsZXMgJiBjb21tb24gbWlzdGFrZXMKLSDinYwgRHVzcmkgdW5pdmVyc2l0eSBrYSBmb3JtYXQgY29weSBrYXJuYSDigJQgZm9ybWF0IGFwbmkKICB1bml2ZXJzaXR5IGtlIG9yZGluYW5jZSBzZSBsby4KLSDinYwgTGl0ZXJhdHVyZSByZXZpZXcga28gcGFwZXItYnktcGFwZXIgc3VtbWFyeSBiYW5hbmEg4oCUIHRoZW1lCiAga2UgaGlzYWFiIHNlIGdyb3VwIGthcm8sIGdhcCBwZSBraGF0bSBrYXJvLgotIOKdjCAiQmFodXQga2FtIHN0dWR5IGh1YSBoYWkiIHdhbGEgZ2FwIGJpbmEgU2hvZGhnYW5nYSBjaGVjayBraXllLgotIOKdjCBPYmplY3RpdmVzIDjigJMxMCByYWtobmEsIGFhZGhlIGFkaG9vcmUg4oCUIDPigJM1IHBha2tlIHdhbGUuCi0g4p2MIE1ldGhvZG9sb2d5IG1lIHNpcmYgInN1cnZleSBob2dhIiDigJQgc2FtcGxlLCB0b29sIGF1ciBhbmFseXNpcwogIGthIG5hYW0gbGlraG8uCi0g4pyFIFBlaGxlIGdhcCArIG9iamVjdGl2ZXMsIGJhYWQgbWUgaW50cm9kdWN0aW9uLgotIOKchSBTdXBlcnZpc29yIGtvIGRyYWZ0IGNvbW1pdHRlZSBzZSBwZWhsZSBkaWtoYW8g4oCUIHVua2kgZWsKICByZWFkaW5nIGthaSByZXN1Ym1pc3Npb24gYmFjaGF0aSBoYWkuCi0g4pyFIFRpbWVsaW5lIG1lIGJ1ZmZlciByYWtobyDigJQgZXRoaWNzIGFwcHJvdmFsIGF1ciBkYXRhCiAgY29sbGVjdGlvbiBoYW1lc2hhIGFuZGF6ZSBzZSBsYW1iYSBjaGFsdGEgaGFpLgoKIyMgRGlzY2xhaW1lcgpHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkuIFN5bm9wc2lzIGZvcm1hdCwgY29tbWl0dGVlcyBhbmQgcHJvY2Vzcwpmb2xsb3cgeW91ciB1bml2ZXJzaXR5J3MgUGhEIG9yZGluYW5jZSB1bmRlciB0aGUgVUdDIFBoRApSZWd1bGF0aW9ucyDigJQgdGhlIG9yZGluYW5jZSBhbmQgeW91ciBzdXBlcnZpc29yIGFyZSB0aGUgZmluYWwKYXV0aG9yaXR5IGZvciB5b3VyIHN1Ym1pc3Npb24uCg==
+---
+name: thesis-synopsis-helper
+description: Help a PhD or MPhil scholar in India write a research synopsis — the standard sections, research gap, objectives, methodology and timeline that university committees expect. Use when the user asks "synopsis kaise likhu", "PhD synopsis format", "research proposal banana hai", "synopsis reject ho gaya", or "pre-submission synopsis kya hota hai".
+---
+
+# Thesis Synopsis Helper India
+
+For PhD / MPhil scholars who must get a synopsis approved before
+(or just before finishing) their research. One honest fact first:
+**there is no single national synopsis format.** UGC's PhD
+Regulations (2022) set the process — coursework, a Research
+Advisory Committee (RAC) that reviews your proposal and finalises
+your topic — but every university's PhD ordinance sets its own
+synopsis format, length and copies. This skill gives the common
+structure almost all universities share, and tells you exactly
+what to confirm in your own ordinance.
+
+> General information only — not academic or legal advice. Your
+> university's PhD ordinance and your supervisor's instructions
+> are the final word; where this skill and your ordinance differ,
+> the ordinance wins.
+
+## Two different synopses — do not mix them
+1. **Registration synopsis / research proposal** — written after
+   coursework, at the start. It proposes research you *will* do:
+   problem, gap, objectives, method, timeline. The RAC/committee
+   approves your topic on its strength.
+2. **Pre-submission synopsis** — written near the end, in many
+   universities alongside the pre-submission seminar (required
+   under the UGC 2022 regulations). It *summarises finished work*:
+   what you did, found and concluded, chapter by chapter.
+Length rules vary wildly — one university caps the synopsis at
+about 5,000 words, another asks for a single page. Ask your
+department which synopsis, what length, and how many copies,
+before writing a word.
+
+## When to use this skill
+- "Synopsis banana hai, format kya hota hai"
+- "Research gap kaise likhu" / "objectives kaise banau"
+- "Committee ne synopsis wapas kar diya — kya galat hai"
+- "Pre-submission synopsis aur pehle wala alag hai kya"
+- "Literature review synopsis me kitna likhu"
+
+## What you need from the user
+- Degree (PhD/MPhil), subject, and university name
+- Which synopsis: registration or pre-submission
+- The university's format sheet / ordinance points, if they have it
+- Draft title, the problem area, and 4–6 key papers they have read
+- Supervisor's specific instructions, if any
+
+Never ask for or store the scholar's personal ID numbers, portal
+passwords or OTPs. A synopsis needs the research plan, never
+credentials.
+
+## The standard structure (11 sections)
+1. **Title** — specific and searchable: the phenomenon, the
+   population/variable, the setting. Avoid starting with
+   "A study of…" and avoid a whole field as a title.
+2. **Introduction and background** — the context, and why this
+   problem matters now. Short.
+3. **Review of literature** — what is already known, grouped by
+   *theme*, not paper-by-paper summaries. End by showing what is
+   still not known.
+4. **Research gap** — one tight section naming the gap your work
+   fills. Committees read this first; write it like it matters.
+5. **Objectives** — 3 to 5, each starting with a measurable verb:
+   to estimate, to compare, to identify, to evaluate.
+6. **Research questions / hypotheses** — one per objective where
+   the design allows.
+7. **Research methodology** — design, population and sample,
+   data sources, tools/instruments, analysis plan, and ethics
+   approval if the work involves people, animals or sensitive data.
+8. **Scope and limitations** — what you will *not* cover, and why
+   that is a deliberate boundary, not a weakness.
+9. **Expected outcomes and significance** — what changes if you
+   succeed: for the field, and for practice/policy.
+10. **Work plan / timeline** — by semester or phase, realistic
+    enough that the committee believes it.
+11. **References** — in the style your department uses (commonly
+    APA in social sciences, IEEE in engineering) — one style,
+    applied fully.
+
+## Workflow
+### 1. Check the ordinance before the outline
+Confirm from your department: which synopsis, page/word limit,
+copies, the committee that sees it (RAC / DRC / Board of Studies),
+and any extra sections your university adds (some require ethics
+or bio-safety approvals attached).
+
+### 2. Search before you claim a gap
+Check **Shodhganga** (completed Indian theses) and
+**Shodhgangotri** (approved synopses, maintained by INFLIBNET) for
+your topic. A gap that someone filled two years ago in another
+university is the commonest avoidable embarrassment — and the
+reason these repositories exist.
+
+### 3. Write the gap and objectives first
+Draft sections 4–6 before the introduction. If the gap cannot be
+said in one paragraph, the topic is still too wide — narrow the
+population, the place, or the variable until it can.
+
+### 4. Make the methodology auditable
+A committee approves what it can imagine being done. Name the
+sample size logic, the instrument, and the analysis method —
+"data will be analysed" approves nothing.
+
+### 5. End with the timeline and references
+Phases with months, not wishes. References complete and in one
+style — a sloppy reference list tells the committee how the
+thesis will look.
+
+## Worked example — gap and objectives that hold together
+Topic area: digital payment adoption among small retailers.
+- **Weak gap:** "Very few studies have been done on digital
+  payments." (Unverifiable, and probably false.)
+- **Working gap:** "Existing studies cover metro-city organised
+  retail; how semi-urban, single-owner shops adopt and *continue*
+  using digital payments after the first year is not documented."
+- **Objectives that match it:** (1) To estimate the rate of
+  continued use after 12 months among single-owner shops in
+  semi-urban markets. (2) To identify the factors associated with
+  discontinuation. (3) To compare continuers and discontinuers on
+  cost, trust and customer-demand measures.
+Every objective is measurable, and each maps to one methodology
+block — that mapping is what a committee is checking.
+
+## Synopsis template
+
+```
+SYNOPSIS — <Registration / Pre-submission>
+Title: <…>
+Scholar: <…> | Supervisor: <…> | Department, University: <…>
+1. Introduction and background
+2. Review of literature (themes: … / … / …)
+3. Research gap
+4. Objectives (3–5)
+5. Research questions / hypotheses
+6. Methodology (design, sample, tools, analysis, ethics)
+7. Scope and limitations
+8. Expected outcomes and significance
+9. Work plan (phase — months)
+10. References (style: <APA/IEEE/…>)
+University format checked? ☐ Length limit: <…> Copies: <…>
+```
+
+## Rules & common mistakes
+- ❌ Dusri university ka format copy karna — format apni
+  university ke ordinance se lo.
+- ❌ Literature review ko paper-by-paper summary banana — theme
+  ke hisaab se group karo, gap pe khatm karo.
+- ❌ "Bahut kam study hua hai" wala gap bina Shodhganga check kiye.
+- ❌ Objectives 8–10 rakhna, aadhe adhoore — 3–5 pakke wale.
+- ❌ Methodology me sirf "survey hoga" — sample, tool aur analysis
+  ka naam likho.
+- ✅ Pehle gap + objectives, baad me introduction.
+- ✅ Supervisor ko draft committee se pehle dikhao — unki ek
+  reading kai resubmission bachati hai.
+- ✅ Timeline me buffer rakho — ethics approval aur data
+  collection hamesha andaze se lamba chalta hai.
+
+## Disclaimer
+General information only. Synopsis format, committees and process
+follow your university's PhD ordinance under the UGC PhD
+Regulations — the ordinance and your supervisor are the final
+authority for your submission.
