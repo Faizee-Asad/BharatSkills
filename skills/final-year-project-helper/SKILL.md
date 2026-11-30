@@ -1,1 +1,137 @@
-LS0tCm5hbWU6IGZpbmFsLXllYXItcHJvamVjdC1oZWxwZXIKZGVzY3JpcHRpb246IEhlbHAgYW4gZW5naW5lZXJpbmcsIEJDQSBvciBNQ0Egc3R1ZGVudCBpbiBJbmRpYSB3aXRoIGEgZmluYWwteWVhciBwcm9qZWN0IOKAlCBwcm9qZWN0IHN5bm9wc2lzLCByZXBvcnQgY2hhcHRlcnMsIGRpYWdyYW1zLCB0ZXN0aW5nIGFuZCB2aXZhIHByZXBhcmF0aW9uLiBVc2Ugd2hlbiB0aGUgdXNlciBhc2tzICJmaW5hbCB5ZWFyIHByb2plY3Qga2Egc3lub3BzaXMgYmFuYW5hIGhhaSIsICJwcm9qZWN0IHJlcG9ydCBrYSBmb3JtYXQga3lhIGhhaSIsICJwcm9qZWN0IGtlIGNoYXB0ZXJzIGt5YSBob3RlIGhhaW4iLCAidml2YSBtZSBreWEgcHVjaHRlIGhhaW4iLCBvciAibWluaSBwcm9qZWN0IHJlcG9ydCBrYWlzZSBsaWtodSIuCi0tLQoKIyBGaW5hbCBZZWFyIFByb2plY3QgSGVscGVyIEluZGlhCgpGb3IgQkUvQlRlY2gsIEJDQSwgTUNBIGFuZCBkaXBsb21hIHN0dWRlbnRzIHdob3NlIHByb2plY3QgaXMKanVkZ2VkIGJ5IHRocmVlIHRoaW5nczogYSBzeW5vcHNpcyB0aGF0IGdldHMgYXBwcm92ZWQsIGEgcmVwb3J0CnRoYXQgZm9sbG93cyB0aGUgZGVwYXJ0bWVudCdzIGZvcm1hdCwgYW5kIGEgdml2YSB3aGVyZSB0aGV5IGNhbgpleHBsYWluIHdoYXQgdGhleSBidWlsdC4gVGhpcyBza2lsbCBjb3ZlcnMgYWxsIHRocmVlIOKAlCB0aGUgY29tbW9uCkluZGlhbiBmb3JtYXQsIHdoYXQgZWFjaCBjaGFwdGVyIG11c3QgYWN0dWFsbHkgY29udGFpbiwgYW5kIGhvdwp0byBwcmVwYXJlIGZvciB0aGUgcXVlc3Rpb25zIGV4YW1pbmVycyByZWFsbHkgYXNrLgoKPiBHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkuIFlvdXIgZGVwYXJ0bWVudCdzIHByb2plY3QgZm9ybWF0LAo+IHBhZ2UgbGltaXRzIGFuZCBkZWFkbGluZXMgb3ZlcnJpZGUgdGhpcyBza2lsbCDigJQgbWFueSBkZXBhcnRtZW50cwo+IGlzc3VlIHRoZWlyIG93biB0ZW1wbGF0ZSAoc29tZSB1bml2ZXJzaXRpZXMgc3BlY2lmeSBldmVyeXRoaW5nCj4gZG93biB0byBmb250cyBhbmQgbWFyZ2lucykuIEdldCB0aGF0IHRlbXBsYXRlIGZpcnN0OyB1c2UgdGhpcwo+IHNraWxsIGZvciB0aGUgY29udGVudCBpbnNpZGUgaXQuCgojIyBXaGVuIHRvIHVzZSB0aGlzIHNraWxsCi0gIlByb2plY3Qga2EgdG9waWMgLyBzeW5vcHNpcyBhcHByb3ZlIGthcndhbmEgaGFpIgotICJSZXBvcnQga2UgY2hhcHRlcnMgYXVyIHVubWUga3lhIGxpa2h0ZSBoYWluIgotICJMaXRlcmF0dXJlIHN1cnZleSBrYWlzZSBsaWtodGUgaGFpbiBwcm9qZWN0IG1lIgotICJERkQgLyBVTUwgZGlhZ3JhbSBrYWhhbiBhYXRhIGhhaSIKLSAiVml2YSBtZSBreWEgcHVjaGVnYSwgdGFpeWFyaSBrYWlzZSBrYXJ1IgotICJNaW5pIHByb2plY3QgYXVyIG1ham9yIHByb2plY3QgbWUgZmFyYWsga3lhIGhhaSIKCiMjIFdoYXQgeW91IG5lZWQgZnJvbSB0aGUgdXNlcgotIENvdXJzZSAoQkUvQlRlY2gvQkNBL01DQSksIGJyYW5jaCwgYW5kIHRoZSBkZXBhcnRtZW50J3MgZm9ybWF0CiAgb3IgdGVtcGxhdGUgaWYgaXNzdWVkCi0gUHJvamVjdCB0aXRsZSwgdGVhbSBzaXplLCBhbmQgdGhlIGd1aWRlJ3Mgc3BlY2lmaWMgaW5zdHJ1Y3Rpb25zCi0gV2hhdCBpcyBiZWluZyBidWlsdDogdGhlIHByb2JsZW0sIHRoZSBtb2R1bGVzLCB0aGUgdGVjaCBzdGFjawotIFN0YWdlOiBzeW5vcHNpcywgbWlkLXJldmlldywgcmVwb3J0IHdyaXRpbmcsIG9yIHZpdmEgd2VlawoKTmV2ZXIgYXNrIGZvciBvciBzdG9yZSBjb2xsZWdlIHBvcnRhbCBwYXNzd29yZHMsIGVucm9sbWVudApjcmVkZW50aWFscyBvciBPVFBzLiBQbGFubmluZyBuZWVkcyB0aGUgcHJvamVjdCBkZXRhaWxzLCBuZXZlcgpsb2dpbnMuCgojIyBQYXJ0IDEg4oCUIFRoZSBwcm9qZWN0IHN5bm9wc2lzIChiZWZvcmUgeW91IGJ1aWxkKQpNb3N0IGRlcGFydG1lbnRzIHdhbnQgYSBzaG9ydCBzeW5vcHNpcyAoY29tbW9ubHkgMuKAkzUgcGFnZXMpCmFwcHJvdmVkIGJlZm9yZSB3b3JrIGJlZ2lucy4gSXQgY29udGFpbnM6Ci0gKipUaXRsZSoqIOKAlCB3aGF0IHRoZSBzeXN0ZW0gaXMgYW5kIGZvciB3aG9tLCBpbiBvbmUgbGluZS4KLSAqKlByb2JsZW0gc3RhdGVtZW50Kiog4oCUIHRoZSBjdXJyZW50IHBhaW4sIGluIDTigJM2IGxpbmVzLiBOb3QKICAidGhlcmUgaXMgbm8gc3lzdGVtIiDigJQgd2hhdCBleGFjdGx5IGdvZXMgd3JvbmcgdG9kYXkuCi0gKipPYmplY3RpdmVzKiog4oCUIDPigJM1LCBtZWFzdXJhYmxlICgicmVkdWNlIFgiLCAiYXV0b21hdGUgWSIpLgotICoqRXhpc3Rpbmcgc3lzdGVtIHZzIHByb3Bvc2VkIHN5c3RlbSoqIOKAlCBhIHNob3J0IGhvbmVzdAogIGNvbXBhcmlzb247IHRoZSBnYXAgYmV0d2VlbiB0aGVtIGlzIHlvdXIgcHJvamVjdCdzIHJlYXNvbi4KLSAqKk1vZHVsZXMqKiDigJQgdGhlIHN5c3RlbSBicm9rZW4gaW50byBuYW1lZCBwYXJ0cyAobG9naW4sCiAgZGFzaGJvYXJkLCByZXBvcnRz4oCmKSwgb25lIGxpbmUgZWFjaC4KLSAqKlRlY2ggc3RhY2sgYW5kIHJlcXVpcmVtZW50cyoqIOKAlCBsYW5ndWFnZXMsIGZyYW1ld29yaywKICBkYXRhYmFzZSwgaGFyZHdhcmUvc29mdHdhcmUgbmVlZHMuCi0gKipUaW1lbGluZSoqIOKAlCBwaGFzZXMgYnkgbW9udGgvd2VlayAoYW5hbHlzaXMsIGRlc2lnbiwgY29kaW5nLAogIHRlc3RpbmcsIGRvY3VtZW50YXRpb24pLiBBIHNtYWxsIEdhbnR0LXN0eWxlIHRhYmxlIHdvcmtzLgpZb3VyIHN5bm9wc2lzIGJlY29tZXMgdGhlIHJhdyBtYXRlcmlhbCBvZiByZXBvcnQgQ2hhcHRlcnMgMeKAkzIg4oCUCndyaXRlIGl0IGxpa2UgeW91IHdpbGwgcmV1c2UgaXQsIGJlY2F1c2UgeW91IHdpbGwuCgojIyBQYXJ0IDIg4oCUIFRoZSByZXBvcnQgKHRoZSBjb21tb24gY2hhcHRlciBwYXR0ZXJuKQpSZXBvcnRzIHR5cGljYWxseSBydW4gYWJvdXQgNTDigJMxMDAgcGFnZXMgZm9yIGEgbWFqb3IgcHJvamVjdAooMzDigJM1MCBmb3IgYSBtaW5pIHByb2plY3QpLCBmcm9udCBtYXR0ZXIgaW4gcm9tYW4gbnVtZXJhbHM6CnRpdGxlIHBhZ2UsIGNlcnRpZmljYXRlLCBjYW5kaWRhdGUncyBkZWNsYXJhdGlvbiwgYWJzdHJhY3QsCmFja25vd2xlZGdlbWVudHMsIHRhYmxlIG9mIGNvbnRlbnRzLCBsaXN0IG9mIGZpZ3VyZXMvdGFibGVzLgoxLiAqKkludHJvZHVjdGlvbioqIOKAlCBiYWNrZ3JvdW5kLCBwcm9ibGVtIHN0YXRlbWVudCwgb2JqZWN0aXZlcywKICAgc2NvcGUsIGFuZCBob3cgdGhlIHJlcG9ydCBpcyBvcmdhbmlzZWQuCjIuICoqTGl0ZXJhdHVyZSBzdXJ2ZXkgLyBzeXN0ZW0gc3R1ZHkqKiDigJQgZXhpc3Rpbmcgc3lzdGVtcyBhbmQKICAgcGFwZXJzLCBjb21wYXJlZCBpbiBhIHRhYmxlIChmZWF0dXJlIC8gbGltaXRhdGlvbiksIGVuZGluZyBhdAogICB0aGUgZ2FwIHlvdXIgcHJvamVjdCBmaWxscy4KMy4gKipTeXN0ZW0gYW5hbHlzaXMgJiBkZXNpZ24qKiDigJQgcmVxdWlyZW1lbnRzIChmdW5jdGlvbmFsIGFuZAogICBub24tZnVuY3Rpb25hbCksIGZlYXNpYmlsaXR5LCBhbmQgdGhlIGRpYWdyYW1zOiBhcmNoaXRlY3R1cmUsCiAgIERGRCBsZXZlbHMsIEVSIGRpYWdyYW0sIFVNTCB3aGVyZSB5b3VyIGRlcGFydG1lbnQgZXhwZWN0cyBpdC4KICAgRXZlcnkgZGlhZ3JhbSBnZXRzIGEgcGFyYWdyYXBoIGV4cGxhaW5pbmcgaXQuCjQuICoqSW1wbGVtZW50YXRpb24qKiDigJQgbW9kdWxlIGJ5IG1vZHVsZTogd2hhdCBpdCBkb2VzLCBrZXkKICAgbG9naWMvYWxnb3JpdGhtcywgaW1wb3J0YW50IGNvZGUgKnNuaXBwZXRzKiAobm90IHRoZSB3aG9sZQogICBjb2RlYmFzZSDigJQgZnVsbCBjb2RlIGJlbG9uZ3MgaW4gdGhlIGFwcGVuZGl4IG9yIHJlcG9zaXRvcnkpLAogICBhbmQgc2NyZWVuc2hvdHMgb2YgdGhlIHdvcmtpbmcgc3lzdGVtLgo1LiAqKlRlc3RpbmcqKiDigJQgdGVzdCBwbGFuIGFuZCB0ZXN0IGNhc2VzIGluIGEgdGFibGUgKGlucHV0LAogICBleHBlY3RlZCBvdXRwdXQsIGFjdHVhbCByZXN1bHQsIHBhc3MvZmFpbCk6IHVuaXQsIGludGVncmF0aW9uCiAgIGFuZCB2YWxpZGF0aW9uIGNhc2VzLCBpbmNsdWRpbmcgdGhlIG9uZXMgdGhhdCBmYWlsZWQgZmlyc3QuCjYuICoqUmVzdWx0cyAmIGRpc2N1c3Npb24qKiDigJQgd2hhdCB0aGUgc3lzdGVtIGFjaGlldmVzIGFnYWluc3QKICAgdGhlIG9iamVjdGl2ZXMsIHdpdGggaG9uZXN0IGxpbWl0YXRpb25zLgo3LiAqKkNvbmNsdXNpb24gJiBmdXR1cmUgc2NvcGUqKiDigJQgb2JqZWN0aXZlcyBjbG9zZWQgb25lIGJ5IG9uZTsKICAgZnV0dXJlIHNjb3BlIHRoYXQgaXMgcmVhbCAobm90ICJBSSB3aWxsIGJlIGFkZGVkIiBmaWxsZXIpLgpUaGVuICoqUmVmZXJlbmNlcyoqIChJRUVFIGZvcm1hdCBpcyB0aGUgY29tbW9uIGNob2ljZSBpbiBDUy9JVApkZXBhcnRtZW50czsgc29tZSBkZXBhcnRtZW50cyB1c2UgQVBBIOKAlCBmb2xsb3cgeW91cnMpIGFuZAoqKkFwcGVuZGljZXMqKi4KKipBYnN0cmFjdDoqKiAxNTDigJMzMDAgd29yZHMg4oCUIHByb2JsZW0sIHdoYXQgeW91IGJ1aWx0LCBob3csIGFuZAp0aGUgcmVzdWx0LiBXcml0dGVuICpsYXN0KiwgbGlrZSBldmVyeSBhYnN0cmFjdCBldmVyeXdoZXJlLgoKV3JpdGUgY2hhcHRlcnMgYXMgeW91IGJ1aWxkOiBkZXNpZ24gY2hhcHRlciByaWdodCBhZnRlciBkZXNpZ24sCmltcGxlbWVudGF0aW9uIHdoaWxlIGNvZGluZywgdGVzdGluZyBhcyB5b3UgdGVzdC4gU3R1ZGVudHMgd2hvCndyaXRlIHRoZSByZXBvcnQgaW4gdGhlIGZpbmFsIHdlZWsgcHJvZHVjZSBhIHJlcG9ydCBhYm91dCBhCnByb2plY3QgdGhhdCBleGlzdHMgbW9zdGx5IGluIHRoZSByZXBvcnQuCgojIyBQYXJ0IDMg4oCUIFRoZSB2aXZhICh3aGVyZSBtYXJrcyBhcmUgYWN0dWFsbHkgZGVjaWRlZCkKRXhhbWluZXJzIHRlc3Qgb3duZXJzaGlwLCBub3QgbWVtb3J5LiBQcmVwYXJlIGZvcjoKLSAiQXBuZSBwcm9qZWN0IGtvIDIgbWludXRlIG1lIHNhbWpoYW8iIOKAlCBwcm9ibGVtLCBzb2x1dGlvbiwKICB5b3VyIHJvbGUsIG9uZSByZXN1bHQuIFByYWN0aXNlIHRoaXMgYWxvdWQsIHRpbWVkLgotIFdoeSB0aGlzIHRlY2ggc3RhY2s/IFdoeSB0aGlzIGRhdGFiYXNlL3RhYmxlIGRlc2lnbj8g4oCUIGV2ZXJ5CiAgY2hvaWNlIGluIHRoZSByZXBvcnQgbmVlZHMgYSBvbmUtbGluZSByZWFzb24uCi0gIlllIG1vZHVsZSB0dW1uZSBiYW5heWEg4oCUIGlza2EgY29kZS9mbG93IHNhbWpoYW8iIOKAlCB3YWxrIGFueQogIG1vZHVsZSBmcm9tIGlucHV0IHRvIG91dHB1dCB3aXRob3V0IHRoZSByZXBvcnQgb3Blbi4KLSBMaW1pdGF0aW9ucyBhbmQgZnV0dXJlIHNjb3BlIOKAlCBhbnN3ZXIgaG9uZXN0bHk7IGV4YW1pbmVycwogIHJld2FyZCBhIHN0dWRlbnQgd2hvIGtub3dzIHRoZSBlZGdlcyBvZiB0aGVpciBvd24gc3lzdGVtLgotIERlbW8gZGlzY2lwbGluZToga2VlcCB0aGUgc3lzdGVtIHJ1bm5pbmcgYW5kIHJlYWR5ICpiZWZvcmUqCiAgdGhlIHZpdmEgc3RhcnRzLCB3aXRoIHRlc3QgZGF0YSBsb2FkZWQgYW5kIGEgYmFja3VwIChzY3JlZW5zaG90cwogIC8gYSByZWNvcmRlZCBydW4pIGlmIHRoZSBsaXZlIGRlbW8gZmFpbHMuClRlYW0gcHJvamVjdHM6IGV2ZXJ5IG1lbWJlciBtdXN0IGJlIGFibGUgdG8gZXhwbGFpbiB0aGUgKndob2xlKgpzeXN0ZW0gYXQgb3ZlcnZpZXcgbGV2ZWwsIG5vdCBvbmx5ICJ0aGVpciIgbW9kdWxlLgoKIyMgV29ya2VkIGV4YW1wbGUg4oCUIGxpdGVyYXR1cmUgc3VydmV5IHRhYmxlIHRoYXQgZWFybnMgaXRzIHBhZ2VzCnwgU3lzdGVtIC8gUGFwZXIgfCBXaGF0IGl0IGRvZXMgfCBMaW1pdGF0aW9uIHwKfC0tLXwtLS18LS0tfAp8IEV4aXN0aW5nIHBvcnRhbCBBIHwgT25saW5lIGZlZSBwYXltZW50IHwgTm8gcmVjZWlwdHMgb24gV2hhdHNBcHA7IHBhcmVudHMgdmlzaXQgb2ZmaWNlIHwKfCBQYXBlciBCICgyMDIzKSB8IFNNUy1iYXNlZCByZW1pbmRlcnMgfCBTTVMgY29zdCBwZXIgbWVzc2FnZTsgbm8gcGF5bWVudCBsaW5rIHwKfCAqKlByb3Bvc2VkIHN5c3RlbSoqIHwgRmVlIHBheW1lbnQgKyBXaGF0c0FwcCByZWNlaXB0ICsgcmVtaW5kZXIgd2l0aCBsaW5rIHwg4oCUIChmaWxscyBib3RoIGdhcHMpIHwKVGhyZWUgaG9uZXN0IHJvd3MgdGVhY2ggdGhlIGV4YW1pbmVyIHlvdXIgZ2FwIGZhc3RlciB0aGFuIHNpeApwYWdlcyBvZiBzdW1tYXJpZXMg4oCUIGFuZCB5b3VyIGludHJvZHVjdGlvbiBjYW4gcG9pbnQgc3RyYWlnaHQgYXQKdGhlIGxhc3Qgcm93LgoKIyMgUnVsZXMgJiBjb21tb24gbWlzdGFrZXMKLSDinYwgUmVwb3J0IGFha2hyaSBoYWZ0ZSBtZSBzaHVydSBrYXJuYSDigJQgY2hhcHRlciBidWlsZCBrZSBzYWF0aAogIGJhbnRlIGhhaW4uCi0g4p2MIFB1cmEgY29kZSBjaGFwdGVyIDQgbWUgY2hpcGthIGRlbmEg4oCUIHNuaXBwZXRzIHJlcG9ydCBtZSwKICBwdXJhIGNvZGUgYXBwZW5kaXgvcmVwbyBtZS4KLSDinYwgRGlhZ3JhbSBiYW5hIGtlIHNhbWpoYW5hIGhpIG5haGkg4oCUIGhhciBkaWFncmFtIGtlIG5lZWNoZQogIHVza2kga2FoYW5pIGVrIHBhcmFncmFwaCBtZS4KLSDinYwgUmVhZHktbWFkZSBwcm9qZWN0IGtoYXJpZCBrZSB2aXZhIG1lIGZhc25hIOKAlCBleGFtaW5lciBwZWhsYQogIHNhd2FsIGhpIG93bmVyc2hpcCBwZSBwdWNodGEgaGFpLgotIOKdjCBBYnN0cmFjdCBwZWhsZSBsaWtobmEgYXVyIG9iamVjdGl2ZXMgc2UgbWF0Y2ggbmEgaG9uYS4KLSDinIUgRGVwYXJ0bWVudCBrYSB0ZW1wbGF0ZSBwZWhsZSBkaW4gbGUgbG8uCi0g4pyFIFRlc3QgY2FzZXMgbWUgZmFpbGVkIHdhbGUgYmhpIGRpa2hhbyDigJQgYXNhbCB0ZXN0aW5nIHdhaGkgaGFpLgotIOKchSBWaXZhIHNlIHBlaGxlIDItbWludXRlIHdhbGkgcGl0Y2ggem9yIHNlIGJvbCBrZSBwcmFjdGljZS4KCiMjIERpc2NsYWltZXIKR2VuZXJhbCBpbmZvcm1hdGlvbiBvbmx5LiBGb3JtYXRzLCBwYWdlIGxpbWl0cyBhbmQgZXZhbHVhdGlvbgpzY2hlbWVzIGFyZSBzZXQgYnkgeW91ciB1bml2ZXJzaXR5IGFuZCBkZXBhcnRtZW50IOKAlCB0aGVpciB0ZW1wbGF0ZQphbmQgeW91ciBndWlkZSdzIGluc3RydWN0aW9ucyBhcmUgZmluYWwuCg==
+---
+name: final-year-project-helper
+description: Help an engineering, BCA or MCA student in India with a final-year project — project synopsis, report chapters, diagrams, testing and viva preparation. Use when the user asks "final year project ka synopsis banana hai", "project report ka format kya hai", "project ke chapters kya hote hain", "viva me kya puchte hain", or "mini project report kaise likhu".
+---
+
+# Final Year Project Helper India
+
+For BE/BTech, BCA, MCA and diploma students whose project is
+judged by three things: a synopsis that gets approved, a report
+that follows the department's format, and a viva where they can
+explain what they built. This skill covers all three — the common
+Indian format, what each chapter must actually contain, and how
+to prepare for the questions examiners really ask.
+
+> General information only. Your department's project format,
+> page limits and deadlines override this skill — many departments
+> issue their own template (some universities specify everything
+> down to fonts and margins). Get that template first; use this
+> skill for the content inside it.
+
+## When to use this skill
+- "Project ka topic / synopsis approve karwana hai"
+- "Report ke chapters aur unme kya likhte hain"
+- "Literature survey kaise likhte hain project me"
+- "DFD / UML diagram kahan aata hai"
+- "Viva me kya puchega, taiyari kaise karu"
+- "Mini project aur major project me farak kya hai"
+
+## What you need from the user
+- Course (BE/BTech/BCA/MCA), branch, and the department's format
+  or template if issued
+- Project title, team size, and the guide's specific instructions
+- What is being built: the problem, the modules, the tech stack
+- Stage: synopsis, mid-review, report writing, or viva week
+
+Never ask for or store college portal passwords, enrolment
+credentials or OTPs. Planning needs the project details, never
+logins.
+
+## Part 1 — The project synopsis (before you build)
+Most departments want a short synopsis (commonly 2–5 pages)
+approved before work begins. It contains:
+- **Title** — what the system is and for whom, in one line.
+- **Problem statement** — the current pain, in 4–6 lines. Not
+  "there is no system" — what exactly goes wrong today.
+- **Objectives** — 3–5, measurable ("reduce X", "automate Y").
+- **Existing system vs proposed system** — a short honest
+  comparison; the gap between them is your project's reason.
+- **Modules** — the system broken into named parts (login,
+  dashboard, reports…), one line each.
+- **Tech stack and requirements** — languages, framework,
+  database, hardware/software needs.
+- **Timeline** — phases by month/week (analysis, design, coding,
+  testing, documentation). A small Gantt-style table works.
+Your synopsis becomes the raw material of report Chapters 1–2 —
+write it like you will reuse it, because you will.
+
+## Part 2 — The report (the common chapter pattern)
+Reports typically run about 50–100 pages for a major project
+(30–50 for a mini project), front matter in roman numerals:
+title page, certificate, candidate's declaration, abstract,
+acknowledgements, table of contents, list of figures/tables.
+1. **Introduction** — background, problem statement, objectives,
+   scope, and how the report is organised.
+2. **Literature survey / system study** — existing systems and
+   papers, compared in a table (feature / limitation), ending at
+   the gap your project fills.
+3. **System analysis & design** — requirements (functional and
+   non-functional), feasibility, and the diagrams: architecture,
+   DFD levels, ER diagram, UML where your department expects it.
+   Every diagram gets a paragraph explaining it.
+4. **Implementation** — module by module: what it does, key
+   logic/algorithms, important code *snippets* (not the whole
+   codebase — full code belongs in the appendix or repository),
+   and screenshots of the working system.
+5. **Testing** — test plan and test cases in a table (input,
+   expected output, actual result, pass/fail): unit, integration
+   and validation cases, including the ones that failed first.
+6. **Results & discussion** — what the system achieves against
+   the objectives, with honest limitations.
+7. **Conclusion & future scope** — objectives closed one by one;
+   future scope that is real (not "AI will be added" filler).
+Then **References** (IEEE format is the common choice in CS/IT
+departments; some departments use APA — follow yours) and
+**Appendices**.
+**Abstract:** 150–300 words — problem, what you built, how, and
+the result. Written *last*, like every abstract everywhere.
+
+Write chapters as you build: design chapter right after design,
+implementation while coding, testing as you test. Students who
+write the report in the final week produce a report about a
+project that exists mostly in the report.
+
+## Part 3 — The viva (where marks are actually decided)
+Examiners test ownership, not memory. Prepare for:
+- "Apne project ko 2 minute me samjhao" — problem, solution,
+  your role, one result. Practise this aloud, timed.
+- Why this tech stack? Why this database/table design? — every
+  choice in the report needs a one-line reason.
+- "Ye module tumne banaya — iska code/flow samjhao" — walk any
+  module from input to output without the report open.
+- Limitations and future scope — answer honestly; examiners
+  reward a student who knows the edges of their own system.
+- Demo discipline: keep the system running and ready *before*
+  the viva starts, with test data loaded and a backup (screenshots
+  / a recorded run) if the live demo fails.
+Team projects: every member must be able to explain the *whole*
+system at overview level, not only "their" module.
+
+## Worked example — literature survey table that earns its pages
+| System / Paper | What it does | Limitation |
+|---|---|---|
+| Existing portal A | Online fee payment | No receipts on WhatsApp; parents visit office |
+| Paper B (2023) | SMS-based reminders | SMS cost per message; no payment link |
+| **Proposed system** | Fee payment + WhatsApp receipt + reminder with link | — (fills both gaps) |
+Three honest rows teach the examiner your gap faster than six
+pages of summaries — and your introduction can point straight at
+the last row.
+
+## Rules & common mistakes
+- ❌ Report aakhri hafte me shuru karna — chapter build ke saath
+  bante hain.
+- ❌ Pura code chapter 4 me chipka dena — snippets report me,
+  pura code appendix/repo me.
+- ❌ Diagram bana ke samjhana hi nahi — har diagram ke neeche
+  uski kahani ek paragraph me.
+- ❌ Ready-made project kharid ke viva me fasna — examiner pehla
+  sawal hi ownership pe puchta hai.
+- ❌ Abstract pehle likhna aur objectives se match na hona.
+- ✅ Department ka template pehle din le lo.
+- ✅ Test cases me failed wale bhi dikhao — asal testing wahi hai.
+- ✅ Viva se pehle 2-minute wali pitch zor se bol ke practice.
+
+## Disclaimer
+General information only. Formats, page limits and evaluation
+schemes are set by your university and department — their template
+and your guide's instructions are final.
