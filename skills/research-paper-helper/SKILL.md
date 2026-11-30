@@ -1,1 +1,146 @@
-LS0tCm5hbWU6IHJlc2VhcmNoLXBhcGVyLWhlbHBlcgpkZXNjcmlwdGlvbjogSGVscCBhIHN0dWRlbnQgb3Igc2Nob2xhciBpbiBJbmRpYSB3cml0ZSBhIHJlc2VhcmNoIHBhcGVyIOKAlCBJTVJhRCBzdHJ1Y3R1cmUsIGFic3RyYWN0IGFuZCBrZXl3b3JkcywgSUVFRSB2cyBBUEEgcmVmZXJlbmNpbmcsIGFuZCBjaG9vc2luZyBhIGdlbnVpbmUgam91cm5hbC4gVXNlIHdoZW4gdGhlIHVzZXIgYXNrcyAicmVzZWFyY2ggcGFwZXIga2Fpc2UgbGlraHUiLCAicGFwZXIgcHVibGlzaCBrYXJuYSBoYWkiLCAiYWJzdHJhY3Qga2Fpc2UgbGlraHRlIGhhaW4iLCAiSUVFRSBmb3JtYXQga3lhIGhvdGEgaGFpIiwgb3IgImpvdXJuYWwgc2FoaSBoYWkgeWEgZmFrZSIuCi0tLQoKIyBSZXNlYXJjaCBQYXBlciBIZWxwZXIgSW5kaWEKCkZvciBVRy9QRyBzdHVkZW50cyBhbmQgUGhEIHNjaG9sYXJzIHdyaXRpbmcgYSBwYXBlciBmb3IgYSBjbGFzcywKYSBjb25mZXJlbmNlLCBvciBhIGpvdXJuYWwuIEEgcmVzZWFyY2ggcGFwZXIgaXMgb25lIGlkZWEsIHByb3ZlbgppbiBhIGZpeGVkIHNoYXBlOiB0aGUgKipJTVJhRCoqIHN0cnVjdHVyZSAoSW50cm9kdWN0aW9uLCBNZXRob2RzLApSZXN1bHRzLCBhbmQgRGlzY3Vzc2lvbikgdGhhdCBqb3VybmFscyBhY3Jvc3MgdGhlIHdvcmxkIGV4cGVjdC4KVGhpcyBza2lsbCB3YWxrcyB0aGF0IHNoYXBlLCB0aGUgdHdvIHJlZmVyZW5jZSBzdHlsZXMgSW5kaWFuCnN0dWRlbnRzIG1lZXQgbW9zdCAoSUVFRSBhbmQgQVBBKSwgYW5kIHRoZSBqb3VybmFsLWNob2ljZSB0cmFwcwp0aGF0IHdhc3RlIG1vbmV5IGFuZCB5ZWFycy4KCj4gR2VuZXJhbCBpbmZvcm1hdGlvbiBvbmx5IOKAlCBub3QgYWNhZGVtaWMgYWR2aWNlIGZvciB5b3VyIHNwZWNpZmljCj4gc3VibWlzc2lvbi4gRXZlcnkgam91cm5hbCBoYXMgaXRzIG93biBhdXRob3IgZ3VpZGVsaW5lcyAod29yZAo+IGxpbWl0cywgdGVtcGxhdGUsIHN0eWxlKSBhbmQgdGhvc2Ugb3ZlcnJpZGUgdGhpcyBza2lsbC4gUmVhZAo+IHlvdXIgdGFyZ2V0IGpvdXJuYWwncyBndWlkZWxpbmVzIGJlZm9yZSBmb3JtYXR0aW5nIGFueXRoaW5nLgoKIyMgV2hlbiB0byB1c2UgdGhpcyBza2lsbAotICJSZXNlYXJjaCBwYXBlciBsaWtobmEgaGFpIOKAlCBzdHJ1Y3R1cmUga3lhIGhvdGEgaGFpIgotICJBYnN0cmFjdCAvIGtleXdvcmRzIGthaXNlIGxpa2h0ZSBoYWluIgotICJSZWZlcmVuY2VzIElFRUUgbWUgaGFpIHlhIEFQQSBtZSDigJQgZmFyYWsga3lhIGhhaSIKLSAiUGFwZXIgY29uZmVyZW5jZSBrZSBsaXllIGhhaSB5YSBqb3VybmFsIGtlIGxpeWUiCi0gIkVrIGpvdXJuYWwgcGFpc2EgbWFhbmcgcmFoYSBoYWkg4oCUIHNhaGkgaGFpIGt5YSIKLSAiR3VpZGUgbmUgYm9sYSBwYXBlciBwdWJsaXNoIGthcm8g4oCUIGthaGFuIHNlIHNodXJ1IGthcnUiCgojIyBXaGF0IHlvdSBuZWVkIGZyb20gdGhlIHVzZXIKLSBUb3BpYyBhbmQgdGhlIG9uZSBjb3JlIGZpbmRpbmcvaWRlYSBvZiB0aGUgcGFwZXIKLSBXaGVyZSBpdCBpcyBnb2luZzogY2xhc3MgYXNzaWdubWVudCwgY29uZmVyZW5jZSwgb3Igam91cm5hbAogIChhbmQgdGhlIGpvdXJuYWwvY29uZmVyZW5jZSBuYW1lLCBpZiBmaXhlZCkKLSBUaGUgc3R5bGUgdGhlIGRlcGFydG1lbnQvam91cm5hbCByZXF1aXJlcyAoSUVFRSwgQVBBLCBvdGhlcikKLSBXaGF0IG1hdGVyaWFsIGV4aXN0czogZGF0YS9yZXN1bHRzLCBhIHByb2plY3QsIGEgdGhlc2lzIGNoYXB0ZXIKCk5ldmVyIGFzayBmb3Igb3Igc3RvcmUgYW55b25lJ3MgbG9naW4sIHBheW1lbnQgZGV0YWlscyBvciBPVFAuClN1Ym1pc3Npb24gaGFwcGVucyBvbiB0aGUgam91cm5hbC9jb25mZXJlbmNlIHNpdGUgYnkgdGhlIGF1dGhvci4KCiMjIFRoZSBJTVJhRCBzdHJ1Y3R1cmUKMS4gKipUaXRsZSoqIOKAlCBzcGVjaWZpYzogdGhlIHZhcmlhYmxlL3RvcGljLCB0aGUgcG9wdWxhdGlvbiBvcgogICBzeXN0ZW0sIHRoZSBzZXR0aW5nLiBSb3VnaGx5IDEw4oCTMjAgd29yZHM7IG5vIGFiYnJldmlhdGlvbnMsCiAgIG5vICJhIHN0dWR5IG9mIi4KMi4gKipBYnN0cmFjdCoqIOKAlCBvbmUgcGFyYWdyYXBoLCB1c3VhbGx5ICoqMTUw4oCTMjUwIHdvcmRzKio6CiAgIHRoZSBwcm9ibGVtICgx4oCTMiBsaW5lcyksIHRoZSBtZXRob2QgKDHigJMyIGxpbmVzKSwgdGhlIGtleQogICByZXN1bHQgKndpdGggaXRzIG51bWJlciogKDHigJMyIGxpbmVzKSwgdGhlIGNvbmNsdXNpb24gKDEgbGluZSkuCiAgIE5vIGNpdGF0aW9ucywgbm8gdW5kZWZpbmVkIHNob3J0IGZvcm1zLiBXcml0ZSBpdCBsYXN0LgozLiAqKktleXdvcmRzKiog4oCUIDTigJM2IHRlcm1zIGEgc2VhcmNoZXIgd291bGQgdHlwZTsgZG8gbm90IHNpbXBseQogICByZXBlYXQgdGhlIHRpdGxlJ3Mgd29yZHMuCjQuICoqSW50cm9kdWN0aW9uKiog4oCUIGNvbnRleHQsIHdoYXQgZWFybGllciB3b3JrIGZvdW5kLCB0aGUgZ2FwLAogICBhbmQgeW91ciBvYmplY3RpdmUvcmVzZWFyY2ggcXVlc3Rpb24uIEVuZHMgYnkgc3RhdGluZyB3aGF0CiAgIHRoaXMgcGFwZXIgY29udHJpYnV0ZXMuCjUuICoqTGl0ZXJhdHVyZSByZXZpZXcqKiAoaW5zaWRlIG9yIGp1c3QgYWZ0ZXIgdGhlIGludHJvZHVjdGlvbgogICBpbiBzaG9ydGVyIHBhcGVycykg4oCUIGtleSBzdHVkaWVzIGdyb3VwZWQgYnkgdGhlbWUsIGVuZGluZyBhdAogICB0aGUgZ2FwIGFnYWluLgo2LiAqKk1ldGhvZHMqKiDigJQgZGVzaWduLCBzYW1wbGUvbWF0ZXJpYWxzLCB0b29scywgcHJvY2VkdXJlIGFuZAogICBhbmFseXNpcywgaW4gZW5vdWdoIGRldGFpbCB0aGF0IGFub3RoZXIgcmVzZWFyY2hlciBjb3VsZAogICByZXBlYXQgdGhlIHdvcmsuIEV0aGljcyBhcHByb3ZhbCBub3RlZCB3aGVyZSBwZW9wbGUgYXJlIGludm9sdmVkLgo3LiAqKlJlc3VsdHMqKiDigJQgZmluZGluZ3Mgb25seTogbnVtYmVyZWQgdGFibGVzIGFuZCBmaWd1cmVzLCBlYWNoCiAgIHJlZmVycmVkIHRvIGluIHRoZSB0ZXh0LiBObyBpbnRlcnByZXRhdGlvbiBoZXJlLgo4LiAqKkRpc2N1c3Npb24qKiDigJQgd2hhdCB0aGUgcmVzdWx0cyBtZWFuLCBob3cgdGhleSBjb21wYXJlIHdpdGgKICAgZWFybGllciBzdHVkaWVzLCBsaW1pdGF0aW9ucyBzdGF0ZWQgaG9uZXN0bHkuCjkuICoqQ29uY2x1c2lvbioqIOKAlCBzaG9ydDogdGhlIGFuc3dlciB0byB0aGUgb2JqZWN0aXZlLCBhbmQgdGhlCiAgIG9uZSBwcmFjdGljYWwgaW1wbGljYXRpb24uIE5vIG5ldyByZXN1bHRzLgoxMC4gKipSZWZlcmVuY2VzKiog4oCUIGV2ZXJ5IHNvdXJjZSBjaXRlZCBpbiB0aGUgdGV4dCwgaW4gdGhlIG9uZQogICAgcmVxdWlyZWQgc3R5bGUsIGNvbXBsZXRlbHkgYW5kIGNvbnNpc3RlbnRseS4KVHlwaWNhbCBsZW5ndGhzOiBhIGNsYXNzIHBhcGVyIDIsMDAw4oCTNCwwMDAgd29yZHM7IGEgam91cm5hbCBwYXBlcgpyb3VnaGx5IDQsMDAw4oCTOCwwMDAg4oCUIHlvdXIgam91cm5hbCdzIGxpbWl0IGlzIHRoZSByZWFsIG9uZS4KCiMjIElFRUUgdnMgQVBBIOKAlCB0aGUgZGlmZmVyZW5jZSB0aGF0IG1hdHRlcnMKLSAqKklFRUUgKGVuZ2luZWVyaW5nL0NTKToqKiBjaXRhdGlvbnMgYXJlIG51bWJlcnMgaW4gc3F1YXJlCiAgYnJhY2tldHMsIGluIHRoZSBvcmRlciBzb3VyY2VzIGZpcnN0IGFwcGVhciDigJQgWzFdLCBbMl0g4oCUIGFuZAogIHRoZSByZWZlcmVuY2UgbGlzdCBmb2xsb3dzIHRoYXQgc2FtZSBvcmRlci4KICBFeGFtcGxlOiBgWzFdIEEuIEIuIEF1dGhvciBhbmQgQy4gRC4gQXV0aG9yLCAiVGl0bGUgb2YgdGhlCiAgcGFwZXIsIiBKb3VybmFsIE5hbWUsIHZvbC4gMTIsIG5vLiAzLCBwcC4gMTQ14oCTMTU4LCAyMDI1LmAKLSAqKkFQQSAoc29jaWFsIHNjaWVuY2VzL2VkdWNhdGlvbi9tYW5hZ2VtZW50KToqKiBjaXRhdGlvbnMgYXJlCiAgYXV0aG9y4oCTZGF0ZSBpbnNpZGUgdGhlIHRleHQg4oCUIChTaGFybWEsIDIwMjQpIG9yIFNoYXJtYSAoMjAyNCkg4oCUCiAgYW5kIHRoZSByZWZlcmVuY2UgbGlzdCBpcyBhbHBoYWJldGljYWwgYnkgYXV0aG9yIHN1cm5hbWUuCiAgRXhhbXBsZTogYFNoYXJtYSwgUi4gKDIwMjQpLiBUaXRsZSBvZiB0aGUgYXJ0aWNsZS4gSm91cm5hbAogIE5hbWUsIDEyKDMpLCAxNDXigJMxNTguYApNaXhpbmcgdGhlIHR3bywgb3IgY2l0aW5nIGluIHRleHQgd2hhdCBpcyBtaXNzaW5nIGZyb20gdGhlIGxpc3QKKG9yIHRoZSByZXZlcnNlKSwgaXMgdGhlIGNvbW1vbmVzdCBkZXNrLXJlamVjdGlvbiByZWFzb24gYWZ0ZXIKcGxhZ2lhcmlzbS4KCiMjIENob29zaW5nIHdoZXJlIHRvIHB1Ymxpc2gg4oCUIHJlYWQgdGhpcyBiZWZvcmUgcGF5aW5nIGFueW9uZQotICoqQ29uZmVyZW5jZSB2cyBqb3VybmFsOioqIGNvbmZlcmVuY2VzIGFyZSBmYXN0ZXIgYW5kIGdvb2QgZm9yCiAgZWFybHkgd29yayBhbmQgZmVlZGJhY2s7IGpvdXJuYWxzIGNhcnJ5IG1vcmUgd2VpZ2h0IGZvciBQaEQgYW5kCiAgZmFjdWx0eSByZXF1aXJlbWVudHMuIEtub3cgd2hpY2ggb25lIHlvdXIgcHVycG9zZSBuZWVkcy4KLSAqKkNoZWNrIHRoZSBqb3VybmFsIGlzIHJlYWw6KiogaXQgc2hvdWxkIGJlIGluZGV4ZWQgd2hlcmUgaXQKICBjbGFpbXMgKFNjb3B1cyAvIFdlYiBvZiBTY2llbmNlIC8geW91ciB1bml2ZXJzaXR5J3MgYXBwcm92ZWQKICBsaXN0IOKAlCBqb3VybmFsIGxpc3RzIGFuZCBVR0MncyBvd24gbGlzdCBhcnJhbmdlbWVudHMgY2hhbmdlLAogIHNvIHZlcmlmeSB0aGUgKmN1cnJlbnQqIHN0YXR1cyB5b3Vyc2VsZiksIGhhdmUgYSB2ZXJpZmlhYmxlCiAgZWRpdG9yaWFsIGJvYXJkLCBhbmQgYSByZXZpZXcgcHJvY2VzcyB0aGF0IHRha2VzIHdlZWtzLCBub3QKICA0OCBob3Vycy4KLSAqKlByZWRhdG9yeSBzaWduczoqKiBwcm9taXNlcyBvZiBhY2NlcHRhbmNlIGluIDLigJMzIGRheXMsIGZlZXMKICBkZW1hbmRlZCBiZWZvcmUgYW55IHJldmlldywgYSBuYW1lIGNvcGllZCBmcm9tIGEgZmFtb3VzIGpvdXJuYWwKICB3aXRoIG9uZSBsZXR0ZXIgY2hhbmdlZCwgc3BhbSBpbnZpdGF0aW9ucyB0byBldmVyeSBzdWJqZWN0IG9uCiAgZWFydGguIEEgcGFwZXIgaW4gYSBmYWtlIGpvdXJuYWwgaXMgd29yc2UgdGhhbiBubyBwYXBlciDigJQgaXQKICBjYW5ub3QgYmUgdW5wdWJsaXNoZWQgYW5kIGNvdW50cyBhZ2FpbnN0IHlvdS4KLSAqKkZlZXM6Kiogc29tZSBnZW51aW5lIGpvdXJuYWxzIGNoYXJnZTsgbWFueSBjaGFyZ2Ugbm90aGluZy4KICBUaGUgcXVlc3Rpb24gaXMgbmV2ZXIgImZlZSBoYWkgeWEgbmFoaSIg4oCUIGl0IGlzICJyZXZpZXcgYXNhbAogIGhhaSB5YSBuYWhpIi4KCiMjIFdvcmtmbG93CjEuIEZpeCB0aGUgZGVzdGluYXRpb24gZmlyc3QgKGNsYXNzIC8gY29uZmVyZW5jZSAvIGpvdXJuYWwpIGFuZAogICBkb3dubG9hZCBpdHMgZ3VpZGVsaW5lcy90ZW1wbGF0ZS4KMi4gV3JpdGUgaW4gdGhpcyBvcmRlcjogTWV0aG9kcyDihpIgUmVzdWx0cyDihpIgRGlzY3Vzc2lvbiDihpIKICAgSW50cm9kdWN0aW9uIOKGkiBDb25jbHVzaW9uIOKGkiBBYnN0cmFjdCDihpIgVGl0bGUuCjMuIEJ1aWxkIHRoZSByZWZlcmVuY2UgbGlzdCAqd2hpbGUqIHdyaXRpbmcsIGluIHRoZSBmaW5hbCBzdHlsZSDigJQKICAgcmV0cm9maXR0aW5nIDMwIHJlZmVyZW5jZXMgYXQgdGhlIGVuZCBkb3VibGVzIHRoZSB3b3JrLgo0LiBSdW4gdGhlIHNpbWlsYXJpdHkgY2hlY2sgeW91ciBpbnN0aXR1dGlvbiBleHBlY3RzIGJlZm9yZQogICBzdWJtaXNzaW9uIChzZWUgYHBsYWdpYXJpc20tY2l0YXRpb24taGVscGVyYCksIGFuZCBrZWVwIHlvdXIKICAgb3duIHNpbWlsYXJpdHkgY29tZm9ydGFibHkgbG93LCBub3QgYXQgdGhlIGxpbWl0Lgo1LiBTZWxmLXJldmlldyBvbmNlIGxpa2UgYW4gZXhhbWluZXI6IGlzIHRoZSBnYXAgc3RhdGVkPyBEb2VzCiAgIGV2ZXJ5IHRhYmxlIGdldCBkaXNjdXNzZWQ/IERvZXMgdGhlIGNvbmNsdXNpb24gYW5zd2VyIHRoZQogICBvYmplY3RpdmUg4oCUIGFuZCBvbmx5IHRoYXQ/CgojIyBXb3JrZWQgZXhhbXBsZSDigJQgYW4gYWJzdHJhY3QgdGhhdCBkb2VzIGl0cyBqb2IKV2VhazogIlRoaXMgcGFwZXIgc3R1ZGllcyBtb2JpbGUgYXBwcyBhbmQgc3R1ZGVudHMuIERhdGEgd2FzCmNvbGxlY3RlZCBhbmQgYW5hbHlzZWQuIFJlc3VsdHMgYXJlIGRpc2N1c3NlZC4iCldvcmtpbmcgKHN0cnVjdHVyZSBzaG93bik6ICpwcm9ibGVtKiDigJQgZXZpZGVuY2Ugb24gbGVhcm5pbmcgYXBwcwphbmQgZXhhbSBwZXJmb3JtYW5jZSBpcyB0aGluIGZvciBJbmRpYW4gY29tbWVyY2UgdW5kZXJncmFkdWF0ZXM7CiptZXRob2QqIOKAlCBzdXJ2ZXkgb2YgMjEyIHN0dWRlbnRzIGFjcm9zcyAzIGNvbGxlZ2VzIHdpdGggbWFya3MKZGF0YSBmb3Igb25lIHNlbWVzdGVyOyAqcmVzdWx0IHdpdGggbnVtYmVyKiDigJQgcmVndWxhciBhcHAgdXNlcnMKc2NvcmVkIG9uIGF2ZXJhZ2UgNi40IHBlcmNlbnRhZ2UgcG9pbnRzIGhpZ2hlciwgYWZ0ZXIgYWNjb3VudGluZwpmb3IgcHJpb3IgbWFya3M7ICpjb25jbHVzaW9uKiDigJQgc3RydWN0dXJlZCBhcHAgdXNlIGlzIGFzc29jaWF0ZWQKd2l0aCBiZXR0ZXIgb3V0Y29tZXMsIGNhc3VhbCB1c2UgaXMgbm90LiBGb3VyIG1vdmVzLCB+MTIwIHdvcmRzLAphbmQgYSByZWFkZXIga25vd3MgaW4gMjAgc2Vjb25kcyB3aGV0aGVyIHRvIHJlYWQgdGhlIHBhcGVyLgoKIyMgUnVsZXMgJiBjb21tb24gbWlzdGFrZXMKLSDinYwgQWJzdHJhY3Qgc2Fic2UgcGVobGUgbGlraG5hIOKAlCB3byBhYWtoaXIgbWUgYmFudGEgaGFpLCBqYWIKICByZXN1bHQgcGFra2EgaG8uCi0g4p2MIEpvdXJuYWwga28gYmluYSBjaGVjayBraXllIGZlZSBiaGFyIGRlbmEg4oCUIHBlaGxlIGluZGV4aW5nCiAgYXVyIHJldmlldyBwcm9jZXNzIHZlcmlmeSBrYXJvLgotIOKdjCBSZWZlcmVuY2VzIGFhZGhlIElFRUUsIGFhZGhlIEFQQSDigJQgZWsgc3R5bGUsIHB1cmEgcGFwZXIuCi0g4p2MIFRhYmxlL2ZpZ3VyZSBkYWFsIGtlIHRleHQgbWUgdXNraSBiYWF0IGhpIG5hIGthcm5hLgotIOKdjCBEdXNyZSBwYXBlciBrYSBwYXJhZ3JhcGggImluc3BpcmF0aW9uIiBtZSB1dGhhIGxlbmEg4oCUCiAgc2ltaWxhcml0eSBzb2Z0d2FyZSBhdXIgcmV2aWV3ZXIsIGRvbm8gcGFrYWR0ZSBoYWluLgotIOKchSBEZXN0aW5hdGlvbiBrZSBndWlkZWxpbmVzIHBlaGxlLCBsaWtobmEgYmFhZCBtZS4KLSDinIUgSGFyIGNsYWltIGtlIHBlZWNoZSBjaXRhdGlvbiwgaGFyIGNpdGF0aW9uIGxpc3QgbWUuCi0g4pyFIExpbWl0YXRpb25zIGtodWQgbGlraG8g4oCUIHJldmlld2VyIGtvIGRodW5kbmUgbWF0IGRvLgoKIyMgRGlzY2xhaW1lcgpHZW5lcmFsIGluZm9ybWF0aW9uIG9ubHkuIEpvdXJuYWwgYW5kIGNvbmZlcmVuY2UgcnVsZXMsIGluZGV4aW5nCmxpc3RzIGFuZCB1bml2ZXJzaXR5IHB1YmxpY2F0aW9uIHJlcXVpcmVtZW50cyBjaGFuZ2Ug4oCUIHZlcmlmeSB0aGUKY3VycmVudCBwb3NpdGlvbiBmcm9tIHRoZSBqb3VybmFsIGFuZCB5b3VyIHVuaXZlcnNpdHkgYmVmb3JlCnN1Ym1pdHRpbmcgb3IgcGF5aW5nIGFueSBmZWUuCg==
+---
+name: research-paper-helper
+description: Help a student or scholar in India write a research paper — IMRaD structure, abstract and keywords, IEEE vs APA referencing, and choosing a genuine journal. Use when the user asks "research paper kaise likhu", "paper publish karna hai", "abstract kaise likhte hain", "IEEE format kya hota hai", or "journal sahi hai ya fake".
+---
+
+# Research Paper Helper India
+
+For UG/PG students and PhD scholars writing a paper for a class,
+a conference, or a journal. A research paper is one idea, proven
+in a fixed shape: the **IMRaD** structure (Introduction, Methods,
+Results, and Discussion) that journals across the world expect.
+This skill walks that shape, the two reference styles Indian
+students meet most (IEEE and APA), and the journal-choice traps
+that waste money and years.
+
+> General information only — not academic advice for your specific
+> submission. Every journal has its own author guidelines (word
+> limits, template, style) and those override this skill. Read
+> your target journal's guidelines before formatting anything.
+
+## When to use this skill
+- "Research paper likhna hai — structure kya hota hai"
+- "Abstract / keywords kaise likhte hain"
+- "References IEEE me hai ya APA me — farak kya hai"
+- "Paper conference ke liye hai ya journal ke liye"
+- "Ek journal paisa maang raha hai — sahi hai kya"
+- "Guide ne bola paper publish karo — kahan se shuru karu"
+
+## What you need from the user
+- Topic and the one core finding/idea of the paper
+- Where it is going: class assignment, conference, or journal
+  (and the journal/conference name, if fixed)
+- The style the department/journal requires (IEEE, APA, other)
+- What material exists: data/results, a project, a thesis chapter
+
+Never ask for or store anyone's login, payment details or OTP.
+Submission happens on the journal/conference site by the author.
+
+## The IMRaD structure
+1. **Title** — specific: the variable/topic, the population or
+   system, the setting. Roughly 10–20 words; no abbreviations,
+   no "a study of".
+2. **Abstract** — one paragraph, usually **150–250 words**:
+   the problem (1–2 lines), the method (1–2 lines), the key
+   result *with its number* (1–2 lines), the conclusion (1 line).
+   No citations, no undefined short forms. Write it last.
+3. **Keywords** — 4–6 terms a searcher would type; do not simply
+   repeat the title's words.
+4. **Introduction** — context, what earlier work found, the gap,
+   and your objective/research question. Ends by stating what
+   this paper contributes.
+5. **Literature review** (inside or just after the introduction
+   in shorter papers) — key studies grouped by theme, ending at
+   the gap again.
+6. **Methods** — design, sample/materials, tools, procedure and
+   analysis, in enough detail that another researcher could
+   repeat the work. Ethics approval noted where people are involved.
+7. **Results** — findings only: numbered tables and figures, each
+   referred to in the text. No interpretation here.
+8. **Discussion** — what the results mean, how they compare with
+   earlier studies, limitations stated honestly.
+9. **Conclusion** — short: the answer to the objective, and the
+   one practical implication. No new results.
+10. **References** — every source cited in the text, in the one
+    required style, completely and consistently.
+Typical lengths: a class paper 2,000–4,000 words; a journal paper
+roughly 4,000–8,000 — your journal's limit is the real one.
+
+## IEEE vs APA — the difference that matters
+- **IEEE (engineering/CS):** citations are numbers in square
+  brackets, in the order sources first appear — [1], [2] — and
+  the reference list follows that same order.
+  Example: `[1] A. B. Author and C. D. Author, "Title of the
+  paper," Journal Name, vol. 12, no. 3, pp. 145–158, 2025.`
+- **APA (social sciences/education/management):** citations are
+  author–date inside the text — (Sharma, 2024) or Sharma (2024) —
+  and the reference list is alphabetical by author surname.
+  Example: `Sharma, R. (2024). Title of the article. Journal
+  Name, 12(3), 145–158.`
+Mixing the two, or citing in text what is missing from the list
+(or the reverse), is the commonest desk-rejection reason after
+plagiarism.
+
+## Choosing where to publish — read this before paying anyone
+- **Conference vs journal:** conferences are faster and good for
+  early work and feedback; journals carry more weight for PhD and
+  faculty requirements. Know which one your purpose needs.
+- **Check the journal is real:** it should be indexed where it
+  claims (Scopus / Web of Science / your university's approved
+  list — journal lists and UGC's own list arrangements change,
+  so verify the *current* status yourself), have a verifiable
+  editorial board, and a review process that takes weeks, not
+  48 hours.
+- **Predatory signs:** promises of acceptance in 2–3 days, fees
+  demanded before any review, a name copied from a famous journal
+  with one letter changed, spam invitations to every subject on
+  earth. A paper in a fake journal is worse than no paper — it
+  cannot be unpublished and counts against you.
+- **Fees:** some genuine journals charge; many charge nothing.
+  The question is never "fee hai ya nahi" — it is "review asal
+  hai ya nahi".
+
+## Workflow
+1. Fix the destination first (class / conference / journal) and
+   download its guidelines/template.
+2. Write in this order: Methods → Results → Discussion →
+   Introduction → Conclusion → Abstract → Title.
+3. Build the reference list *while* writing, in the final style —
+   retrofitting 30 references at the end doubles the work.
+4. Run the similarity check your institution expects before
+   submission (see `plagiarism-citation-helper`), and keep your
+   own similarity comfortably low, not at the limit.
+5. Self-review once like an examiner: is the gap stated? Does
+   every table get discussed? Does the conclusion answer the
+   objective — and only that?
+
+## Worked example — an abstract that does its job
+Weak: "This paper studies mobile apps and students. Data was
+collected and analysed. Results are discussed."
+Working (structure shown): *problem* — evidence on learning apps
+and exam performance is thin for Indian commerce undergraduates;
+*method* — survey of 212 students across 3 colleges with marks
+data for one semester; *result with number* — regular app users
+scored on average 6.4 percentage points higher, after accounting
+for prior marks; *conclusion* — structured app use is associated
+with better outcomes, casual use is not. Four moves, ~120 words,
+and a reader knows in 20 seconds whether to read the paper.
+
+## Rules & common mistakes
+- ❌ Abstract sabse pehle likhna — wo aakhir me banta hai, jab
+  result pakka ho.
+- ❌ Journal ko bina check kiye fee bhar dena — pehle indexing
+  aur review process verify karo.
+- ❌ References aadhe IEEE, aadhe APA — ek style, pura paper.
+- ❌ Table/figure daal ke text me uski baat hi na karna.
+- ❌ Dusre paper ka paragraph "inspiration" me utha lena —
+  similarity software aur reviewer, dono pakadte hain.
+- ✅ Destination ke guidelines pehle, likhna baad me.
+- ✅ Har claim ke peeche citation, har citation list me.
+- ✅ Limitations khud likho — reviewer ko dhundne mat do.
+
+## Disclaimer
+General information only. Journal and conference rules, indexing
+lists and university publication requirements change — verify the
+current position from the journal and your university before
+submitting or paying any fee.
