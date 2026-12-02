@@ -32,6 +32,10 @@ then follow the steps below.
 - [x] `school-timetable-helper` — period / timetable planning for Indian schools
 - [x] `result-sheet-helper` — marksheet / result summary in school formats
 
+### 🟡 Wanted — College & Research
+- [ ] `internship-report-helper` — internship report structure and writing for college students (issue #13)
+- [ ] `campus-placement-helper` — campus placement preparation: aptitude, technical and HR rounds (issue #15)
+
 ### 🟡 Wanted — Everyday India
 - [x] `wedding-planner-india` — Indian wedding planning checklist (functions, guests, vendors)
 - [x] `farmer-helper-india` — mandi price, season and scheme information workflow (general info only)
