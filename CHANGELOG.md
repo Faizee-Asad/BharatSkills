@@ -5,6 +5,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow 
 
 ## [Unreleased]
 
+### Changed
+- `loan-emi-helper` — two more worked examples with every step shown: a car loan, and a home loan with a ₹5 lakh part-prepayment (tenure 57 months shorter, ≈ ₹10.4 lakh interest saved) (#12).
+
 ### Added
 - `salary-slip-india` — Indian salary slip format and checking: PF/ESI/Professional Tax deductions, paid-days/LOP calculation, worked examples.
 - `hindi-typing-helper` — Kruti Dev ↔ Unicode conversion workflow, font/layout guidance, government Hindi typing-exam preparation.

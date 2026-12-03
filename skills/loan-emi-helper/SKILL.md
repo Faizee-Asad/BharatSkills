@@ -45,6 +45,30 @@ part grows over time.
 - Total paid ≈ ₹64,78,027 — interest ≈ **₹34,78,027** (more than the loan itself
   — this is why tenure matters so much)
 
+**Worked example 3 — car loan:**
+₹8,00,000 at 9.5% per year for 5 years (60 months)
+- r = 9.5 ÷ 12 ÷ 100 = 0.0079167 per month; n = 60
+- (1+r)^n = 1.0079167^60 ≈ 1.60501
+- EMI = 8,00,000 × 0.0079167 × 1.60501 ÷ (1.60501 − 1) ≈ **₹16,801/month**
+- Total paid ≈ ₹16,801.49 × 60 ≈ ₹10,08,089 — interest ≈ **₹2,08,089**
+
+**Worked example 4 — home loan with a part-prepayment:**
+The same ₹30,00,000 loan as example 2 (9% per year, 240 months, EMI ₹26,992).
+After 5 years (60 EMIs) the borrower prepays ₹5,00,000 and keeps paying the
+same EMI.
+- r = 9 ÷ 12 ÷ 100 = 0.0075 per month
+- Loan still owed after 60 EMIs ≈ ₹26,61,211 (interest paid so far ≈ ₹12,80,718)
+- After prepaying ₹5,00,000, loan owed ≈ **₹21,61,211**
+- Same EMI ₹26,992 → the loan closes in **123 more EMIs** instead of 180
+  (the last EMI is smaller, about ₹21,705) — **57 months (4 years 9 months)
+  earlier**
+- Interest after the prepayment ≈ ₹11,53,491
+- Total interest ≈ ₹12,80,718 + ₹11,53,491 = **₹24,34,209**, against ₹34,78,027
+  without prepayment — **interest saved ≈ ₹10,43,818**
+- If the borrower instead keeps the 180 months and lowers the EMI, the new EMI
+  is about ₹21,920 and the saving is only about ₹4,12,840 — keeping the same EMI
+  and shortening the tenure saves far more.
+
 **Affordability rule of thumb:** all EMIs together should stay under 40–50% of
 monthly take-home income. Above that, one emergency breaks the budget.
 
@@ -104,6 +128,8 @@ Extra payment goes straight to principal, so future interest falls.
 ### 6. Tenure: short vs long
 - Shorter tenure = higher EMI, much less total interest.
 - Longer tenure = lower EMI, much more total interest (see example 2).
+- A part-prepayment with the same EMI shortens the tenure and saves the most
+  interest (see example 4).
 - If the EMI is comfortable, choose the shortest tenure you can afford —
   and use prepayment to shorten it further later.
 
