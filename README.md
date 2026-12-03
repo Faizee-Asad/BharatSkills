@@ -98,6 +98,16 @@ New contributors: look for issues labelled `good first issue`.
 3. **Honest limits** — tax/legal skills carry a clear disclaimer: general information only, consult a CA/CS/lawyer for your specific case.
 4. **Language is a feature** — English, Hinglish and Hindi examples are welcome. A skill that a Malegaon shopkeeper can use beats one only a Bangalore startup can.
 
+## Contributors ❤️
+
+Thanks to all the amazing people who have contributed to BharatSkills — every skill, fix and translation makes this library better for everyone. 🙏
+
+<a href="https://github.com/Faizee-Asad/BharatSkills/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Faizee-Asad/BharatSkills" alt="BharatSkills contributors" />
+</a>
+
+Want to see your photo here? Pick any issue labelled `good first issue` and send a PR — you are welcome here.
+
 ## Maintainer
 
 Built and maintained by **Asad Faizee** ([@Faizee-Asad](https://github.com/Faizee-Asad)) — Noor Infotech, Malegaon, Maharashtra.
