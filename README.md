@@ -8,6 +8,8 @@ A drop-in skill bundle that teaches your AI assistant how work actually happens 
 > An audit of ~84,700 community agent skills found **zero native Hindi skills**.
 > BharatSkills fills that gap — built in India, for India, open to everyone.
 
+![BharatSkills demo — GST invoice and UPI payment reminder skills in action](demo.gif)
+
 ## Why this exists
 
 - Anthropic's official Small Business plugin covers US workflows (US tax prep, US payroll) — it has no GST, no UPI, no WhatsApp Business, no DPDP.
